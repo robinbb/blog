@@ -59,7 +59,7 @@ publishDir = "../public"
   # rss = ""
 
 [outputs]
-  home = ['html', 'rss']
-  section = ['html', 'rss']
+  home = ['html']
+  section = ['html']
   taxonomy = ['html']
   term = ['html']

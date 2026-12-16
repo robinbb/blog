@@ -1,39 +1,42 @@
 <!DOCTYPE html>
 <html lang="{{ $.Site.LanguageCode | default "en" }}">
   <head>
+    {{- /*
+      Each action trims the white space before it, so that the output has one
+      tag per line and no blank lines.
+    */}}
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
     <title>{{ block "title" . }}{{ with .Params.Title }}{{ . }} | {{ end }}{{ .Site.Title }}{{ end }}</title>
-    <meta name="description" content="{{ .Description | default "robinbb" }}">
+    {{- with .Description }}
+    <meta name="description" content="{{ . }}">
+    {{- end }}
     <meta name="viewport" content="width=device-width,minimum-scale=1">
-    {{ if eq (getenv "HUGO_ENV") "production" | or (eq .Site.Params.env "production") -}}
-    {{ if eq .Params.sitemap_exclude true }}<META NAME="ROBOTS" CONTENT="NOINDEX, NOFOLLOW">{{ else }}<META NAME="ROBOTS" CONTENT="INDEX, FOLLOW">{{ end }}
-    {{ else }}
-    <META NAME="ROBOTS" CONTENT="NOINDEX, NOFOLLOW">
-    {{ end }}
-
-    {{ $stylesheet := hugo.Data.robinbb_assets }}
-    {{ with $stylesheet.css }}
+    {{- /* Indexing is the default, so only exclusions need a robots tag. */}}
+    {{- $production := or (eq (getenv "HUGO_ENV") "production") (eq .Site.Params.env "production") }}
+    {{- if or (not $production) (eq .Params.sitemap_exclude true) }}
+    <meta name="robots" content="noindex, nofollow">
+    {{- end }}
+    {{- with hugo.Data.robinbb_assets.css }}
     <link href="{{ relURL (printf "%s%s" "dist/" .) }}" rel="stylesheet">
-    {{ end }}
-
-    {{ block "favicon" . }}
-    {{ partial "site-favicon.html" . }}
-    {{ end }}
-
-    {{ if .OutputFormats.Get "RSS" }}
-    {{ with .OutputFormats.Get "RSS" }}
-    <link href="{{ .RelPermalink }}" rel="alternate" type="application/rss+xml" title="{{ $.Site.Title }}" />
-    <link href="{{ .RelPermalink }}" rel="feed" type="application/rss+xml" title="{{ $.Site.Title }}" />
-    {{ end }}
-    {{ end }}
-    
-    {{/* NOTE: These Hugo Internal Templates can be found starting at https://github.com/spf13/hugo/blob/master/tpl/tplimpl/template_embedded.go#L158 */}}
-    {{- template "_internal/opengraph.html" . -}}
-    {{- template "_internal/schema.html" . -}}
-    {{- template "_internal/twitter_cards.html" . -}}
-
-    {{ block "head" . }}{{ partial "head-additions.html" }}{{ end }}
+    {{- end }}
+    {{- block "favicon" . }}{{ partial "site-favicon.html" . }}{{ end }}
+    {{- /* The home page advertises the Blog feed, the site's only feed. */}}
+    {{- $feedPage := cond .IsHome (.Site.GetPage "/blog") . }}
+    {{- with $feedPage }}{{ with .OutputFormats.Get "RSS" }}
+    <link href="{{ .RelPermalink }}" rel="alternate" type="application/rss+xml" title="{{ $feedPage.Params.rss_title | default $feedPage.Title }}">
+    {{- end }}{{ end }}
+    {{- /*
+      Hugo's built-in Open Graph, Schema.org and X (Twitter) card tags.
+      Their own indentation and blank lines are replaced with ours.
+    */}}
+    {{- range slice "opengraph.html" "schema.html" "twitter_cards.html" }}
+      {{- range split (partial . $) "\n" }}
+        {{- with strings.TrimSpace . }}
+    {{ . | safeHTML }}
+        {{- end }}
+      {{- end }}
+    {{- end }}
+    {{- block "head" . }}{{ partial "head-additions.html" . }}{{ end }}
   </head>
   <body
    class="ma0 {{ $.Param "body_classes" }} {{ with getenv "HUGO_ENV" }}{{ . }}{{ end }}"

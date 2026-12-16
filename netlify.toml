@@ -9,3 +9,9 @@
   from = "/meet"
   to = "/contact"
   status = 302
+
+# The home page's feed was removed; send its subscribers to the Blog's.
+[[redirects]]
+  from = "/index.xml"
+  to = "/blog/index.xml"
+  status = 301

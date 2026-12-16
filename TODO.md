@@ -149,12 +149,18 @@ commit the resulting changes to `public/` with it.
 
 ## Content
 
-- [ ] **Write the missing descriptions.** Since the `<head>` clean-up, a
-  page without a `description` in its front matter has no description
-  `<meta>` at all. These published pages ought to have one:
+- [ ] **Write a description for "A New Beginning".**
+  - Add a `description` to the front matter of
+    `hugo/content/blog/a-new-daily-blog.md`.
+  - It is the only published blog post without one, so it currently has
+    no description `<meta>`, an empty summary on the Blog page, and an
+    empty `<description>` in the Blog's RSS feed. It is also the newest
+    post, so it heads both the Blog page and the feed.
+
+- [ ] **Write the other missing descriptions.** Since the `<head>`
+  clean-up, a page without a `description` in its front matter has no
+  description `<meta>` at all. These published pages ought to have one:
   - `hugo/content/contact.md` ("Contact Robin").
-  - `hugo/content/blog/a-new-daily-blog.md` ("A New Beginning"). Its
-    summary on the Blog page is also empty for the same reason.
   - The Daily and Workout sections, which have no `_index.md` and so no
     description, if they are kept (see "Stop publishing empty sections").
   - Optionally, the tag index (`/tags/`), which would need a
