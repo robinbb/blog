@@ -26,6 +26,9 @@ build               Shell script: builds the theme, then runs Hugo
 watch               Shell script: runs the Hugo development server
 netlify.toml        Netlify publish and redirect configuration
 flake.nix           Nix flake development environment
+AGENTS.md           Instructions for coding agents
+TODO.md             Open work, ordered by urgency
+CHANGELOG.md        Completed work from TODO.md, newest first
 ```
 
 ## Development Environment

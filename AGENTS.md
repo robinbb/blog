@@ -36,6 +36,28 @@ of the site, its layout and its build, read `README.md`.
 - After changing a template, run `./build` and check the diff of
   `public/` for stray whitespace.
 
+## To-do List and Change Log
+
+- `TODO.md` holds the open work on the site as a single numbered list,
+  ordered by urgency, most urgent first.
+  - Add a new item where its urgency places it, and renumber the items
+    after it. Re-order the list when priorities change.
+  - Give each item a bold title, followed by sub-items with the details:
+    the files concerned, what is wrong and what to do.
+  - Refer to other items by title, not by number, because numbers change.
+- When an item is completed, remove it from `TODO.md` and add an entry
+  for it to `CHANGELOG.md`, in the same commit as the change itself.
+  - Entries go under a heading for the date of the commit
+    (`## YYYY-MM-DD`), newest first, both among the headings and within
+    each heading.
+  - Write each entry in the past tense: what changed, why, and anything a
+    later reader should know, such as decisions taken and alternatives
+    rejected.
+  - When only part of an item is completed, record that part in
+    `CHANGELOG.md` and leave the rest of the item in `TODO.md`.
+- Wrap the prose of both files at 76 columns, as in the other Markdown
+  files in the repository.
+
 ## Commit Messages
 
 - Never add "Co-Authored-By" lines or any other mention of Claude or AI to
