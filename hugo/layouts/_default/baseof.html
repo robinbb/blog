@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="{{ $.Site.LanguageCode | default "en" }}">
+<html lang="{{ .Site.Language.Locale | default "en" }}">
   <head>
     {{- /*
       Each action trims the white space before it, so that the output has one
       tag per line and no blank lines.
     */}}
     <meta charset="utf-8">
-    <title>{{ block "title" . }}{{ with .Params.Title }}{{ . }} | {{ end }}{{ .Site.Title }}{{ end }}</title>
+    <title>{{ block "title" . }}{{ with .Title }}{{ . }} | {{ end }}{{ .Site.Title }}{{ end }}</title>
     {{- with .Description }}
     <meta name="description" content="{{ . }}">
     {{- end }}

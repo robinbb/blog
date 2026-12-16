@@ -7,14 +7,12 @@ commit the resulting changes to `public/` with it.
 
 ## High priority
 
-- [ ] **Give every page a meaningful `<title>`.**
+- [x] **Give every page a meaningful `<title>`.**
   - In `_default/baseof.html`, use `.Title` instead of `.Params.Title` in
     the `title` block.
-  - List pages, tag pages, the tag index and the 404 page are currently
-    titled only "robinbb".
-  - This also removes the Hugo deprecation warnings about `.Params.title`
-    (see also `blog/list.html` and `_default/single.html`, which the
-    warnings name).
+  - List pages, tag pages, the tag index and the 404 page were titled only
+    "robinbb".
+  - This also removed the Hugo deprecation warnings about `.Params.title`.
 
 - [ ] **Add an `h1` to every list page** (Blog, Daily, Workout).
   - In `partials/list-content.html`, render the section's title, which is
@@ -96,6 +94,20 @@ commit the resulting changes to `public/` with it.
   - In `partials/list-content.html`, put the output of
     `_internal/pagination.html` inside
     `<nav aria-label="Pagination">…</nav>`.
+
+- [ ] **Remove stray whitespace from the `<body>`.**
+  - Apply the whitespace rule in `AGENTS.md`, which the `<head>` already
+    follows, to every template and partial that generates the `<body>`:
+    one tag per line, consistently indented, with no blank or
+    whitespace-only lines.
+  - At present, a third or more of the `<body>` lines are blank: for
+    example, 30 of 96 on the home page, 47 of 203 on "On Trust" and 382 of
+    1,955 on the tag index.
+  - Decide whether to keep the current style of one attribute per line
+    with the closing `>` on the following line (as in `<body`, `<main`
+    and `<article`), or to put each opening tag on a single line.
+  - Doing this before the other `<body>` items keeps their diffs small;
+    otherwise, clean up each template as it is changed for another item.
 
 ## Low priority
 

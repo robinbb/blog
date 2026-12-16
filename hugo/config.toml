@@ -1,5 +1,5 @@
 baseURL = "https://robinbb.com/"
-languageCode = "en-us"
+locale = "en-US"
 title = "robinbb"
 Copyright = "Copyright 2026 by Robin Bate Boerop. All rights reserved."
 

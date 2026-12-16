@@ -15,7 +15,7 @@
     <title>{{ .Params.rss_title | default .Title }}</title>
     <link>{{ .Permalink }}</link>
     <description>{{ .Description | default .Title }}</description>
-    {{ with .Site.LanguageCode }}<language>{{.}}</language>{{end}}
+    {{ with .Site.Language.Locale }}<language>{{.}}</language>{{end}}
     {{ with $email }}<managingEditor>{{.}}</managingEditor>{{end}}
     {{ with .Site.Copyright }}<copyright>{{.}}</copyright>{{end}}
     {{ if not .Date.IsZero }}
