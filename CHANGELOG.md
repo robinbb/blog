@@ -5,6 +5,22 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Turned off Netlify's Pretty URLs.**
+  - The deployed site differed from `public/` on the Talks page: Netlify
+    had rewritten the links to the two FDUG slide decks
+    (`/slides/robinbb-FDUG-2012-Feb.html` and
+    `/slides/robinbb-FDUG-2013-Jan.html`) to lowercase URLs without the
+    extension, and redirected the original URLs to them (301).
+  - `netlify.toml` now sets `pretty_urls = false` under
+    `[build.processing.html]`, which overrides the setting in the
+    Netlify UI, so that Netlify serves the committed HTML as it is.
+  - Of Netlify's other post-processing, asset optimization ended in
+    October 2023, and neither snippet injection nor prerendering was in
+    effect: every other page matched `public/` byte for byte, including
+    when fetched with the user agents of Google's, Facebook's and
+    X's crawlers. Form detection, which the site does not need, can
+    be turned off only in the Netlify UI.
+
 - **Wrote the other missing descriptions.**
   - Wrote descriptions, drawn from their content, for the Contact page
     (`contact.md`), the Daily and Workout sections (new `_index.md`

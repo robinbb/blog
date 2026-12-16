@@ -5,6 +5,13 @@
 [build]
   publish = "public/"
 
+# Serve the HTML exactly as committed. With Pretty URLs on, Netlify
+# rewrites links to .html files other than index.html, such as the slide
+# decks in public/slides/, and redirects those files to lowercase URLs
+# without the extension.
+[build.processing.html]
+  pretty_urls = false
+
 [[redirects]]
   from = "/meet"
   to = "/contact/"
