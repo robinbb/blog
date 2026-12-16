@@ -5,6 +5,27 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Replaced Hugo's alias pages with real redirects.**
+  - Four URLs were served as small pages that redirected with a
+    `<meta http-equiv="refresh">` and status 200: the old Tumblr URL of
+    the acquisition post (`/post/74880055672/our-tech-startup-was-acquired/`)
+    and the first page of each paginated list (`/blog/page/1/`,
+    `/daily/page/1/` and `/workout/page/1/`).
+  - Hugo now writes Netlify's `_redirects` file (`public/_redirects`)
+    from a new home-page output format and template
+    (`layouts/home.redirects`). It holds a 301 redirect for each alias in
+    a page's front matter, and one rule,
+    `/:section/page/1/ /:section/ 301`, for the first pages of lists.
+    `disableAliases`, both at the top of `config.toml` and under
+    `[pagination]`, stops Hugo from making the alias pages.
+  - Aliases stay declared in front matter, so an alias added later
+    becomes a redirect without further work. `README.md` now describes
+    the two places that hold redirects.
+  - The top-level `Paginate = 9` in `config.toml` had no effect: the
+    Blog showed Hugo's default of 10 posts per page. It is replaced by
+    `pagerSize = 10` under `[pagination]`, which keeps the pages as they
+    were.
+
 - **Tidied `robots.txt`.**
   - `hugo/layouts/robots.txt` emitted blank lines around an indented
     `Disallow:`, and a comment about the template itself ("if ENV

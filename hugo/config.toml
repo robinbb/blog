@@ -5,10 +5,15 @@ Copyright = "Copyright 2026 by Robin Bate Boerop. All rights reserved."
 
 MetaDataFormat = "yaml"
 DefaultContentLanguage = "en"
-Paginate = 9
 enableRobotsTXT = true
 disableHugoGeneratorInject = true
 publishDir = "../public"
+
+# Netlify redirects each alias, and the first page of each paginated list,
+# with a 301, from public/_redirects, which the home page generates
+# (layouts/home.redirects). Hugo makes no pages for them (see also
+# [pagination]).
+disableAliases = true
 
 [Author]
   name = "Robin Bate Boerop"
@@ -58,8 +63,21 @@ publishDir = "../public"
   # stackoverflow = ""
   # rss = ""
 
+[pagination]
+  pagerSize = 10
+  disableAliases = true
+
+[mediaTypes."text/netlify"]
+  delimiter = ""
+
+[outputFormats.redirects]
+  mediaType = "text/netlify"
+  baseName = "_redirects"
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
-  home = ['html']
+  home = ['html', 'redirects']
   section = ['html']
   taxonomy = ['html']
   term = ['html']

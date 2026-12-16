@@ -1,0 +1,14 @@
+{{- /*
+  Netlify's _redirects file: a permanent redirect for each alias that a
+  page declares in its front matter, and from the first page of each
+  paginated list to the list's own URL. Hugo makes no pages for either
+  (`disableAliases` in config.toml).
+*/ -}}
+{{- $rules := slice }}
+{{- range $page := .Site.Pages }}
+  {{- range .Aliases }}
+    {{- $rules = $rules | append (printf "%s/ %s 301" (path.Join "/" .) $page.RelPermalink) }}
+  {{- end }}
+{{- end }}
+{{- $rules = $rules | append "/:section/page/1/ /:section/ 301" }}
+{{- delimit $rules "\n" }}

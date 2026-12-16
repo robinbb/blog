@@ -9,39 +9,32 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Consider real redirects for Hugo's alias pages.**
-   - Aliases such as `/post/74880055672/our-tech-startup-was-acquired/`
-     and `/blog/page/1/` are served as pages with a
-     `<meta http-equiv="refresh">` and status 200.
-   - Redirects in `netlify.toml` (status 301) would be cleaner for
-     browsers and search engines.
-
-2. **Wrap the pagination in a `nav`.**
+1. **Wrap the pagination in a `nav`.**
    - In `partials/list-content.html`, put the re-indented output of
      Hugo's built-in `pagination.html` inside
      `<nav aria-label="Pagination">…</nav>`.
 
-3. **Fix the empty header on the home page.**
+2. **Fix the empty header on the home page.**
    - In `partials/site-header.html`, the home page's `header` contains
      only a spacer `div` with `&nbsp;`, which gives screen readers an
      empty banner landmark.
    - Either show the site nav on the home page as well, or omit the
      header there and create the space with CSS.
 
-4. **Remove redundant ARIA roles.**
+3. **Remove redundant ARIA roles.**
    - Remove `role="main"` (`_default/baseof.html`), `role="navigation"`
      (`partials/site-nav.html`) and `role="contentinfo"`
      (`partials/site-footer.html`); the elements already have these
      roles.
 
-5. **Remove unused IDs.**
+4. **Remove unused IDs.**
    - Almost every element carries an ID, such as `default-single-article`
      or `site-header-nav-wrapper`, left over from the Ananke theme.
    - Only `#default-single-content-wrapper` is used by the CSS
      (`hugo/theme-src/css/`). Remove the others, then rebuild the theme
      and check that nothing changes.
 
-6. **Simplify the footer.**
+5. **Simplify the footer.**
    - In `partials/site-footer.html`, mark up the copyright line as
      `<p><small>…</small></p>` instead of a bare `div`.
    - In `partials/social-follow.html`, give each link a single accessible
@@ -49,12 +42,12 @@ resulting changes to `public/` with it.
      attributes that repeat it, and fix the doubled em-dash ("——") in the
      current labels.
 
-7. **Replace other leftover markup.**
+6. **Replace other leftover markup.**
    - Remove `partials/i18nlist.html`, which nothing uses.
    - Remove the empty `partials/site-scripts.html`, together with the
      `scripts` block in `_default/baseof.html` that includes it.
 
-8. **Remove the duplicate titles from the drafts.**
+7. **Remove the duplicate titles from the drafts.**
    - Five drafts in `hugo/content/blog/` open with a level-1 heading
      that repeats their title: `a-standard-for-dev-environments.md`,
      `levels-of-leadership.md`, `managing-up.md`, `mission.md` and
