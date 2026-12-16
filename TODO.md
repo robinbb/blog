@@ -8,20 +8,12 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Replace the dead link to the Gallup Q12 report.**
-   - `https://news.gallup.com/reports/191489/q12-meta-analysis-report-2016.aspx`
-     returns 404.
-   - It is cited in `blog/motivating-engagement.md` and
-     `blog/leadership-references.md`.
-   - Replace it with the current location of the report, or an archived
-     copy.
-
-2. **Replace or remove the dead link to BlueJeans.**
+1. **Replace or remove the dead link to BlueJeans.**
    - `https://www.bluejeans.com/` no longer resolves; the BlueJeans
      service has been discontinued.
    - It is listed in `blog/wfh-essentials-cheat-sheet.md`.
 
-3. **Check by hand the external links that refused an automated check.**
+2. **Check by hand the external links that refused an automated check.**
    - About a dozen links returned 403 or 429, or timed out, which is
      common for sites that block robots: Forbes, the New York Times,
      YouTube, Business Wire, Inc., Investopedia, the Harvard Business
@@ -29,11 +21,11 @@ resulting changes to `public/` with it.
      `doi.org` and Tumblr.
    - Open each in a browser, and replace only those that are really gone.
 
-4. **Avoid a double redirect for `/meet`.**
+3. **Avoid a double redirect for `/meet`.**
    - `/meet` redirects to `/contact`, which Netlify then redirects to
      `/contact/`. Change the target in `netlify.toml` to `/contact/`.
 
-5. **Rebuild the post summaries as a list of articles.**
+4. **Rebuild the post summaries as a list of articles.**
    - In `partials/summary.html` and the templates that loop over it
      (`partials/list-content.html`, `_default/taxonomy.html`,
      `_default/terms.html`), replace the three nested `div`s with
@@ -45,7 +37,7 @@ resulting changes to `public/` with it.
    - Omit the `<p>` when a post has no description, rather than emitting
      an empty `<p></p>`.
 
-6. **Rewrite the tag index (`/tags/`).**
+5. **Rewrite the tag index (`/tags/`).**
    - In `_default/terms.html`, the heading "Taxonomy Terms" comes after
      the content it introduces, and the tag list sits outside the
      `article` in a `div > section`.
@@ -54,7 +46,7 @@ resulting changes to `public/` with it.
    - Replace it with `<h1>Tags</h1>` and a `<ul>` of tag links, each with
      its post count (`{{ .Count }}`).
 
-7. **Fix the tag pages (for example `/tags/leadership/`).**
+6. **Fix the tag pages (for example `/tags/leadership/`).**
    - Make the title an `h1` rather than an `h2`, and then make the
      summary titles `h2`s, as on the list pages (pass `"level" 2` to
      `partials/summary.html`).
@@ -66,14 +58,14 @@ resulting changes to `public/` with it.
    - Remove the tags from `hugo/content/blog/_index.md`, which make the
      Blog index itself appear as a post under those tags.
 
-8. **Correct the heading levels inside blog posts.**
+7. **Correct the heading levels inside blog posts.**
    - Post headings in Markdown start at `###`, so each post jumps from
      `h1` to `h3`.
    - Change the top level of headings within posts to `##`, and shift the
      lower levels to match.
    - Check the other pages under `hugo/content/` for the same problem.
 
-9. **Give the parts of a blog post their proper elements.**
+8. **Give the parts of a blog post their proper elements.**
    - In `blog/single.html`, make the tag list the article's `<footer>`,
      or a `<nav aria-label="Tags">`, instead of `div#default-single-tags`.
    - In `partials/menu-contextual.html`, make the related-posts list an
@@ -86,19 +78,33 @@ resulting changes to `public/` with it.
    - Remove the " - " separators written into the reading-time and
      word-count `span`s; draw them with CSS if wanted.
 
-10. **Write the other missing descriptions.**
-    - A page without a `description` in its front matter has no
-      description `<meta>` at all. These published pages ought to have
-      one:
-      - `hugo/content/contact.md` ("Contact Robin").
-      - The Daily and Workout sections, which have no `_index.md` and so
-        no description. Each would need a `_index.md` in its directory.
-      - Optionally, the tag index (`/tags/`), which would need a
-        `hugo/content/tags/_index.md`. Individual tag pages are
-        deliberately left without descriptions.
-    - Every draft also needs one before it is published. At present, 18
-      drafts have none: 7 in `blog/`, all 8 in `daily/` and all 3 in
-      `workout/`.
+9. **Write the other missing descriptions.**
+   - A page without a `description` in its front matter has no
+     description `<meta>` at all. These published pages ought to have
+     one:
+     - `hugo/content/contact.md` ("Contact Robin").
+     - The Daily and Workout sections, which have no `_index.md` and so
+       no description. Each would need a `_index.md` in its directory.
+     - Optionally, the tag index (`/tags/`), which would need a
+       `hugo/content/tags/_index.md`. Individual tag pages are
+       deliberately left without descriptions.
+   - Every draft also needs one before it is published. At present, 18
+     drafts have none: 7 in `blog/`, all 8 in `daily/` and all 3 in
+     `workout/`.
+
+10. **Write a new article, or revise "Motivating Engagement", using
+    Gallup's current Q12 data.**
+    - "Motivating Engagement" (`hugo/content/blog/motivating-engagement.md`)
+      draws on Gallup's 2016 Q12 meta-analysis: 82,000 business units and
+      1.8 million employees, with the differences in outcomes between the
+      top and bottom quartiles for engagement.
+    - Gallup has since published newer editions. The current one, the
+      11th, is at
+      `https://www.gallup.com/workplace/321725/gallup-q12-meta-analysis-report.aspx`
+      and draws on data from nearly 64 million respondents.
+    - Either update the post's figures and links to the current edition,
+      or keep the post as a record of the 2016 findings and write a new
+      article on the current data, linking the two.
 
 11. **Remove stray whitespace from the `<body>`.**
     - Apply the whitespace rule in `AGENTS.md`, which the `<head>` and the

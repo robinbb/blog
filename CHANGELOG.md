@@ -5,6 +5,21 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Replaced the dead link to the Gallup Q12 report.**
+  - "Motivating Engagement" and "Leadership References" linked to
+    Gallup's 2016 Q12 meta-analysis report at
+    `https://news.gallup.com/reports/191489/q12-meta-analysis-report-2016.aspx`,
+    which now returns 404.
+  - Both now link to the Wayback Machine's copy of 11 October 2020, the
+    last snapshot of the page, marked "(archived copy)" in their lists of
+    references. That copy is the 2016 report, with the figure of 1.8
+    million employees that "Motivating Engagement" cites, and a link to
+    the report's PDF.
+  - Gallup's later editions report different figures, so a link to a
+    newer edition would no longer support the post's text. The current
+    edition, the 11th, is at
+    `https://www.gallup.com/workplace/321725/gallup-q12-meta-analysis-report.aspx`.
+
 - **Gave the 404 page a heading and a way back.**
   - The page served for missing URLs (`hugo/layouts/404.html`) was a bare
     sentence inside an `article`, with no heading.

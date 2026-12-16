@@ -61,9 +61,9 @@ That is why leaders should care about employee engagement.
 ### Learn More
 
 - [Gallup's "Moneyball for Business: Employee Engagement Meta-Analysis"][1]
-- [Gallup Q12 Meta-Analysis Report][2]
+- [Gallup Q12 Meta-Analysis Report][2] (archived copy)
 - [Essential Techniques for Leading Software Teams in the Work-From-Home Era][3]
 
 [1]: https://www.gallup.com/workplace/236468/moneyball-business-employee-engagement-meta-analysis.aspx
-[2]: https://news.gallup.com/reports/191489/q12-meta-analysis-report-2016.aspx
+[2]: https://web.archive.org/web/20201011201508/https://news.gallup.com/reports/191489/q12-meta-analysis-report-2016.aspx
 [3]: /blog/essential-leadership-techniques-in-wfh

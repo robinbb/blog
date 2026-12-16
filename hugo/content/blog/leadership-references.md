@@ -39,11 +39,11 @@ This is my useful list of resources and readings about leadership.
 - https://hbr.org/2011/05/defend-your-research-effective-managers-say-the-same-thing-twice-or-more
 - https://hbr.org/2018/11/helping-remote-workers-avoid-loneliness-and-burnout
 - [Gallup's "Moneyball for Business: Employee Engagement Meta-Analysis"][2]
-- [Gallup Q12 Meta-Analysis Report][3]
+- [Gallup Q12 Meta-Analysis Report][3] (archived copy)
 
 [1]: https://hbr.org/2017/01/the-neuroscience-of-trust
 [2]: https://www.gallup.com/workplace/236468/moneyball-business-employee-engagement-meta-analysis.aspx
-[3]: https://news.gallup.com/reports/191489/q12-meta-analysis-report-2016.aspx
+[3]: https://web.archive.org/web/20201011201508/https://news.gallup.com/reports/191489/q12-meta-analysis-report-2016.aspx
 
 
 ### Twitter
