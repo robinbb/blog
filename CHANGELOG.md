@@ -5,6 +5,37 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Checked the external links that refused an automated check, and
+  replaced those that had died.**
+  - The first check of the live site's links found 16 that answered
+    automated requests with 403 or 429, or timed out.
+  - Confirmed working without a browser (11): the four YouTube videos,
+    through YouTube's oEmbed service; the two Harvard Business School
+    links and the DOI link, when requested with a browser's headers (the
+    Harvard links redirect to new addresses, which still work); and the
+    Inc., New York Times, Investopedia and Forbes articles, which the
+    Wayback Machine captured successfully within the last year.
+  - Checked by Robin in a browser (5): the Silicon Valley Business
+    Journal and VentureBeat articles in "Our Tech Startup Was Acquired"
+    work. (The Business Journal refuses visitors who use a VPN.) The
+    other three were dead.
+  - The Skills Matter page for the talk of 13 August 2020 returns 404. The
+    cheat sheet, "Essential Techniques for Leading Software Teams in the
+    Work From Home Era" and "Leadership References" now link to the
+    Wayback Machine's copy of 13 August 2022, marked "(archived copy)".
+    The recording that page embedded, Vimeo video 447829662, no longer
+    exists, so the archived page shows the talk's details but cannot play
+    it. The `videos` entry in the front matter of "Essential Techniques…",
+    which made the dead page the post's Open Graph video, was removed.
+  - Business Wire's press release on the acquisition of UserEvents now
+    redirects to Business Wire's newsroom. "Our Tech Startup Was
+    Acquired" now links to the Wayback Machine's copy of 3 October 2023,
+    which holds the full release, marked "(archived copy)".
+  - The same post's link to its original version on Robin's Tumblr blog
+    returns 404, and has no archived copy. The link was removed: the post
+    on this site is that article, and the site still redirects the Tumblr
+    post's old path to it.
+
 - **Revised "Work-From-Home Essentials Cheat Sheet", and replaced its
   dead link to BlueJeans.**
   - BlueJeans has been discontinued, and its domain no longer resolves.

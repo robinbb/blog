@@ -53,7 +53,7 @@ This is my useful list of resources and readings about leadership.
 
 ### Videos
 
-- ["Essential Techniques for Leading Software Teams in the Work From Home Era"](https://skillsmatter.com/skillscasts/14842-essential-techniques-for-leading-software-teams-in-the-work-from-home-era)
+- ["Essential Techniques for Leading Software Teams in the Work From Home Era"](https://web.archive.org/web/20220813052005/https://skillsmatter.com/skillscasts/14842-essential-techniques-for-leading-software-teams-in-the-work-from-home-era) (archived copy)
 - [How to build (and rebuild) trust](https://www.ted.com/talks/frances_frei_how_to_build_and_rebuild_trust)
   by Frances Fei, TED, 2018.
 

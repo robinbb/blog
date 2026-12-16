@@ -6,8 +6,6 @@ date: "2020-08-13"
 featured_image: "/images/robinbb-skills-matter-2020-08-13-promo.jpeg"
 images:
 - "/images/robinbb-skills-matter-2020-08-13-promo.jpeg"
-videos:
-- "https://skillsmatter.com/skillscasts/14842-essential-techniques-for-leading-software-teams-in-the-work-from-home-era"
 draft: false
 tags:
 - leadership
@@ -22,7 +20,7 @@ in the work-from-home era. This article identifies the new essential
 techniques.
 
 This is the blog post to accompany the Skills Matter talk of 13 August 2020,
-["Essential Techniques for Leading Software Teams in the Work From Home Era"](https://skillsmatter.com/skillscasts/14842-essential-techniques-for-leading-software-teams-in-the-work-from-home-era).
+["Essential Techniques for Leading Software Teams in the Work From Home Era"](https://web.archive.org/web/20220813052005/https://skillsmatter.com/skillscasts/14842-essential-techniques-for-leading-software-teams-in-the-work-from-home-era) (archived copy).
 
 <!--more-->
 

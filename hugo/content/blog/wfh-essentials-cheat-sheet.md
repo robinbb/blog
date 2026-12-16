@@ -21,7 +21,7 @@ change to working-from-home (WFH). These are recommended minimum requirements
 for WFH.
 
 This article accompanies the Skills Matter talk of 13 August 2020,
-["Essential Techniques for Leading Software Teams in the Work From Home Era"](https://skillsmatter.com/skillscasts/14842-essential-techniques-for-leading-software-teams-in-the-work-from-home-era).
+["Essential Techniques for Leading Software Teams in the Work From Home Era"](https://web.archive.org/web/20220813052005/https://skillsmatter.com/skillscasts/14842-essential-techniques-for-leading-software-teams-in-the-work-from-home-era) (archived copy).
 The [slides for the talk](/slides/robinbb-skills-matter-2020-08-13.pdf) are on
 this site.
 
