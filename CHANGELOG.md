@@ -5,6 +5,32 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Decided to keep publishing the empty Daily and Workout sections.**
+  - Every post in Daily and Workout is a draft, so `/daily/` and
+    `/workout/` are published as empty list pages and are listed in
+    `sitemap.xml`. The to-do item "Stop publishing empty sections"
+    proposed hiding them until they have published posts, or deleting
+    them.
+  - Robin chose to do neither: both sections stay published as they are.
+    The item was removed from `TODO.md` without any change to the site.
+
+- **Corrected three typos in "A New Beginning".**
+  - In `hugo/content/blog/a-new-daily-blog.md`, "defining and
+    communication their visions" became "defining and communicating their
+    visions", and "creating psychologically safety" became "creating
+    psychological safety".
+  - A missing full stop was added after "the problem getting in the way
+    of creating effective software teams".
+
+- **Wrote a description for "A New Beginning".**
+  - It was the only published blog post without a `description`, and as
+    the newest post it headed the Blog page and the RSS feed with an empty
+    summary. Its Open Graph, Schema.org and Twitter descriptions fell back
+    to the opening paragraphs of the post.
+  - The description, drawn from the post itself, reads: "Software leaders
+    need less help with leadership than with making working software, so
+    my writing now turns to teaching how to make software better."
+
 - **Fixed the broken link to `/about/`.**
   - The STL book page (`hugo/content/stl-book.md`) linked the author's
     name to `/about/`, which returned 404. It now links to the home page.
