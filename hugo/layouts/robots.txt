@@ -1,7 +1,13 @@
+{{- /*
+  robots.txt: a production build lets crawlers index the whole site, and
+  any other build lets them index nothing. It also points crawlers to the
+  sitemap.
+*/ -}}
 User-agent: *
-# robotstxt.org - if ENV production variable is false robots will be disallowed.
-{{ if eq (getenv "HUGO_ENV") "production" | or (eq .Site.Params.env "production")  }}
-  Disallow:
-{{ else }}
-  Disallow: /
-{{ end }}
+{{- if or (eq (getenv "HUGO_ENV") "production") (eq .Site.Params.env "production") }}
+Disallow:
+{{- else }}
+Disallow: /
+{{- end }}
+
+Sitemap: {{ "sitemap.xml" | absURL }}

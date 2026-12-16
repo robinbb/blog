@@ -5,6 +5,18 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Tidied `robots.txt`.**
+  - `hugo/layouts/robots.txt` emitted blank lines around an indented
+    `Disallow:`, and a comment about the template itself ("if ENV
+    production variable is false robots will be disallowed"). The file
+    now has no stray lines, and the explanation is a template comment,
+    which is not published.
+  - Added `Sitemap: https://robinbb.com/sitemap.xml`, after a blank
+    line, so that crawlers find the sitemap.
+  - As before, a production build allows crawlers everything
+    (`Disallow:`) and any other build allows them nothing
+    (`Disallow: /`); both were checked.
+
 - **Removed stray whitespace from the `<body>`.**
   - No HTML page has a blank or whitespace-only line, or trailing
     whitespace, any more. Every page had about 30 blank lines in its
