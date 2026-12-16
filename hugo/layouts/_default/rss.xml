@@ -2,39 +2,54 @@
   RSS feed. Only the Blog section has an RSS output (see the `outputs` in
   content/blog/_index.md); the site's home page and other sections have
   none.
+
+  RSS 2.0 gives an editor or author as an email address followed by the
+  person's name in parentheses.
 */ -}}
-{{- $pages := .RegularPages -}}
-{{- $limit := .Site.Config.Services.RSS.Limit -}}
-{{- if ge $limit 1 -}}
-{{- $pages = $pages | first $limit -}}
-{{- end -}}
-{{- $email := .Site.Params.email -}}
+{{- $pages := .RegularPages }}
+{{- $limit := .Site.Config.Services.RSS.Limit }}
+{{- if ge $limit 1 }}
+  {{- $pages = $pages | first $limit }}
+{{- end }}
+{{- $author := "" }}
+{{- with .Site.Params.email }}
+  {{- $author = . }}
+  {{- with $.Site.Params.author }}{{ $author = printf "%s (%s)" $author . }}{{ end }}
+{{- end }}
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>{{ .Params.rss_title | default .Title }}</title>
     <link>{{ .Permalink }}</link>
     <description>{{ .Description | default .Title }}</description>
-    {{ with .Site.Language.Locale }}<language>{{.}}</language>{{end}}
-    {{ with $email }}<managingEditor>{{.}}</managingEditor>{{end}}
-    {{ with .Site.Copyright }}<copyright>{{.}}</copyright>{{end}}
-    {{ if not .Date.IsZero }}
+    {{- with .Site.Language.Locale }}
+    <language>{{ . }}</language>
+    {{- end }}
+    {{- with $author }}
+    <managingEditor>{{ . }}</managingEditor>
+    {{- end }}
+    {{- with .Site.Copyright }}
+    <copyright>{{ . }}</copyright>
+    {{- end }}
+    {{- if not .Date.IsZero }}
     <lastBuildDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>
-    {{ end }}
-    {{- with .OutputFormats.Get "RSS" -}}
+    {{- end }}
+    {{- with .OutputFormats.Get "RSS" }}
     {{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}
-    {{- end -}}
-    {{- range $pages -}}
-    {{- if ne .Params.sitemap_exclude true -}}
+    {{- end }}
+    {{- range $pages }}
+    {{- if ne .Params.sitemap_exclude true }}
     <item>
       <title>{{ .Title }}</title>
       <link>{{ .Permalink }}</link>
       <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
-      {{ with $email }}<author>{{.}}</author>{{end}}
+      {{- with $author }}
+      <author>{{ . }}</author>
+      {{- end }}
       <guid>{{ .Permalink }}</guid>
-      <description>{{ .Description | html }}</description>
+      <description>{{ .Description }}</description>
     </item>
-    {{ end -}}
-    {{- end -}}
+    {{- end }}
+    {{- end }}
   </channel>
 </rss>

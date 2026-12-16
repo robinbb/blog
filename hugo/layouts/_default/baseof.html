@@ -31,8 +31,11 @@
     <link href="{{ relURL (printf "%s%s" "dist/" .) }}" rel="stylesheet">
     {{- end }}
     {{- block "favicon" . }}{{ partial "site-favicon.html" . }}{{ end }}
-    {{- /* The home page advertises the Blog feed, the site's only feed. */}}
-    {{- $feedPage := cond .IsHome (.Site.GetPage "/blog") . }}
+    {{- /*
+      The Blog's feed is the site's only feed. The Blog's own pages, its
+      posts and the home page advertise it.
+    */}}
+    {{- $feedPage := cond (or .IsHome (and .IsPage (eq .Section "blog"))) (.Site.GetPage "/blog") . }}
     {{- with $feedPage }}{{ with .OutputFormats.Get "RSS" }}
     <link href="{{ .RelPermalink }}" rel="alternate" type="application/rss+xml" title="{{ $feedPage.Params.rss_title | default $feedPage.Title }}">
     {{- end }}{{ end }}

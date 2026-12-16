@@ -1,7 +1,7 @@
 ---
 title: "Motivating Engagement"
 description: >-
-  Why care about employee engagement on software teams?"
+  Why care about employee engagement on software teams?
 date: "2020-07-27"
 tags:
 - leadership

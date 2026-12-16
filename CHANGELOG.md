@@ -5,6 +5,21 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Corrected the feed.**
+  - `managingEditor` and each item's `author` are now
+    `me@robinbb.com (Robin Bate Boerop)`, the form that RSS 2.0 expects,
+    in place of the bare address. The name comes from the site's
+    `author` parameter.
+  - `_default/rss.xml` now follows the whitespace rule in `AGENTS.md`:
+    the feed has one element per line and no blank lines, where it had
+    a whitespace-only line in the `channel` and an `<item>` run onto the
+    end of the `atom:link`.
+  - Blog posts now advertise the Blog's feed with
+    `<link rel="alternate" type="application/rss+xml">`, as the home page
+    and the Blog's list pages already did.
+  - Removed a stray quotation mark from the end of the description of
+    "Motivating Engagement", which showed in the feed and on the Blog.
+
 - **Described the images, and gave them dimensions.**
   - The profile photograph on the home, Interim CTO and Software Team
     Leadership pages had the `alt` text "RBB". It is now "Photograph of
