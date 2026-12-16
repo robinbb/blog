@@ -15,3 +15,9 @@
   from = "/index.xml"
   to = "/blog/index.xml"
   status = 301
+
+# The About page became the home page in 2024; keep old links working.
+[[redirects]]
+  from = "/about"
+  to = "/"
+  status = 301

@@ -5,6 +5,15 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Fixed the broken link to `/about/`.**
+  - The STL book page (`hugo/content/stl-book.md`) linked the author's
+    name to `/about/`, which returned 404. It now links to the home page.
+  - `/about/` was the site's page about Robin until April 2024, when its
+    content became the home page (commit `cd39873`); the page itself was
+    deleted in April 2026 (commit `743a7f6`). Because other sites may
+    still link to it, `netlify.toml` now redirects `/about` to `/` with
+    status 301.
+
 - **Removed the link to `ebzzry.io`, which now leads to a gambling site.**
   - "What is Nix?" (`hugo/content/blog/what-is-nix.md`) linked to "A
     Gentle Introduction to the Nix family" at `https://ebzzry.io/en/nix/`.

@@ -15,7 +15,7 @@ tags:
 
 ![RBB](/images/robinbb-profile-color.jpeg)
 
-By [Robin Bate Boerop](/about/).
+By [Robin Bate Boerop](/).
 
 This is the title of my
 [forthcoming book](https://leanpub.com/softwareteamleadership) that teaches how

@@ -8,13 +8,7 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Fix the broken link to `/about/`.**
-   - `hugo/content/stl-book.md` says "By [Robin Bate Boerop](/about/)",
-     but the site has no `/about/` page, so the link returns 404.
-   - Point it at the home page (`/`), which is the page about Robin, or
-     add a redirect from `/about/` in `netlify.toml`.
-
-2. **Write a description for "A New Beginning".**
+1. **Write a description for "A New Beginning".**
    - Add a `description` to the front matter of
      `hugo/content/blog/a-new-daily-blog.md`.
    - It is the only published blog post without one, so it has no
@@ -22,7 +16,7 @@ resulting changes to `public/` with it.
      `<description>` in the Blog's RSS feed. It is also the newest post,
      so it heads both the Blog page and the feed.
 
-3. **Stop publishing empty sections.**
+2. **Stop publishing empty sections.**
    - Every post in Daily and Workout is a draft, yet `/daily/` and
      `/workout/` are published as empty list pages, and both are listed
      in `sitemap.xml`.
@@ -30,7 +24,7 @@ resulting changes to `public/` with it.
      (for example with `build` options in a `_index.md` for each
      section), or delete the sections.
 
-4. **Give the 404 page a heading and a way back.**
+3. **Give the 404 page a heading and a way back.**
    - In `404.html`, use an `h1` such as "Page not found", a `<p>` for the
      message, and a link to the home page. At present the page is a bare
      sentence inside an `article`.
@@ -39,7 +33,7 @@ resulting changes to `public/` with it.
    - Remove the `define "header"` block, which only repeats what
      `baseof.html` already does.
 
-5. **Replace the dead link to the Gallup Q12 report.**
+4. **Replace the dead link to the Gallup Q12 report.**
    - `https://news.gallup.com/reports/191489/q12-meta-analysis-report-2016.aspx`
      returns 404.
    - It is cited in `blog/motivating-engagement.md` and
@@ -47,12 +41,12 @@ resulting changes to `public/` with it.
    - Replace it with the current location of the report, or an archived
      copy.
 
-6. **Replace or remove the dead link to BlueJeans.**
+5. **Replace or remove the dead link to BlueJeans.**
    - `https://www.bluejeans.com/` no longer resolves; the BlueJeans
      service has been discontinued.
    - It is listed in `blog/wfh-essentials-cheat-sheet.md`.
 
-7. **Check by hand the external links that refused an automated check.**
+6. **Check by hand the external links that refused an automated check.**
    - About a dozen links returned 403 or 429, or timed out, which is
      common for sites that block robots: Forbes, the New York Times,
      YouTube, Business Wire, Inc., Investopedia, the Harvard Business
@@ -60,11 +54,11 @@ resulting changes to `public/` with it.
      `doi.org` and Tumblr.
    - Open each in a browser, and replace only those that are really gone.
 
-8. **Avoid a double redirect for `/meet`.**
+7. **Avoid a double redirect for `/meet`.**
    - `/meet` redirects to `/contact`, which Netlify then redirects to
      `/contact/`. Change the target in `netlify.toml` to `/contact/`.
 
-9. **Rebuild the post summaries as a list of articles.**
+8. **Rebuild the post summaries as a list of articles.**
    - In `partials/summary.html` and the templates that loop over it
      (`partials/list-content.html`, `_default/taxonomy.html`,
      `_default/terms.html`), replace the three nested `div`s with
@@ -76,16 +70,16 @@ resulting changes to `public/` with it.
    - Omit the `<p>` when a post has no description, rather than emitting
      an empty `<p></p>`.
 
-10. **Rewrite the tag index (`/tags/`).**
-    - In `_default/terms.html`, the heading "Taxonomy Terms" comes after
-      the content it introduces, and the tag list sits outside the
-      `article` in a `div > section`.
-    - Each tag gets an `h2` followed by a full summary of every post with
-      that tag: more than 150 headings, with posts repeated many times.
-    - Replace it with `<h1>Tags</h1>` and a `<ul>` of tag links, each with
-      its post count (`{{ .Count }}`).
+9. **Rewrite the tag index (`/tags/`).**
+   - In `_default/terms.html`, the heading "Taxonomy Terms" comes after
+     the content it introduces, and the tag list sits outside the
+     `article` in a `div > section`.
+   - Each tag gets an `h2` followed by a full summary of every post with
+     that tag: more than 150 headings, with posts repeated many times.
+   - Replace it with `<h1>Tags</h1>` and a `<ul>` of tag links, each with
+     its post count (`{{ .Count }}`).
 
-11. **Fix the tag pages (for example `/tags/leadership/`).**
+10. **Fix the tag pages (for example `/tags/leadership/`).**
     - Make the title an `h1` rather than an `h2`, and then make the
       summary titles `h2`s, as on the list pages (pass `"level" 2` to
       `partials/summary.html`).
@@ -97,14 +91,14 @@ resulting changes to `public/` with it.
     - Remove the tags from `hugo/content/blog/_index.md`, which make the
       Blog index itself appear as a post under those tags.
 
-12. **Correct the heading levels inside blog posts.**
+11. **Correct the heading levels inside blog posts.**
     - Post headings in Markdown start at `###`, so each post jumps from
       `h1` to `h3`.
     - Change the top level of headings within posts to `##`, and shift the
       lower levels to match.
     - Check the other pages under `hugo/content/` for the same problem.
 
-13. **Give the parts of a blog post their proper elements.**
+12. **Give the parts of a blog post their proper elements.**
     - In `blog/single.html`, make the tag list the article's `<footer>`,
       or a `<nav aria-label="Tags">`, instead of `div#default-single-tags`.
     - In `partials/menu-contextual.html`, make the related-posts list an
@@ -117,7 +111,7 @@ resulting changes to `public/` with it.
     - Remove the " - " separators written into the reading-time and
       word-count `span`s; draw them with CSS if wanted.
 
-14. **Write the other missing descriptions.**
+13. **Write the other missing descriptions.**
     - A page without a `description` in its front matter has no
       description `<meta>` at all. These published pages ought to have
       one:
@@ -132,7 +126,7 @@ resulting changes to `public/` with it.
       drafts have none: 7 in `blog/`, all 8 in `daily/` and all 3 in
       `workout/`.
 
-15. **Remove stray whitespace from the `<body>`.**
+14. **Remove stray whitespace from the `<body>`.**
     - Apply the whitespace rule in `AGENTS.md`, which the `<head>` and the
       list pages already follow, to every template and partial that
       generates the `<body>`: one tag per line, consistently indented,
@@ -146,46 +140,46 @@ resulting changes to `public/` with it.
     - Doing this before the other `<body>` items keeps their diffs small;
       otherwise, clean up each template as it is changed for another item.
 
-16. **Tidy `robots.txt`.**
+15. **Tidy `robots.txt`.**
     - `hugo/layouts/robots.txt` emits stray blank lines and an indented
       `Disallow:` line, and its comment describes the template rather than
       the site.
     - Add `Sitemap: https://robinbb.com/sitemap.xml`, so that crawlers
       find the sitemap.
 
-17. **Consider real redirects for Hugo's alias pages.**
+16. **Consider real redirects for Hugo's alias pages.**
     - Aliases such as `/post/74880055672/our-tech-startup-was-acquired/`
       and `/blog/page/1/` are served as pages with a
       `<meta http-equiv="refresh">` and status 200.
     - Redirects in `netlify.toml` (status 301) would be cleaner for
       browsers and search engines.
 
-18. **Wrap the pagination in a `nav`.**
+17. **Wrap the pagination in a `nav`.**
     - In `partials/list-content.html`, put the re-indented output of
       Hugo's built-in `pagination.html` inside
       `<nav aria-label="Pagination">…</nav>`.
 
-19. **Fix the empty header on the home page.**
+18. **Fix the empty header on the home page.**
     - In `partials/site-header.html`, the home page's `header` contains
       only a spacer `div` with `&nbsp;`, which gives screen readers an
       empty banner landmark.
     - Either show the site nav on the home page as well, or omit the
       header there and create the space with CSS.
 
-20. **Remove redundant ARIA roles.**
+19. **Remove redundant ARIA roles.**
     - Remove `role="main"` (`_default/baseof.html`), `role="navigation"`
       (`partials/site-nav.html`) and `role="contentinfo"`
       (`partials/site-footer.html`); the elements already have these
       roles.
 
-21. **Remove unused IDs.**
+20. **Remove unused IDs.**
     - Almost every element carries an ID, such as `default-single-article`
       or `site-header-nav-wrapper`, left over from the Ananke theme.
     - Only `#default-single-content-wrapper` is used by the CSS
       (`hugo/theme-src/css/`). Remove the others, then rebuild the theme
       and check that nothing changes.
 
-22. **Simplify the footer.**
+21. **Simplify the footer.**
     - In `partials/site-footer.html`, mark up the copyright line as
       `<p><small>…</small></p>` instead of a bare `div`.
     - In `partials/social-follow.html`, give each link a single accessible
@@ -193,7 +187,7 @@ resulting changes to `public/` with it.
       attributes that repeat it, and fix the doubled em-dash ("——") in the
       current labels.
 
-23. **Replace other leftover markup.**
+22. **Replace other leftover markup.**
     - In `partials/list-content.html`, the `<section>` around `.Content`
       has no heading; make it a `div`.
     - Remove `partials/i18nlist.html`, which nothing uses.
