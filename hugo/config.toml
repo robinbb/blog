@@ -8,6 +8,7 @@ DefaultContentLanguage = "en"
 Paginate = 9
 enableRobotsTXT = true
 disableHugoGeneratorInject = true
+publishDir = "../public"
 
 [Author]
   name = "Robin Bate Boerop"

@@ -3,5 +3,5 @@
 set -eu
 
 MY_DIR="$(CDPATH='' cd "$(dirname "$0")" && pwd)"
-cd "$MY_DIR"/src/hugo
+cd "$MY_DIR"/hugo
 hugo server --bind 0.0.0.0 --disableFastRender "$@"

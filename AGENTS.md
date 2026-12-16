@@ -5,7 +5,7 @@ of the site, its layout and its build, read `README.md`.
 
 ## Building
 
-- Build the site with `./build`. Output goes to `src/hugo/public/`.
+- Build the site with `./build`. Output goes to `public/`.
 - Preview it locally with `./watch`.
 
 ## Development Workflow

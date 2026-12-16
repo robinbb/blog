@@ -1,9 +1,8 @@
 # netlify.toml
 
 [build]
-  base = "./src/"
-  command = "echo context: $HUGO_ENV && ../build"
-  publish = "./src/hugo/public/"
+  command = "echo context: $HUGO_ENV && ./build"
+  publish = "./public/"
 
 [context.production]
   environment = { HUGO_ENV = "production" }

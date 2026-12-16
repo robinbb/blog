@@ -14,13 +14,14 @@ Netlify.
 ## Repository Layout
 
 ```
-src/hugo/           Hugo project root
+hugo/               Hugo project root
   config.toml       Site configuration
   content/          Markdown content (blog posts, pages)
   layouts/          HTML templates and partials
   theme-src/        Custom theme source (has its own build script)
   static/           Static files, including the built theme CSS
   data/             Data files (asset manifests)
+public/             Generated site (build output, committed)
 build               Shell script: builds the theme, then runs Hugo
 watch               Shell script: runs the Hugo development server
 deploy              Shell script: runs `netlify deploy --prod`
@@ -39,9 +40,9 @@ automatically on entering the repository.
 ./build
 ```
 
-This builds the theme from `src/hugo/theme-src/`, concatenating its CSS
-into `src/hugo/static/dist/css/robinbb.css`, and then runs Hugo. Output goes
-to `src/hugo/public/`.
+This builds the theme from `hugo/theme-src/`, concatenating its CSS into
+`hugo/static/dist/css/robinbb.css`, and then runs Hugo. Output goes to
+`public/`, as set by `publishDir` in `hugo/config.toml`.
 
 ## Previewing Locally
 

@@ -10,3 +10,7 @@
 
 # Direnv cache
 /.direnv/
+
+# Hugo build artifacts
+/hugo/resources/
+/hugo/.hugo_build.lock
