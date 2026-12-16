@@ -45,6 +45,6 @@ Nixpkgs = Particular set of Nix expressions (packages)
 
 ## To Learn More
 
-- Blog post: [A Gentle Introduction to the Nix family](https://ebzzry.io/en/nix/)
+- Blog post: [A Gentle Introduction to the Nix family](https://web.archive.org/web/20210123223258/https://ebzzry.io/en/nix/) (archived copy)
 - Video: [Intro to Nix (presentation and discussion)](https://www.youtube.com/watch?v=D5Gq2wkRXpU) (1h 23m)
 - Nix manual: [Nix Package Manager Guide](https://nixos.org/nix/manual/)
