@@ -5,6 +5,22 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Wrote the other missing descriptions.**
+  - Wrote descriptions, drawn from their content, for the Contact page
+    (`contact.md`), the Daily and Workout sections (new `_index.md`
+    files in `daily/` and `workout/`) and the tag index (a new
+    `tags/_index.md`). Each page now has a description `<meta>`, and its
+    Open Graph, Schema.org and Twitter descriptions no longer fall back
+    to the site's description, or, on the Contact page, to its first
+    line.
+  - On the Daily, Workout and tag index pages the description also
+    appears beneath the title, as it does on the Blog page.
+  - The new `_index.md` files set the titles that Hugo had generated
+    ("Dailies", "Workouts" and "Tags"), because a section with an
+    `_index.md` and no `title` gets none.
+  - Instead of tracking the 18 drafts without descriptions, `AGENTS.md`
+    now asks for a description on every post before it is published.
+
 - **Gave the parts of a blog post their proper elements.**
   - The tags beneath a post (`blog/single.html`, `partials/tags.html`)
     are now the article's `<footer>`, holding a

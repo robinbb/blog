@@ -51,6 +51,9 @@ of the site, its layout and its build, read `README.md`.
   beneath the post's date.
 - For a new perspective or new data, write a new post instead, and link
   the old and new posts to each other.
+- Give every post a `description` before publishing it: without one, the
+  page has no description `<meta>`, and its summary on list pages has no
+  text beneath the title.
 - A post with a `featured_image` should also set `featured_image_alt` to
   a description of the image. Without it the image gets `alt=""`, which
   marks it as decorative.
