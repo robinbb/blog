@@ -34,7 +34,7 @@ Here, I explain how to better phrase those 12 survey questions for your
 software team.
 
 
-### The Term "At Work" Is Now Ambiguous
+## The Term "At Work" Is Now Ambiguous
 
 The phrase "at work" is used frequently in the Q12, but in the new world of
 work, the term is ambiguous.
@@ -54,7 +54,7 @@ Because of societal changes, language changes in the survey questions are
 required. The phrase "at work" must be revisited in each case.
 
 
-### Q01
+## Q01
 
 In this question about role clarity, the phrase "at work" is now ambiguous.
 
@@ -67,7 +67,7 @@ My suggested new phrasing is:
   > I know what ${companyName} expects of me.
 
 
-### Q02
+## Q02
 
 In this question, the concept of "materials" does not apply to software teams.
 The analogue for material, in the context of software teams, is information -
@@ -86,7 +86,7 @@ collect the relevant data:
   > ${companyName} work properly.
 
 
-### Q03
+## Q03
 
 In this question, the phrase "at work" again yields ambiguity. Must the "doing"
 occur at the office? What if "what I do best" is done at the office, but the
@@ -98,7 +98,7 @@ context - work-from-home, side hustles, and millenial work habits:
   > For ${companyName}, I have the opportunity to do what I do best every day.
 
 
-### Q04
+## Q04
 
 This question leaves open an opportunity for improvement - making it about the
 company or organization. My suggested phrasing:
@@ -111,7 +111,7 @@ respondent is giving information unrelated to the company or organization,
 which my phrasing avoids.
 
 
-### Q05
+## Q05
 
 This question could be more terse, and should avoid the "at work" phrasing
 mentioned above.
@@ -126,7 +126,7 @@ My suggested alternative phrasing:
   > Someone from ${companyName} seems to care about me as a person.
 
 
-### Q06
+## Q06
 
 In this question about opportunity to develop, the Gallup-standard "at work"
 phrasing should be removed for the reasons discussed above. I suggest:
@@ -134,7 +134,7 @@ phrasing should be removed for the reasons discussed above. I suggest:
   > Someone from ${companyName} encourages my development.
 
 
-### Q07
+## Q07
 
 In this question about opinions counting, we again should avoid "at work"
 phrasing. My alternative:
@@ -142,7 +142,7 @@ phrasing. My alternative:
   > In ${companyName}, my opinions seem to count.
 
 
-### Q08
+## Q08
 
 In this question, the phrase "my company" is ambiguous. Do you mean the
 respondent's side hustle business? Even if not, does the respondent even
@@ -162,7 +162,7 @@ My suggestions give rise to this new phrasing:
   > ${companyName} is important.
 
 
-### Q09
+## Q09
 
 The phrase "my associates or fellow employees" gives rise to so much ambiguity,
 I am surprised that it persists in the Q12. Is the respondent being asked
@@ -182,14 +182,14 @@ My suggested alternative phrasing:
   > ${companyName}.
 
 
-### Q10
+## Q10
 
 Change "at work" like so:
 
   > I have a best friend at ${comanyName}.
 
 
-### Q11
+## Q11
 
 Change "at work" as above, and also clarify that it is the respondent's
 progress on company-related matters that is significant:
@@ -198,7 +198,7 @@ progress on company-related matters that is significant:
    > progress at ${companyName}.
 
 
-### Q12
+## Q12
 
 Change "at work" to specify that we are interested in the context of activities
 done for the company:
@@ -207,7 +207,7 @@ done for the company:
   > ${companyName}.
 
 
-### Caveat
+## Caveat
 
 This is my best effort to update the Q12 for the modern work environment.
 

@@ -16,12 +16,12 @@ This is my useful list of resources and readings about leadership.
 <!--more-->
 
 
-### Blogs
+## Blogs
 
 - [robinbb.com](/tags/leadership/)
 
 
-### Articles
+## Articles
 
 - ["What Leaders Really Do"](https://hbr.org/2001/12/what-leaders-really-do)
   by retired Harvard Business School professor John P. Kotter, in Harvard
@@ -46,25 +46,25 @@ This is my useful list of resources and readings about leadership.
 [3]: https://web.archive.org/web/20201011201508/https://news.gallup.com/reports/191489/q12-meta-analysis-report-2016.aspx
 
 
-### Twitter
+## Twitter
 
 [@EntryLevelRebel](https://twitter.com/EntryLevelRebel) (Jessica Stillman, "Inc.") - Career development, leadership, happiness.
 
 
-### Videos
+## Videos
 
 - ["Essential Techniques for Leading Software Teams in the Work From Home Era"](https://web.archive.org/web/20220813052005/https://skillsmatter.com/skillscasts/14842-essential-techniques-for-leading-software-teams-in-the-work-from-home-era) (archived copy)
 - [How to build (and rebuild) trust](https://www.ted.com/talks/frances_frei_how_to_build_and_rebuild_trust)
   by Frances Fei, TED, 2018.
 
 
-### Books
+## Books
 
 - ["Why Work Sucks and How to Fix It: The Results-Only Revolution"][work-sucks] describes the results-only work environment (ROWE).
 
 [work-sucks]: https://www.amazon.com/Why-Work-Sucks-How-Fix/dp/1591842921
 
 
-### Podcasts
+## Podcasts
 
 - [John Maxwell Company Executive Leadership Podcast](https://soundcloud.com/the-john-maxwell-company)

@@ -32,7 +32,7 @@ data engineering team”), along with the business context, was somehow
 sufficient to act as a guide for strategic decisions. It was not.
 
 
-### Example Decision
+## Example Decision
 
 To understand how a defined mission is required to make good decisions,
 consider this: Suppose that you are tasked with leading a software team in a
@@ -54,7 +54,7 @@ team’s expertise in the competing company’s product.
 These are drastically different courses of action.
 
 
-### Define Your Team’s Mission
+## Define Your Team’s Mission
 
 Without a clearly defined mission, you may make the wrong decision. It is
 impossible to ensure that leadership decisions are made correctly in the

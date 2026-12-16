@@ -49,7 +49,7 @@ Entire books have been written on the subject of psychological safety; I agree
 with [this choice of the best 3](http://cavemaninasuit.com/best-books-psychological-safety/).
 
 
-### Learn More
+## Learn More
 
 - Video: [Building a psychologically safe workplace](https://www.youtube.com/watch?v=LhoLuui9gX8)
   by Amy Edmondson and TEDxTalks.

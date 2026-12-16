@@ -50,7 +50,7 @@ To build and maintain trust with another, ask yourself:
    in my interactions?
 
 
-### Learn More
+## Learn More
 
 - [How to build (and rebuild) trust](https://www.ted.com/talks/frances_frei_how_to_build_and_rebuild_trust)
   by Frances Fei, TED, 2018 (video).

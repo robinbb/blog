@@ -46,19 +46,19 @@ remotely.
 Slides for this talk are [here](/slides/robinbb-skills-matter-2020-08-13.pdf).
 
 
-### Context, Part 1: Work-From-Home Needs
+## Context, Part 1: Work-From-Home Needs
 
 Please see the separate blog post on
 [work-from-home essentials](/blog/wfh-essentials-cheat-sheet).
 
 
-### Context, Part 2: Leadership
+## Context, Part 2: Leadership
 
 Please see the separate blog post on
 [leadership](/blog/leadership).
 
 
-### Essential Techniques for Leading Remote Teams
+## Essential Techniques for Leading Remote Teams
 
 Understanding the activities of leadership gives us the grounding required to
 question what about leadership must change in a remote work setting versus a
@@ -89,7 +89,7 @@ environment.
 7. Reach outside the company.
 
 
-#### Recognize What Was Previously Communicated With Body Language
+### Recognize What Was Previously Communicated With Body Language
 
 It is very easy to be oblivious to what is being communicated with body
 language. The new communication media used after the transition to WFH - chat,
@@ -106,7 +106,7 @@ environment. You must be conscious of this and compensate by being more
 explicit about thoughts and feelings when communicating.
 
 
-#### Document The Vision
+### Document The Vision
 
 Leaders maintain the vision.  Is your company vision documented? Where is it?
 Is your project's vision documented? Where can team members read that?
@@ -115,7 +115,7 @@ While there may be a vision, when working from home it is easier to lose track
 of it. Make it front-and-center for your team members.
 
 
-#### Use ROWE
+### Use ROWE
 
 Grant autonomy. Institute a results-only work environment. Evaluate employees
 according to the work done, not how or when they do it.
@@ -134,7 +134,7 @@ Results-oriented work environments (ROWEs) are described in the book
 [work-sucks]: https://www.amazon.com/Why-Work-Sucks-How-Fix/dp/1591842921
 
 
-#### Over-Communicate
+### Over-Communicate
 
 Don't be afraid of repeating communications that assist with your leadership.
 Being thought of as "a repetitive person" is better than employees becoming
@@ -147,7 +147,7 @@ wordy, more laborious, and more time consuming. Allow for this.
 Over-communicate. Repeat important messages often. 
 
 
-#### Demonstrate Exemplary Remote Tool Use
+### Demonstrate Exemplary Remote Tool Use
 
 Show by example how best to use the remote work tools (messaging, video
 calls, asynchronous work). Become a model online communicator.
@@ -164,7 +164,7 @@ Also, recognize that the current pandemic (as I write this in 2020) is not
 pandemic. Employers can help by minimizing stressors from work.
 
 
-#### Watch For Work-From-Home Habit Problems
+### Watch For Work-From-Home Habit Problems
 
 If you care about your team, which you must do in order to inspire the trust
 required to lead, then you will help them to remain healthy as they work from
@@ -181,7 +181,7 @@ Lack of body language cues means that you must ask about these things directly,
 and discuss. Be careful not to pry.
 
 
-#### Revisit How You Build Trust
+### Revisit How You Build Trust
 
 Consider how you build trust with empathy. Ask "have my behaviours been
 consistent with someone who is empathetic with the other?" "What have I done to
@@ -197,7 +197,7 @@ and my ideas?" "Have I been authentic and congruent in my interactions?" "How
 is this authenticity made visible in the WFH context?"
 
 
-#### Reach Outside the Company
+### Reach Outside the Company
 
 Take the opportunity to reach outside your organization for help. Now that
 "coming to the office" is no longer a requirement of the outside help, it is
@@ -207,7 +207,7 @@ engagements. Reconsider whether that internal job, which will take months to
 hire for, can be partially filled by a consultant.
 
 
-#### Further Reading
+## Further Reading
 
 - https://hbr.org/2020/07/the-implications-of-working-without-an-office
 - https://www.law.northwestern.edu/faculty/fulltime/nadler/Morris_Nadler_SchmoozeOrLose.pdf

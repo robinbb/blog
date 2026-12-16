@@ -63,7 +63,7 @@ The questions defining the categories are (the driver questions):
     "The demands of my workload are manageable."
 
 
-### Accomplishment
+## Accomplishment
 
 A sense of accomplishment strongly influences an employee's perception of their
 competence.  Everyone desires to feel competent; it is human nature.
@@ -79,7 +79,7 @@ competence is being fueled by a sense of accomplishment.
 There is no analogue to this question in the Gallup Q12.
 
 
-### Autonomy
+## Autonomy
 
 Controlling an employee's behaviour decreases intrinsic motivation, in general.
 Autonomy refers to the degree of absence of behaviour control.
@@ -90,7 +90,7 @@ statement "I'm given enough freedom to decide how to do my work."
 There is no analogue to this question in tha Gallup Q12.
 
 
-### Environment
+## Environment
 
 The physical work environment (the office) can profoundly affect work
 performance and employee mood.
@@ -102,7 +102,7 @@ employees to what extent they agree with the statement "My physical work
 environment contributes positively to my ability to do my job."
 
 
-### Freedom Of Opinions
+## Freedom Of Opinions
 
 As social creatures, we human beings desire to belong to a group.  We do not
 feel like we belong to a group if we cannot be ourselves - to express our
@@ -119,7 +119,7 @@ Peakon's main driver question is directly analagous to Gallup's less formally
 phrased Q07 - "In ${companyName}, my opinions seem to count."
 
 
-### Goal-Setting
+## Goal-Setting
 
 Peakon asks the employee to what degree they agree with the statemest "At work,
 I know what I'm expected to deliver."
@@ -133,7 +133,7 @@ the company may be seeking _behaviour_ more than _results_. So, the Peakon
 statement is measuring something different than the nearest Gallup equivalent.
 
 
-### Growth
+## Growth
 
 Peakon's main driver statement for measuring growth is "I feel that I'm growing
 professionally."
@@ -155,7 +155,7 @@ has talked to the employee about progress. Peakon's sub-driver statements for
 the growth driver may measure these.
 
 
-### Management Support
+## Management Support
 
 Peakon's main driver statement is "My manager provides me with the support I
 need to complete my work."
@@ -167,7 +167,7 @@ This is an important difference. Gallup is indicating here that the care does
 not need to come from the manager, while Peakon is indicating that it does.
 
 
-### Meaningful Work
+## Meaningful Work
 
 Peakon's "The work I do is meaningful to me." 
 
@@ -176,7 +176,7 @@ what I do best every day." That is to say, there is no good analogue for this
 Peakon statement in the Gallup Q12.
 
 
-### Organisational Fit
+## Organisational Fit
 
 Peakon attempts to measure the employee's perceived fit between their values an those of the organisation.
 
@@ -189,7 +189,7 @@ We can conclude that Gallup does not believe in the meaningfulness of the
 metrics that Peakon is collecting for the Organisational Fit driver.
 
 
-### Peer Relationships
+## Peer Relationships
 
 Peakon's driver statement is "I can count on my coworkers to help out when needed."
 
@@ -201,7 +201,7 @@ Notably, the Gallup Q10 is absent from Peakon. It is "I have a best friend at
 ${companyName}." !
 
 
-### Recognition
+## Recognition
 
 Peakon's main driver statement is "if I do great work, I know that it will be recognised."
 
@@ -215,12 +215,12 @@ Gallup is forcing the employee to question their own prediction by simply
 giving an historical fact.
 
 
-### Reward
+## Reward
 
 It is notable that Gallup does not ask about reward or compensation.
 
 
-### Strategy
+## Strategy
 
 Peakon's main driver statement is "the overall business goals and strategies set by senior leadership are taking ${companyName} in the right direction."
 
@@ -230,13 +230,13 @@ This question is about how the employee feels about their own work; it is not
 about the strategies and goals of the company.
 
 
-### Workload
+## Workload
 
 Peakon measures opinions about workload with "the demands of my workload are
 manageable". Whereas, Gallup does not attempt to measure any such thing.
 
 
-### References
+## References
 
 https://help.peakon.com/en/articles/100737-question-library-and-theory-references
 https://peakon.com/us/blog/workplace-culture/the-45-questions-your-employee-engagement-survey-needs/
@@ -265,7 +265,7 @@ Here, I explain how to better phrase those 12 survey questions for your
 software team.
 
 
-### The Term "At Work" Is Now Ambiguous
+## The Term "At Work" Is Now Ambiguous
 
 The phrase "at work" is used frequently in the Q12, but in the new world of
 work, the term is ambiguous.
@@ -285,7 +285,7 @@ Because of societal changes, language changes in the survey questions are
 required. The phrase "at work" must be revisited in each case.
 
 
-### Q01
+## Q01
 
 In this question about role clarity, the phrase "at work" is now ambiguous.
 
@@ -298,7 +298,7 @@ My suggested new phrasing is:
   > I know what ${companyName} expects of me.
 
 
-### Q02
+## Q02
 
 In this question, the concept of "materials" does not apply to software teams.
 The analogue for material, in the context of software teams, is information -
@@ -317,7 +317,7 @@ collect the relevant data:
   > ${companyName} work properly.
 
 
-### Q03
+## Q03
 
 In this question, the phrase "at work" again yields ambiguity. Must the "doing"
 occur at the office? What if "what I do best" is done at the office, but the
@@ -329,7 +329,7 @@ context - work-from-home, side hustles, and millenial work habits:
   > For ${companyName}, I have the opportunity to do what I do best every day.
 
 
-### Q04
+## Q04
 
 This question leaves open an opportunity for improvement - making it about the
 company or organization. My suggested phrasing:
@@ -342,7 +342,7 @@ respondent is giving information unrelated to the company or organization,
 which my phrasing avoids.
 
 
-### Q05
+## Q05
 
 This question could be more terse, and should avoid the "at work" phrasing
 mentioned above.
@@ -357,7 +357,7 @@ My suggested alternative phrasing:
   > Someone from ${companyName} seems to care about me as a person.
 
 
-### Q06
+## Q06
 
 In this question about opportunity to develop, the Gallup-standard "at work"
 phrasing should be removed for the reasons discussed above. I suggest:
@@ -365,7 +365,7 @@ phrasing should be removed for the reasons discussed above. I suggest:
   > Someone from ${companyName} encourages my development.
 
 
-### Q07
+## Q07
 
 In this question about opinions counting, we again should avoid "at work"
 phrasing. My alternative:
@@ -373,7 +373,7 @@ phrasing. My alternative:
   > In ${companyName}, my opinions seem to count.
 
 
-### Q08
+## Q08
 
 In this question, the phrase "my company" is ambiguous. Do you mean the
 respondent's side hustle business? Even if not, does the respondent even
@@ -393,7 +393,7 @@ My suggestions give rise to this new phrasing:
   > ${companyName} is important.
 
 
-### Q09
+## Q09
 
 The phrase "my associates or fellow employees" gives rise to so much ambiguity,
 I am surprised that it persists in the Q12. Is the respondent being asked
@@ -413,14 +413,14 @@ My suggested alternative phrasing:
   > ${companyName}.
 
 
-### Q10
+## Q10
 
 Change "at work" like so:
 
   > I have a best friend at ${comanyName}.
 
 
-### Q11
+## Q11
 
 Change "at work" as above, and also clarify that it is the respondent's
 progress on company-related matters that is significant:
@@ -429,7 +429,7 @@ progress on company-related matters that is significant:
    > progress at ${companyName}.
 
 
-### Q12
+## Q12
 
 Change "at work" to specify that we are interested in the context of activities
 done for the company:
@@ -438,7 +438,7 @@ done for the company:
   > ${companyName}.
 
 
-### Caveat
+## Caveat
 
 This is my best effort to update the Q12 for the modern work environment.
 

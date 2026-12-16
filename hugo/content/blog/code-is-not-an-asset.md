@@ -23,7 +23,7 @@ use the term “code” to refer to software source that implements features but
 that is not “tests”. In other words, “code” is non-test software.
 
 
-### Technical Debt
+## Technical Debt
 
 In the software world, we have all heard of “technical debt”. It is some
 property that your code has in some measure, and it is “paid down” with
@@ -46,7 +46,7 @@ debt.
 But, “tech debt” is not really debt.
 
 
-### Liabilities
+## Liabilities
 
 Debt is easy to understand. It is a financial contract in which there is an
 obligation to pay money (or some value) in the future. Everyone understands
@@ -75,7 +75,7 @@ pay the expense of fixing them.
 So, code is a contingent liability.
 
 
-### Tech Debt Is Really Unhedged Call Options
+## Tech Debt Is Really Unhedged Call Options
 
 “Technical debt” is not like a loan. Loans have known repayment schedules and
 amounts. Bugs arise from code at unknown times with unknown quantities of
@@ -86,7 +86,7 @@ explained by
 [blogger Steve Freeman](https://web.archive.org/web/20200930041637/https://www.higherorderlogic.com/2010/07/23/bad-code-isnt-technical-debt-its-an-unhedged-call-option/).
 
 
-### Conclusion
+## Conclusion
 
 In the world of software, the goal is working features, not lines of source
 code. Working tests that prove the continued existence of those features behave

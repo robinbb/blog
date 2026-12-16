@@ -33,6 +33,6 @@ echo "LABEL=Nix /nix apfs rw" | sudo tee -a /etc/fstab
 sh <(curl -L https://nixos.org/nix/install) --daemon
 ```
 
-### Credits
+## Credits
 
 - https://github.com/NixOS/nix/issues/2925#issuecomment-539570232

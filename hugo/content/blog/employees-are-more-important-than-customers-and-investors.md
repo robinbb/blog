@@ -45,7 +45,7 @@ to work remotely; they need to feel that concerns about work situations are
 being heard.
 
 
-### More Important Than Your Customers
+## More Important Than Your Customers
 
 How is it, do you think, that your customers become satisfied, if not by your
 employees?  How well will disengaged employees satisfy customers?
@@ -69,7 +69,7 @@ So, to satisfy customers, you must satisfy employees. Employees come first, not
 the customers!
 
 
-### More Important Than Your Investors
+## More Important Than Your Investors
 
 Having a strong, engaged team is more important than your relationship with
 your investors.
@@ -100,13 +100,13 @@ prioritize correctly.  Strong, engaged teams are more important than satisfied
 investors, when push comes to shove.
 
 
-### Priorities
+## Priorities
 
 Employee engagement is more important than your customers, and more important
 than your investors, now more than ever. Make decisions accordingly.
 
 
-### Further Reading
+## Further Reading
 
 - [Employee Engagement][1]
 - [Why Care About Employee Engagement on Software Teams?][2]

@@ -20,14 +20,14 @@ team.
 <!--more-->
 
 
-### What is Leadership?
+## What is Leadership?
 
 Leadership is the practice of social influence. The function of leadership is
 to produce change. The skills of leadership are those required to attain the
 influence sufficient to produce that change.
 
 
-#### What Leadership Is Not
+### What Leadership Is Not
 
 Leadership is not defined by seniority, title, or position in a company's
 hierarchy. One does not need a title to lead. Granted, a title gives one social
@@ -38,7 +38,7 @@ Leadership is not defined by the possession of any certain personal attributes.
 No specific personality characteristics are required to lead.
 
 
-#### Leadership versus Management
+### Leadership versus Management
 
 Leadership and management are not the same thing. They are distinct but
 complementary systems of action. Managers add structure and promote stability
@@ -55,7 +55,7 @@ Management controls and problem-solves.
 Leadership motivates and inspires.
 
 
-### The Purpose of Leadership
+## The Purpose of Leadership
 
 The purpose of leadership is to effect positive change.  It is for creating a
 great mission, for aligning to that mission, and for inspiring to accomplish
@@ -67,7 +67,7 @@ as a proxy. Engaged teams are 4 times more likely to be successful than
 disengaged ones.)
 
 
-### The Skills of Leadership
+## The Skills of Leadership
 
 Leaders must be great communicators. Leaders must understand people very well;
 they must have emotional intelligence.
@@ -77,7 +77,7 @@ for constructing a vision. They must have imagination for creating the vision.
 They must have the ability to communicate the vision.
 
 
-### Leadership Activities
+## Leadership Activities
 
 We can deduce from the above what leaders do. They:
 
@@ -92,13 +92,13 @@ We can deduce from the above what leaders do. They:
 - Make change in other ways
 
 
-### More Primers Related to Leadership
+## More Primers Related to Leadership
 
 - [On Trust](/blog/trust/)
 - [Employee Engagement](/blog/engagement-for-software-teams/)
 
 
-### Further Reading
+## Further Reading
 
 - ["What Leaders Really Do"](https://hbr.org/2001/12/what-leaders-really-do)
   by retired Harvard Business School professor John P. Kotter, in Harvard

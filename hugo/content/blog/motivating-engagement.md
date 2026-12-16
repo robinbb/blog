@@ -15,7 +15,7 @@ It is important for members of your software team to be *engaged*.
 
 <!--more-->
  
-### Team Performance
+## Team Performance
 
 In 2016, in an exploration of the prediction of team success, Gallup performed
 [a pertinent meta analysis][1] of teams for which there was both team
@@ -39,7 +39,7 @@ studied 1.8 million employees][2] since 1997 to deduce the precise relationship
 between engagement and results.
 
 
-### Trust and Team Leadership
+## Trust and Team Leadership
 
 To lead is to socially influence. Developing social influence requires being
 trusted. Trust is engendered by authenticity, well explained logical thinking,
@@ -58,7 +58,7 @@ required to lead.
 That is why leaders should care about employee engagement.
 
 
-### Learn More
+## Learn More
 
 - [Gallup's "Moneyball for Business: Employee Engagement Meta-Analysis"][1]
 - [Gallup Q12 Meta-Analysis Report][2] (archived copy)

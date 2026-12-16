@@ -45,7 +45,7 @@ the workplace:
 Avoid toxic workers on your team. If you have a toxic team member, act
 promptly.
 
-### Learn More
+## Learn More
 
   - [Harvard Research Proves Toxic Employees Destroy Your Culture and Your Bottom Line](https://www.inc.com/marissa-levin/harvard-research-proves-toxic-employees-destroy-your-culture-your-bottom-line.html)
   - [Hazard Warning: The Unacceptable Cost of Toxic Workers](https://hbswk.hbs.edu/item/hazard-warning-the-unacceptable-cost-of-toxic-workers)

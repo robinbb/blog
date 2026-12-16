@@ -5,6 +5,24 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Corrected the heading levels inside blog posts.**
+  - The headings in 14 posts (13 published, one draft) started at `###`,
+    so each of those posts jumped from its title, an `h1`, to `h3`. Each
+    heading moved up one level: `###` to `##` and `####` to `###`. The
+    other published pages already started at `##`.
+  - In "Essential Techniques for Leading Software Teams in the Work From
+    Home Era", "Further Reading" had been a sub-heading of the last
+    section. It is now a section of its own (`##`).
+  - Every page now starts with an `h1` and skips no level. The anchors
+    of the headings are unchanged, because Hugo derives them from the
+    heading text.
+  - Two changes are visible: the top-level headings in those posts are
+    larger, matching the posts that already used `##`, and the former
+    `h4`s in two posts now take the centred style that
+    `#default-single-content-wrapper` gives to `h2` and `h3`.
+  - Five drafts open with a duplicate `#` title. They are left for the
+    new to-do item "Remove the duplicate titles from the drafts".
+
 - **Fixed the tag pages (for example `/tags/leadership/`).**
   - The title of each tag page is now an `h1` in a `<header>`, as on the
     list pages, rather than an `h2`, and the post titles beneath it are

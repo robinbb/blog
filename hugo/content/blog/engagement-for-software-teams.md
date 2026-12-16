@@ -19,7 +19,7 @@ software teams.
 <!--more-->
 
 
-### What is Employee Engagement?
+## What is Employee Engagement?
 
 Employee engagement is the emotional commitment an employee has to the company
 and its mission.
@@ -43,7 +43,7 @@ More scientifically, an employee's degree of engagement is defined by an their
 responses to [certain questions on a survey][1].
 
 
-### Why Care About Employee Engagement?
+## Why Care About Employee Engagement?
 
 High engagement leads to:
 
@@ -55,7 +55,7 @@ So, an employee-centric culture that promotes employee engagement is good for
 business.
 
 
-### More About Employee Engagement on Software Teams
+## More About Employee Engagement on Software Teams
 
 - [Why Care About Employee Engagement on Software Teams?][2]
 - [Questions for Measuring Software Team Engagement][1]
