@@ -5,6 +5,17 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Omitted the empty content section from list pages.**
+  - `partials/list-content.html` emitted an empty
+    `<section id="default-list-section-content">` on the Blog, Daily and
+    Workout pages, none of which has content of its own. It now emits
+    the content only when there is some, and in a `div`, since it has no
+    heading. `_default/term.html` likewise puts a tag page's content,
+    if any, in a `div` rather than a `section`.
+  - The empty section's padding (`pv3 pv4-l`) had made the gap between
+    a page's heading and its list of posts. The list now has an equal
+    top margin (`mt4 mt5-l`), so the layout is unchanged.
+
 - **Tidied the sitemap.**
   - `_default/sitemap.xml` now follows the whitespace rule in
     `AGENTS.md`. The sitemap had 93 whitespace-only lines; it now has

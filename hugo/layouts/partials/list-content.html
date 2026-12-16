@@ -15,13 +15,15 @@
      >{{ . }}</p>
     {{- end }}
   </header>
-  <section
+  {{- with .Content }}
+  <div
    id="default-list-section-content"
    class="cf ph3 ph5-l pv3 pv4-l tc center measure-wide lh-copy"
-   >{{ .Content }}</section>
+   >{{ . }}</div>
+  {{- end }}
   {{- with .Paginator.Pages }}
   <ul
-   class="flex-ns flex-wrap justify-between list pl0 mv0"
+   class="flex-ns flex-wrap justify-between list pl0 mt4 mt5-l mb0"
    >
     {{- range . }}
     <li
