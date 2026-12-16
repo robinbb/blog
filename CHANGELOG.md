@@ -5,6 +5,21 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Rewrote the tag index (`/tags/`).**
+  - `_default/terms.html` gave each tag an `h2` followed by a full
+    summary of every post with that tag: more than 150 headings, with
+    posts repeated many times. Its only other heading, "Taxonomy Terms",
+    came after the content it introduced, and the tags sat outside the
+    page's `article`.
+  - The page now has an `h1` ("Tags") and an alphabetical `<ul>` of
+    links to the tag pages, each followed by its number of posts. The
+    generated page shrank from 1,748 lines to 183.
+  - The template follows the whitespace rule in `AGENTS.md`.
+  - Five tags count one page too many, because the Blog index itself
+    has them: DevOps and Leadership, and three tags that only the Blog
+    index has (Blog, Software Development and Software Engineering).
+    "Fix the tag pages" removes them.
+
 - **Rebuilt the post summaries as a list of articles.**
   - Each summary, in `partials/summary.html`, is now an `<article>` with
     its heading, the post's date in a `<time datetime="…">` element,
