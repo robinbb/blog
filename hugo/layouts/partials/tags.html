@@ -2,9 +2,10 @@
   The page's tags, as a list of links. The output has no leading or
   trailing newline.
 */ -}}
-<div
+<nav
  id="partials-tags"
  class="bt b--gray nested-list-reset"
+ aria-label="Tags"
  ><ul
    class="pa0 list"
    >
@@ -17,5 +18,5 @@
        >{{ . }}</a></li>
   {{- end }}
   </ul>
-</div>
+</nav>
 {{- /* No trailing newline. */ -}}

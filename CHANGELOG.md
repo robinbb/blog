@@ -5,6 +5,33 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Gave the parts of a blog post their proper elements.**
+  - The tags beneath a post (`blog/single.html`, `partials/tags.html`)
+    are now the article's `<footer>`, holding a
+    `<nav aria-label="Tags">`, in place of two `div`s. A post without
+    tags no longer produces an empty list.
+  - The related posts (`partials/menu-contextual.html`) are now an
+    `<aside>` with a visible heading, "Related posts" (an `h2`), which
+    labels it. The aside stays inside the `article`, in the same column
+    as before, rather than moving after it as the to-do item proposed:
+    within an article, an `aside` means content related to that article,
+    which is what it holds, and moving it would have broken the layout of
+    the two columns.
+  - The table of contents, shown when a post sets `toc: true`, keeps its
+    `div`: Hugo already renders it as a `<nav id="TableOfContents">`,
+    which now gets `aria-label="Contents"`. No post uses it at present;
+    it was tested by turning it on in one post temporarily.
+  - The featured image takes its `alt` text from a new front-matter
+    parameter, `featured_image_alt`, and has `alt=""`, marking it as
+    decorative, when that is not set. The three published posts with a
+    featured image now have one: "What is Nix?" and "Install Nix on macOS
+    Catalina" (the Nix logo) and "Essential Techniques for Leading
+    Software Teams in the Work From Home Era" (the Skills Matter
+    announcement of the talk). `AGENTS.md` now asks for it.
+  - The reading time and word count, which no page shows at present,
+    are now a single `<p>` ("5 minutes read, 1200 words") in place of
+    two `span`s with " - " written into them.
+
 - **Corrected the heading levels inside blog posts.**
   - The headings in 14 posts (13 published, one draft) started at `###`,
     so each of those posts jumped from its title, an `h1`, to `h3`. Each

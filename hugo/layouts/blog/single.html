@@ -39,14 +39,16 @@
               page's front matter.
             */}}
             {{- if or (eq (.Param "show_reading_time") true) (eq $section.Params.show_reading_time true) }}
-            <span class="mv4 dib tracked"> - {{ .ReadingTime }} minutes read</span>
-            <span class="mv4 dib tracked"> - {{ .WordCount }} words</span>
+            <p
+             class="mv4 tracked"
+             >{{ .ReadingTime }} minutes read, {{ .WordCount }} words</p>
             {{- end }}
             {{- with $featured_image }}
             <div
              class="w-100 mb3"
              ><img
                src="{{ trim . "/" | absURL }}"
+               alt="{{ $.Params.featured_image_alt }}"
                class="img"
                ></div>
             {{- end }}
@@ -55,15 +57,19 @@
            id="default-single-content-wrapper"
            class="fn fl-l w-50-l nested-copy-line-height lh-copy nested-links nested-img"
            >{{ .Content }}</div>
-          <div
+          {{- with .Params.tags }}
+          <footer
            id="default-single-tags"
            class="fn fl-l w-50-l pr3-l tr"
-           >{{ replace (partial "tags.html" .) "\n" "\n            " | safeHTML }}
-          </div>
+           >{{ replace (partial "tags.html" $) "\n" "\n            " | safeHTML }}
+          </footer>
+          {{- end }}
+          {{- with partial "menu-contextual.html" . }}
           <div
            id="default-single-contextualenu"
            class="fn fl-l w-50-l tl"
-           >{{ replace (partial "menu-contextual.html" .) "\n" "\n            " | safeHTML }}
+           >{{ replace . "\n" "\n            " | safeHTML }}
           </div>
+          {{- end }}
         </article>
 {{- end -}}

@@ -2,25 +2,31 @@
   The page's table of contents, if `toc: true` is set in its front matter
   (https://gohugo.io/content-management/toc/), followed by related pages
   (https://gohugo.io/content-management/related-content/). Each block
-  starts on a new line; the output has no trailing newline.
+  starts on a new line; the output has no trailing newline, and is empty
+  if there is neither.
 */ -}}
 {{- if .Params.toc }}
 <div
  class="bg-light-gray pa3 nested-list-reset nested-copy-line-height nested-links"
  ><p class="b mb3">{{ i18n "whatsInThis" . }}</p>
-  {{ replace .TableOfContents "\n" "\n  " | safeHTML }}
+  {{ replace (replace .TableOfContents `<nav id="TableOfContents">` `<nav id="TableOfContents" aria-label="Contents">`) "\n" "\n  " | safeHTML }}
 </div>
 {{- end }}
 {{- with .Site.RegularPages.Related . | first 15 }}
-<div
+<aside
  id="partials-menu-contextual"
  class="bt b--gray nested-list-reset"
- ><ul
+ aria-labelledby="related-posts-heading"
+ ><h2
+   id="related-posts-heading"
+   class="f5 mt3 mb2"
+   >Related posts</h2>
+  <ul
    class="pa0 nested-list-reset list"
    >
   {{- range . }}
     <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
   {{- end }}
   </ul>
-</div>
+</aside>
 {{- end -}}

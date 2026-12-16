@@ -5,6 +5,7 @@ description: >-
 date: "2020-02-22"
 draft: false
 featured_image: "/images/nix-social-preview.png"
+featured_image_alt: "The Nix logo"
 images:
 - "/images/nix-social-preview.png"
 tags:

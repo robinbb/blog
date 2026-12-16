@@ -4,6 +4,10 @@ description: >-
   Learn essential leadership techniques for remote work.
 date: "2020-08-13"
 featured_image: "/images/robinbb-skills-matter-2020-08-13-promo.jpeg"
+featured_image_alt: >-
+  Skills Matter announcement of the talk “Essential Techniques for Leading
+  Software Teams in the Work From Home Era”, with Robin Bate Boerop,
+  co-presented by Tweag, beside a photograph of Robin
 images:
 - "/images/robinbb-skills-matter-2020-08-13-promo.jpeg"
 draft: false

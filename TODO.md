@@ -8,20 +8,7 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Give the parts of a blog post their proper elements.**
-   - In `blog/single.html`, make the tag list the article's `<footer>`,
-     or a `<nav aria-label="Tags">`, instead of `div#default-single-tags`.
-   - In `partials/menu-contextual.html`, make the related-posts list an
-     `<aside>` with a heading such as "Related posts", and place it after
-     the `article`, since it is not part of the post.
-   - Make the table of contents a `<nav aria-label="Contents">` instead
-     of a `div`.
-   - Give the featured image an `alt` attribute (from a front-matter
-     parameter, or `alt=""` if it is decorative).
-   - Remove the " - " separators written into the reading-time and
-     word-count `span`s; draw them with CSS if wanted.
-
-2. **Write the other missing descriptions.**
+1. **Write the other missing descriptions.**
    - A page without a `description` in its front matter has no
      description `<meta>` at all. These published pages ought to have
      one:
@@ -35,7 +22,7 @@ resulting changes to `public/` with it.
      drafts have none: 7 in `blog/`, all 8 in `daily/` and all 3 in
      `workout/`.
 
-3. **Write a new article, or revise "Motivating Engagement", using
+2. **Write a new article, or revise "Motivating Engagement", using
    Gallup's current Q12 data.**
    - "Motivating Engagement" (`hugo/content/blog/motivating-engagement.md`)
      draws on Gallup's 2016 Q12 meta-analysis: 82,000 business units and
@@ -49,7 +36,7 @@ resulting changes to `public/` with it.
      or keep the post as a record of the 2016 findings and write a new
      article on the current data, linking the two.
 
-4. **Write a new post revisiting remote work.**
+3. **Write a new post revisiting remote work.**
    - "Work-From-Home Essentials Cheat Sheet" was written in 2020 for teams
      moving home in a hurry, and was updated on 2026-12-16 only to
      replace outdated tools and reorganise the checklist.
@@ -68,7 +55,7 @@ resulting changes to `public/` with it.
    - Link the new post from the cheat sheet, and the cheat sheet from the
      new post.
 
-5. **Record the update to "Install Nix on macOS Catalina" with
+4. **Record the update to "Install Nix on macOS Catalina" with
    `lastmod`.**
    - The post (`hugo/content/blog/install-nix-on-macos-catalina.md`)
      marks its update with a line written into the text, "**Updated on:
@@ -77,7 +64,7 @@ resulting changes to `public/` with it.
      in the front matter, so that the post template shows the update like
      any other (see "Updating Posts" in `AGENTS.md`).
 
-6. **Remove stray whitespace from the `<body>`.**
+5. **Remove stray whitespace from the `<body>`.**
    - Apply the whitespace rule in `AGENTS.md` to the remaining templates
      and partials that generate the `<body>`: one tag per line,
      consistently indented, with no blank or whitespace-only lines.
@@ -93,46 +80,46 @@ resulting changes to `public/` with it.
    - Doing this before the other `<body>` items keeps their diffs small;
      otherwise, clean up each template as it is changed for another item.
 
-7. **Tidy `robots.txt`.**
+6. **Tidy `robots.txt`.**
    - `hugo/layouts/robots.txt` emits stray blank lines and an indented
      `Disallow:` line, and its comment describes the template rather than
      the site.
    - Add `Sitemap: https://robinbb.com/sitemap.xml`, so that crawlers
      find the sitemap.
 
-8. **Consider real redirects for Hugo's alias pages.**
+7. **Consider real redirects for Hugo's alias pages.**
    - Aliases such as `/post/74880055672/our-tech-startup-was-acquired/`
      and `/blog/page/1/` are served as pages with a
      `<meta http-equiv="refresh">` and status 200.
    - Redirects in `netlify.toml` (status 301) would be cleaner for
      browsers and search engines.
 
-9. **Wrap the pagination in a `nav`.**
+8. **Wrap the pagination in a `nav`.**
    - In `partials/list-content.html`, put the re-indented output of
      Hugo's built-in `pagination.html` inside
      `<nav aria-label="Pagination">…</nav>`.
 
-10. **Fix the empty header on the home page.**
-    - In `partials/site-header.html`, the home page's `header` contains
-      only a spacer `div` with `&nbsp;`, which gives screen readers an
-      empty banner landmark.
-    - Either show the site nav on the home page as well, or omit the
-      header there and create the space with CSS.
+9. **Fix the empty header on the home page.**
+   - In `partials/site-header.html`, the home page's `header` contains
+     only a spacer `div` with `&nbsp;`, which gives screen readers an
+     empty banner landmark.
+   - Either show the site nav on the home page as well, or omit the
+     header there and create the space with CSS.
 
-11. **Remove redundant ARIA roles.**
+10. **Remove redundant ARIA roles.**
     - Remove `role="main"` (`_default/baseof.html`), `role="navigation"`
       (`partials/site-nav.html`) and `role="contentinfo"`
       (`partials/site-footer.html`); the elements already have these
       roles.
 
-12. **Remove unused IDs.**
+11. **Remove unused IDs.**
     - Almost every element carries an ID, such as `default-single-article`
       or `site-header-nav-wrapper`, left over from the Ananke theme.
     - Only `#default-single-content-wrapper` is used by the CSS
       (`hugo/theme-src/css/`). Remove the others, then rebuild the theme
       and check that nothing changes.
 
-13. **Simplify the footer.**
+12. **Simplify the footer.**
     - In `partials/site-footer.html`, mark up the copyright line as
       `<p><small>…</small></p>` instead of a bare `div`.
     - In `partials/social-follow.html`, give each link a single accessible
@@ -140,14 +127,14 @@ resulting changes to `public/` with it.
       attributes that repeat it, and fix the doubled em-dash ("——") in the
       current labels.
 
-14. **Replace other leftover markup.**
+13. **Replace other leftover markup.**
     - In `partials/list-content.html`, the `<section>` around `.Content`
       has no heading; make it a `div`.
     - Remove `partials/i18nlist.html`, which nothing uses.
     - Remove the empty `partials/site-scripts.html`, together with the
       `scripts` block in `_default/baseof.html` that includes it.
 
-15. **Remove the duplicate titles from the drafts.**
+14. **Remove the duplicate titles from the drafts.**
     - Five drafts in `hugo/content/blog/` open with a level-1 heading
       that repeats their title: `a-standard-for-dev-environments.md`,
       `levels-of-leadership.md`, `managing-up.md`, `mission.md` and
