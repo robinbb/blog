@@ -12,8 +12,10 @@ of the site, its layout and its build, read `README.md`.
 
 - This repository uses trunk-based development. Do not create branches;
   commit on `main`.
-- Netlify does not deploy automatically. After pushing, run `./deploy` to
-  deploy.
+- Pushing to `main` on GitHub deploys the site. Netlify does not build it;
+  it publishes the committed contents of `public/` as they are.
+- Before committing a change to the site's source, run `./build` and
+  include the resulting changes to `public/` in the same commit.
 
 ## Commit Messages
 

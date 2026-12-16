@@ -1,17 +1,11 @@
 # netlify.toml
 
+# Netlify does not build the site. It publishes the committed contents of
+# public/, which ./build generates locally.
 [build]
-  command = "echo context: $HUGO_ENV && ./build"
-  publish = "./public/"
-
-[context.production]
-  environment = { HUGO_ENV = "production" }
-
-[context.deploy-preview]
-  environment = { HUGO_ENV = "deploy-preview" }
+  publish = "public/"
 
 [[redirects]]
   from = "/meet"
   to = "/contact"
   status = 302
-

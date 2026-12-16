@@ -8,8 +8,8 @@ Netlify.
 
 - **Hugo** static site generator (TOML configuration)
 - **Netlify** for hosting and deployment
-- **Nix flake** development environment (`flake.nix` provides `hugo` and
-  `netlify-cli`), loaded automatically by direnv through `.envrc`
+- **Nix flake** development environment (`flake.nix` provides `hugo`),
+  loaded automatically by direnv through `.envrc`
 
 ## Repository Layout
 
@@ -24,8 +24,7 @@ hugo/               Hugo project root
 public/             Generated site (build output, committed)
 build               Shell script: builds the theme, then runs Hugo
 watch               Shell script: runs the Hugo development server
-deploy              Shell script: runs `netlify deploy --prod`
-netlify.toml        Netlify build and redirect configuration
+netlify.toml        Netlify publish and redirect configuration
 flake.nix           Nix flake development environment
 ```
 
@@ -57,8 +56,10 @@ disabled. Extra arguments are passed through to Hugo.
 
 - **Trunk-based development**: there are no branches, only commits on
   `main`.
-- Netlify does **not** deploy automatically. After pushing, run `./deploy`
-  to deploy.
+- Pushing to `main` on GitHub deploys the site. Netlify does **not** build
+  it: it publishes the committed contents of `public/` as they are.
+- Before pushing, run `./build` and commit `public/` together with the
+  source changes. Otherwise the published site will be out of date.
 
 ## Coding Agents
 

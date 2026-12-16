@@ -18,7 +18,6 @@
         default = pkgs.mkShell {
           nativeBuildInputs = with pkgs; [
             hugo
-            netlify-cli
           ];
         };
       });
