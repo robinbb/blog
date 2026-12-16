@@ -9,18 +9,7 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Describe the images, and give them dimensions.**
-   - The profile photograph (`/images/robinbb-profile-color.jpeg`) has
-     the `alt` text "RBB" on the home, Interim CTO and Software Team
-     Leadership pages (`hugo/content/_index.md`, `interim-cto.md` and
-     `stl-book.md`). Describe it instead, for example "Photograph of
-     Robin Bate Boerop".
-   - None of the six images on the site has `width` and `height`
-     attributes, so each page shifts as its images load. Add them, from
-     the dimensions of the image files: in `blog/single.html` for the
-     featured image, and in an image render hook for images in Markdown.
-
-2. **Correct the feed.**
+1. **Correct the feed.**
    - In `_default/rss.xml`, write `managingEditor` and `author` as
      `me@robinbb.com (Robin Bate Boerop)`, the form that RSS 2.0
      expects.
@@ -30,19 +19,19 @@ resulting changes to `public/` with it.
      `<link rel="alternate" type="application/rss+xml">`. At present
      only the home page and the Blog's list pages do.
 
-3. **Tidy the sitemap.**
+2. **Tidy the sitemap.**
    - `_default/sitemap.xml` emits whitespace-only lines (93 at present),
      against the whitespace rule in `AGENTS.md`, and declares an `xhtml`
      namespace that it never uses.
 
-4. **Omit the empty content section from list pages.**
+3. **Omit the empty content section from list pages.**
    - `partials/list-content.html` emits
      `<section id="default-list-section-content">` on every list page,
      but none of them (Blog, Daily and Workout) has content to put in it.
    - Emit it only when the page has content, and as a `div`, since it has
      no heading.
 
-5. **Record the update to "Install Nix on macOS Catalina" with
+4. **Record the update to "Install Nix on macOS Catalina" with
    `lastmod`.**
    - The post (`hugo/content/blog/install-nix-on-macos-catalina.md`)
      marks its update with a line written into the text, "**Updated on:
@@ -51,7 +40,7 @@ resulting changes to `public/` with it.
      in the front matter, so that the post template shows the update like
      any other (see "Updating Posts" in `AGENTS.md`).
 
-6. **Remove stray whitespace from the `<body>`.**
+5. **Remove stray whitespace from the `<body>`.**
    - Apply the whitespace rule in `AGENTS.md` to the remaining templates
      and partials that generate the `<body>`: one tag per line,
      consistently indented, with no blank or whitespace-only lines.
@@ -67,46 +56,46 @@ resulting changes to `public/` with it.
    - Doing this before the other `<body>` items keeps their diffs small;
      otherwise, clean up each template as it is changed for another item.
 
-7. **Tidy `robots.txt`.**
+6. **Tidy `robots.txt`.**
    - `hugo/layouts/robots.txt` emits stray blank lines and an indented
      `Disallow:` line, and its comment describes the template rather than
      the site.
    - Add `Sitemap: https://robinbb.com/sitemap.xml`, so that crawlers
      find the sitemap.
 
-8. **Consider real redirects for Hugo's alias pages.**
+7. **Consider real redirects for Hugo's alias pages.**
    - Aliases such as `/post/74880055672/our-tech-startup-was-acquired/`
      and `/blog/page/1/` are served as pages with a
      `<meta http-equiv="refresh">` and status 200.
    - Redirects in `netlify.toml` (status 301) would be cleaner for
      browsers and search engines.
 
-9. **Wrap the pagination in a `nav`.**
+8. **Wrap the pagination in a `nav`.**
    - In `partials/list-content.html`, put the re-indented output of
      Hugo's built-in `pagination.html` inside
      `<nav aria-label="Pagination">…</nav>`.
 
-10. **Fix the empty header on the home page.**
-    - In `partials/site-header.html`, the home page's `header` contains
-      only a spacer `div` with `&nbsp;`, which gives screen readers an
-      empty banner landmark.
-    - Either show the site nav on the home page as well, or omit the
-      header there and create the space with CSS.
+9. **Fix the empty header on the home page.**
+   - In `partials/site-header.html`, the home page's `header` contains
+     only a spacer `div` with `&nbsp;`, which gives screen readers an
+     empty banner landmark.
+   - Either show the site nav on the home page as well, or omit the
+     header there and create the space with CSS.
 
-11. **Remove redundant ARIA roles.**
+10. **Remove redundant ARIA roles.**
     - Remove `role="main"` (`_default/baseof.html`), `role="navigation"`
       (`partials/site-nav.html`) and `role="contentinfo"`
       (`partials/site-footer.html`); the elements already have these
       roles.
 
-12. **Remove unused IDs.**
+11. **Remove unused IDs.**
     - Almost every element carries an ID, such as `default-single-article`
       or `site-header-nav-wrapper`, left over from the Ananke theme.
     - Only `#default-single-content-wrapper` is used by the CSS
       (`hugo/theme-src/css/`). Remove the others, then rebuild the theme
       and check that nothing changes.
 
-13. **Simplify the footer.**
+12. **Simplify the footer.**
     - In `partials/site-footer.html`, mark up the copyright line as
       `<p><small>…</small></p>` instead of a bare `div`.
     - In `partials/social-follow.html`, give each link a single accessible
@@ -114,12 +103,12 @@ resulting changes to `public/` with it.
       attributes that repeat it, and fix the doubled em-dash ("——") in the
       current labels.
 
-14. **Replace other leftover markup.**
+13. **Replace other leftover markup.**
     - Remove `partials/i18nlist.html`, which nothing uses.
     - Remove the empty `partials/site-scripts.html`, together with the
       `scripts` block in `_default/baseof.html` that includes it.
 
-15. **Remove the duplicate titles from the drafts.**
+14. **Remove the duplicate titles from the drafts.**
     - Five drafts in `hugo/content/blog/` open with a level-1 heading
       that repeats their title: `a-standard-for-dev-environments.md`,
       `levels-of-leadership.md`, `managing-up.md`, `mission.md` and

@@ -14,7 +14,7 @@ tags:
 - fractional CTO
 ---
 
-![RBB](/images/robinbb-profile-color.jpeg)
+![Photograph of Robin Bate Boerop](/images/robinbb-profile-color.jpeg)
 
 I make winning teams with hands-on software development leadership.
 

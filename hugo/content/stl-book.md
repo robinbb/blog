@@ -13,7 +13,7 @@ tags:
 - consultant
 ---
 
-![RBB](/images/robinbb-profile-color.jpeg)
+![Photograph of Robin Bate Boerop](/images/robinbb-profile-color.jpeg)
 
 By [Robin Bate Boerop](/).
 

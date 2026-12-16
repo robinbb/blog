@@ -229,3 +229,12 @@ a:hover, .nested-links a:hover {
   margin-bottom: 1em;
 }
 
+/*
+  Images carry width and height attributes, so that browsers reserve
+  their space before they load. Keep their proportions when the rules
+  above scale them.
+*/
+img {
+  height: auto;
+}
+

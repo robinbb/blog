@@ -5,6 +5,20 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Described the images, and gave them dimensions.**
+  - The profile photograph on the home, Interim CTO and Software Team
+    Leadership pages had the `alt` text "RBB". It is now "Photograph of
+    Robin Bate Boerop".
+  - No image had `width` and `height` attributes, so each page shifted as
+    its images loaded. All six now have them, read from the image files:
+    - A new render hook, `_default/_markup/render-image.html`, adds them
+      to images in Markdown whose files are in `hugo/static/`. Otherwise
+      it renders images as Hugo does by default.
+    - `blog/single.html` adds them to the featured image.
+  - `robinbb.css` now gives images `height: auto`. Without it, an image
+    that the stylesheet scales down (`max-width: 100%`) would keep the
+    height in its attribute, and be distorted.
+
 - **Added a canonical link to every page.**
   - Some content is reachable at more than one URL: `/blog/page/1/`
     repeats `/blog/`, and Netlify serves files at URLs that differ only

@@ -1,0 +1,19 @@
+{{- /*
+  An image in Markdown, as Hugo renders it by default, plus width and
+  height attributes for images in static/, so that browsers reserve their
+  space before they load.
+*/ -}}
+{{- $width := 0 }}
+{{- $height := 0 }}
+{{- $path := path.Join "static" .Destination }}
+{{- if and (strings.HasPrefix .Destination "/") (fileExists $path) }}
+  {{- with imageConfig $path }}
+    {{- $width = .Width }}
+    {{- $height = .Height }}
+  {{- end }}
+{{- end -}}
+<img src="{{ .Destination | safeURL }}" alt="{{ .PlainText }}"
+{{- with .Title }} title="{{ . }}"{{ end }}
+{{- with $width }} width="{{ . }}"{{ end }}
+{{- with $height }} height="{{ . }}"{{ end }}>
+{{- /* No trailing newline. */ -}}

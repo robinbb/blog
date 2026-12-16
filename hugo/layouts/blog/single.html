@@ -9,6 +9,9 @@
 */ -}}
 {{- define "main" -}}
 {{- $featured_image := partial "func/GetFeaturedImage.html" . -}}
+{{- /* The featured image's dimensions, if it is a file in static/. */ -}}
+{{- $featured_config := dict -}}
+{{- with $featured_image }}{{ $path := path.Join "static" . }}{{ if fileExists $path }}{{ $featured_config = imageConfig $path }}{{ end }}{{ end -}}
 {{- $section := .Site.GetPage "section" .Section -}}
 <article
          id="default-single-article"
@@ -49,6 +52,12 @@
              ><img
                src="{{ trim . "/" | absURL }}"
                alt="{{ $.Params.featured_image_alt }}"
+               {{- with $featured_config.Width }}
+               width="{{ . }}"
+               {{- end }}
+               {{- with $featured_config.Height }}
+               height="{{ . }}"
+               {{- end }}
                class="img"
                ></div>
             {{- end }}

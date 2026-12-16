@@ -14,7 +14,7 @@ tags:
 
 ## Software Team Leadership Consultant
 
-![RBB](/images/robinbb-profile-color.jpeg)
+![Photograph of Robin Bate Boerop](/images/robinbb-profile-color.jpeg)
 
 My life's mission is to show the world a better way to make software.
 
