@@ -5,6 +5,21 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Recorded the update to "Install Nix on macOS Catalina" with
+  `lastmod`.**
+  - The post marked its update of 18 November 2020 with a line written
+    into its text, "**Updated on: 18 Nov 2020**". The line is gone; the
+    front matter now has `lastmod: "2020-11-18"` and an `update_note`,
+    so the post shows the update beneath its date like any other.
+  - The note says what the history shows the update to have been: the
+    `curl` command that downloads the Nix installer gained `-L`, so that
+    it follows redirects.
+  - The sitemap now gives the update's date for the post and its four
+    tag pages. The feed keeps the post's original date, so subscribers
+    do not receive it again as new.
+  - Corrected the post's description and text, which called Catalina
+    "macOS 15": it is macOS 10.15.
+
 - **Omitted the empty content section from list pages.**
   - `partials/list-content.html` emitted an empty
     `<section id="default-list-section-content">` on the Blog, Daily and

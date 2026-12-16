@@ -1,8 +1,10 @@
 ---
 title: "Install Nix on macOS Catalina"
 description: >-
-  How to install Nix on macOS 15 (Catalina).
+  How to install Nix on macOS 10.15 (Catalina).
 date: "2020-02-22"
+lastmod: "2020-11-18"
+update_note: "The command that downloads the Nix installer now follows redirects."
 draft: false
 featured_image: "/images/nix-social-preview.png"
 featured_image_alt: "The Nix logo"
@@ -15,12 +17,10 @@ tags:
  - Developer Environment
 ---
 
-**Updated on: 18 Nov 2020**
-
 Recent changes by Apple to macOS have made that operating system less
 compatible with software designed for Unix, including
 [Nix](https://nixos.org/).
-Here is how to work around the changes to install Nix on macOS 15 (Catalina).
+Here is how to work around the changes to install Nix on macOS 10.15 (Catalina).
 
 <!--more-->
 

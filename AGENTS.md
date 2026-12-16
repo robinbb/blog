@@ -33,7 +33,24 @@ of the site, its layout and its build, read `README.md`.
     in `hugo/layouts/_default/baseof.html`).
   - Do not re-indent rendered Markdown (`.Content`): doing so would change
     the contents of `<pre>` blocks.
-- The `<head>` already follows this rule, and so do some `<body>`
+- In the `<body>`, write an element with attributes one attribute per
+  line, so that it reads vertically. Put the closing `>` at the start of
+  the line after the last attribute, followed directly by the first
+  child tag, as in `hugo/layouts/blog/single.html`:
+
+  ```html
+  <nav
+   id="site-nav"
+   class="pa3 pb4 tc"
+   ><a
+     href="/"
+     class="audiowide f2 site-title"
+     >robinbb</a>
+  </nav>
+  ```
+
+  The `<head>` keeps one tag per line.
+- The `<head>` already follows these rules, and so do some `<body>`
   templates. Bring each of the others into line when changing it.
 - After changing a template, run `./build` and check the diff of
   `public/` for stray whitespace.
