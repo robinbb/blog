@@ -16,6 +16,17 @@
     {{- if or (not $production) (eq .Params.sitemap_exclude true) }}
     <meta name="robots" content="noindex, nofollow">
     {{- end }}
+    {{- /*
+      The canonical URL, for content reachable at more than one URL. Each
+      page of a paginated section is its own canonical page. Sections are
+      the only pages whose templates paginate (partials/list-content.html),
+      and calling .Paginator on any other page would create pages.
+    */}}
+    {{- if ne .Kind "404" }}
+    {{- $canonical := .Permalink }}
+    {{- if eq .Kind "section" }}{{ $canonical = .Paginator.URL | absURL }}{{ end }}
+    <link rel="canonical" href="{{ $canonical }}">
+    {{- end }}
     {{- with hugo.Data.robinbb_assets.css }}
     <link href="{{ relURL (printf "%s%s" "dist/" .) }}" rel="stylesheet">
     {{- end }}

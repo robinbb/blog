@@ -5,6 +5,20 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Added a canonical link to every page.**
+  - Some content is reachable at more than one URL: `/blog/page/1/`
+    repeats `/blog/`, and Netlify serves files at URLs that differ only
+    in case. No page said which URL was the real one.
+  - The `<head>` in `_default/baseof.html` now has a
+    `<link rel="canonical">` with the page's permanent URL. Each page of
+    a paginated list names itself (`/blog/page/2/`, not `/blog/`), as
+    search engines advise. The 404 page has none.
+  - The URL of a paginated page comes from `.Paginator`, which is called
+    only on sections: calling it on any other kind of page would make
+    Hugo paginate that page too, and create new pages.
+  - The two FDUG slide decks are static files outside Hugo's templates,
+    and have no canonical link.
+
 - **Turned off Netlify's Pretty URLs.**
   - The deployed site differed from `public/` on the Talks page: Netlify
     had rewritten the links to the two FDUG slide decks

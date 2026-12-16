@@ -60,8 +60,11 @@ of the site, its layout and its build, read `README.md`.
 
 ## To-do List and Change Log
 
-- `TODO.md` holds the open work on the site as a single numbered list,
-  ordered by urgency, most urgent first.
+- `TODO.md` holds the open work on the site as a numbered list, ordered
+  by urgency, most urgent first.
+  - New pages and posts that Robin is to write go in a separate numbered
+    list under the heading "Writings", at the end of the file. Leave
+    those to Robin.
   - Add a new item where its urgency places it, and renumber the items
     after it. Re-order the list when priorities change.
   - Give each item a bold title, followed by sub-items with the details:
