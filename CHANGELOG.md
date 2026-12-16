@@ -5,6 +5,16 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Tidied the sitemap.**
+  - `_default/sitemap.xml` now follows the whitespace rule in
+    `AGENTS.md`. The sitemap had 93 whitespace-only lines; it now has
+    one element per line and none blank.
+  - Removed the `xhtml` namespace and the links to translations that
+    used it: the site has one language, so the template never emitted
+    them.
+  - The sitemap lists the same URLs, with the same dates, in the same
+    order.
+
 - **Corrected the feed.**
   - `managingEditor` and each item's `author` are now
     `me@robinbb.com (Robin Bate Boerop)`, the form that RSS 2.0 expects,
