@@ -7,11 +7,4 @@ outputs:
 - html
 - rss
 rss_title: "Blog of Robin Bate Boerop"
-tags:
-- blog
-- DevOps
-- leadership
-- software development
-- software engineering
-- SRE
 ---

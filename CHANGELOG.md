@@ -5,6 +5,24 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Fixed the tag pages (for example `/tags/leadership/`).**
+  - The title of each tag page is now an `h1` in a `<header>`, as on the
+    list pages, rather than an `h2`, and the post titles beneath it are
+    `h2`s rather than `h3`s.
+  - Renamed `_default/taxonomy.html` to `_default/term.html`, the name
+    current Hugo uses for a single tag's page. `_default/terms.html`
+    keeps its name: renaming it to `taxonomy.html`, the current name for
+    the tag index, made Hugo use it for the single tag pages too,
+    because Hugo still reads `taxonomy.html` under its old meaning.
+  - Removed the tags from `hugo/content/blog/_index.md`, which listed
+    the Blog index itself as a post under six tags and added one to
+    their counts on the tag index.
+  - No post has the tags Blog, Software Development, Software
+    Engineering or SRE, so their pages (`/tags/blog/`,
+    `/tags/software-development/`, `/tags/software-engineering/` and
+    `/tags/sre/`) are gone. Robin chose to let them return 404 rather
+    than redirect them to `/blog/`.
+
 - **Rewrote the tag index (`/tags/`).**
   - `_default/terms.html` gave each tag an `h2` followed by a full
     summary of every post with that tag: more than 150 headings, with
@@ -15,10 +33,10 @@ Completed items from `TODO.md`, newest first, with what changed and why.
     links to the tag pages, each followed by its number of posts. The
     generated page shrank from 1,748 lines to 183.
   - The template follows the whitespace rule in `AGENTS.md`.
-  - Five tags count one page too many, because the Blog index itself
-    has them: DevOps and Leadership, and three tags that only the Blog
-    index has (Blog, Software Development and Software Engineering).
-    "Fix the tag pages" removes them.
+  - Six tags counted one page too many, because the Blog index itself
+    had them: DevOps and Leadership, and four tags that only the Blog
+    index had (Blog, Software Development, Software Engineering and
+    SRE). "Fixed the tag pages" records their removal.
 
 - **Rebuilt the post summaries as a list of articles.**
   - Each summary, in `partials/summary.html`, is now an `<article>` with

@@ -8,23 +8,8 @@
   </url>
   
   <url>
-    <loc>https://robinbb.com/tags/blog/</loc>
-    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
     <loc>https://robinbb.com/tags/daily/</loc>
     <lastmod>2024-09-16T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://robinbb.com/tags/devops/</loc>
-    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://robinbb.com/tags/leadership/</loc>
-    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
   </url>
   
   <url>
@@ -43,23 +28,13 @@
   </url>
   
   <url>
-    <loc>https://robinbb.com/tags/software-development/</loc>
-    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://robinbb.com/tags/software-engineering/</loc>
-    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://robinbb.com/tags/sre/</loc>
-    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
     <loc>https://robinbb.com/tags/</loc>
     <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://robinbb.com/tags/leadership/</loc>
+    <lastmod>2020-11-26T00:00:00+00:00</lastmod>
   </url>
   
   <url>
@@ -275,6 +250,11 @@
   <url>
     <loc>https://robinbb.com/blog/motivating-engagement/</loc>
     <lastmod>2020-07-27T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://robinbb.com/tags/devops/</loc>
+    <lastmod>2020-05-11T00:00:00+00:00</lastmod>
   </url>
   
   <url>

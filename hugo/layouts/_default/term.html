@@ -6,7 +6,16 @@
 <article
          id="default-list-article"
          class="pa3 nested-copy-line-height nested-img"
-         ><h2 class="tc ma3 mb5">{{ i18n "taxonomyPageList" . }}</h2>
+         ><header
+           ><h1
+             class="tc lh-title mt0 mb1"
+             >{{ i18n "taxonomyPageList" . }}</h1>
+            {{- with .Description }}
+            <p
+             class="tc mv0"
+             >{{ . }}</p>
+            {{- end }}
+          </header>
           {{- with .Content }}
           <section
            id="default-taxonomy-section-content"
@@ -14,12 +23,12 @@
            >{{ . }}</section>
           {{- end }}
           <ul
-           class="flex-ns flex-wrap justify-around list pl0 mv0"
+           class="flex-ns flex-wrap justify-around list pl0 mt4 mb0"
            >
             {{- range .Pages }}
             <li
              class="relative w-100 w-30-l mb3"
-             >{{ replace (partial "summary.html" .) "\n" "\n              " | safeHTML }}
+             >{{ replace (partial "summary.html" (dict "page" . "level" 2)) "\n" "\n              " | safeHTML }}
             </li>
             {{- end }}
           </ul>
