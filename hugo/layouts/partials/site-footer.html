@@ -1,10 +1,22 @@
+{{- /*
+  The site footer: the social links and the copyright notice. The output
+  has no leading or trailing newline.
+*/ -}}
 <footer
- class="{{ .Site.Params.background_color_class }} bottom-0 w-100 pa3 mt4"
+ class="{{ with .Site.Params.background_color_class }}{{ . }} {{ end }}bottom-0 w-100 pa3 mt4"
  role="contentinfo"
  ><div
    id="site-footer-social-follow"
    class="w-100 pv3 tc"
-   >{{ partial "social-follow.html" . }}</div>
-  {{ with .Site.Copyright }}
-  <div class="f6 tc pt3" >{{.}}</div>{{ end }}
+   >
+    {{- with partial "social-follow.html" . }}
+    {{ replace . "\n" "\n    " | safeHTML }}
+    {{- end }}
+  </div>
+  {{- with .Site.Copyright }}
+  <div
+   class="f6 tc pt3"
+   >{{ . }}</div>
+  {{- end }}
 </footer>
+{{- /* No trailing newline. */ -}}

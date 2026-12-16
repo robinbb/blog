@@ -9,62 +9,46 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Remove stray whitespace from the `<body>`.**
-   - Apply the whitespace rule in `AGENTS.md` to the remaining templates
-     and partials that generate the `<body>`: one tag per line,
-     consistently indented, with no blank or whitespace-only lines.
-   - The `<head>`, the `<main>` of list pages and blog posts, and the 404
-     page already follow it. What remains is mainly `_default/baseof.html`
-     (the `<body>` itself), the site header and nav, the footer and its
-     social links, and `partials/single-content.html`.
-   - At present, about 30 lines of the `<body>` are still blank on every
-     page.
-   - Keep the style of one attribute per line, with the closing `>` on
-     the following line, as `AGENTS.md` describes: Robin chose it because
-     it reads vertically.
-   - Doing this before the other `<body>` items keeps their diffs small;
-     otherwise, clean up each template as it is changed for another item.
-
-2. **Tidy `robots.txt`.**
+1. **Tidy `robots.txt`.**
    - `hugo/layouts/robots.txt` emits stray blank lines and an indented
      `Disallow:` line, and its comment describes the template rather than
      the site.
    - Add `Sitemap: https://robinbb.com/sitemap.xml`, so that crawlers
      find the sitemap.
 
-3. **Consider real redirects for Hugo's alias pages.**
+2. **Consider real redirects for Hugo's alias pages.**
    - Aliases such as `/post/74880055672/our-tech-startup-was-acquired/`
      and `/blog/page/1/` are served as pages with a
      `<meta http-equiv="refresh">` and status 200.
    - Redirects in `netlify.toml` (status 301) would be cleaner for
      browsers and search engines.
 
-4. **Wrap the pagination in a `nav`.**
+3. **Wrap the pagination in a `nav`.**
    - In `partials/list-content.html`, put the re-indented output of
      Hugo's built-in `pagination.html` inside
      `<nav aria-label="Pagination">…</nav>`.
 
-5. **Fix the empty header on the home page.**
+4. **Fix the empty header on the home page.**
    - In `partials/site-header.html`, the home page's `header` contains
      only a spacer `div` with `&nbsp;`, which gives screen readers an
      empty banner landmark.
    - Either show the site nav on the home page as well, or omit the
      header there and create the space with CSS.
 
-6. **Remove redundant ARIA roles.**
+5. **Remove redundant ARIA roles.**
    - Remove `role="main"` (`_default/baseof.html`), `role="navigation"`
      (`partials/site-nav.html`) and `role="contentinfo"`
      (`partials/site-footer.html`); the elements already have these
      roles.
 
-7. **Remove unused IDs.**
+6. **Remove unused IDs.**
    - Almost every element carries an ID, such as `default-single-article`
      or `site-header-nav-wrapper`, left over from the Ananke theme.
    - Only `#default-single-content-wrapper` is used by the CSS
      (`hugo/theme-src/css/`). Remove the others, then rebuild the theme
      and check that nothing changes.
 
-8. **Simplify the footer.**
+7. **Simplify the footer.**
    - In `partials/site-footer.html`, mark up the copyright line as
      `<p><small>…</small></p>` instead of a bare `div`.
    - In `partials/social-follow.html`, give each link a single accessible
@@ -72,20 +56,20 @@ resulting changes to `public/` with it.
      attributes that repeat it, and fix the doubled em-dash ("——") in the
      current labels.
 
-9. **Replace other leftover markup.**
+8. **Replace other leftover markup.**
    - Remove `partials/i18nlist.html`, which nothing uses.
    - Remove the empty `partials/site-scripts.html`, together with the
      `scripts` block in `_default/baseof.html` that includes it.
 
-10. **Remove the duplicate titles from the drafts.**
-    - Five drafts in `hugo/content/blog/` open with a level-1 heading
-      that repeats their title: `a-standard-for-dev-environments.md`,
-      `levels-of-leadership.md`, `managing-up.md`, `mission.md` and
-      `remote-work.md`. Published, each would have two `h1`s.
-    - Remove that heading from each, and start the post's own headings at
-      `##` (`levels-of-leadership.md` has a `## References` already).
-    - `mission.md` has no `title` in its front matter; move its heading
-      there instead.
+9. **Remove the duplicate titles from the drafts.**
+   - Five drafts in `hugo/content/blog/` open with a level-1 heading
+     that repeats their title: `a-standard-for-dev-environments.md`,
+     `levels-of-leadership.md`, `managing-up.md`, `mission.md` and
+     `remote-work.md`. Published, each would have two `h1`s.
+   - Remove that heading from each, and start the post's own headings at
+     `##` (`levels-of-leadership.md` has a `## References` already).
+   - `mission.md` has no `title` in its front matter; move its heading
+     there instead.
 
 ## Writings
 

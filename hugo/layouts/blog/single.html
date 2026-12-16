@@ -1,7 +1,8 @@
 {{- /*
   A blog post. Its indentation continues that of the <main> element in
   _default/baseof.html. The rendered Markdown (.Content) is left as it is,
-  because re-indenting it would change the contents of <pre> blocks.
+  apart from a final newline, because re-indenting it would change the
+  contents of <pre> blocks.
 
   A post that has been substantively updated sets `lastmod` in its front
   matter, and may set `update_note` to say what changed; the post then
@@ -65,7 +66,7 @@
           <div
            id="default-single-content-wrapper"
            class="fn fl-l w-50-l nested-copy-line-height lh-copy nested-links nested-img"
-           >{{ .Content }}</div>
+           >{{ strings.TrimRight "\n" .Content | safeHTML }}</div>
           {{- with .Params.tags }}
           <footer
            id="default-single-tags"

@@ -36,7 +36,9 @@ of the site, its layout and its build, read `README.md`.
 - In the `<body>`, write an element with attributes one attribute per
   line, so that it reads vertically. Put the closing `>` at the start of
   the line after the last attribute, followed directly by the first
-  child tag, as in `hugo/layouts/blog/single.html`:
+  child tag, as in `hugo/layouts/blog/single.html`. When the children
+  come from a loop, such as the items of a list, start them on the next
+  line instead:
 
   ```html
   <nav
@@ -50,8 +52,7 @@ of the site, its layout and its build, read `README.md`.
   ```
 
   The `<head>` keeps one tag per line.
-- The `<head>` already follows these rules, and so do some `<body>`
-  templates. Bring each of the others into line when changing it.
+- Every template follows these rules; keep it so.
 - After changing a template, run `./build` and check the diff of
   `public/` for stray whitespace.
 

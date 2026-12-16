@@ -1,8 +1,15 @@
+{{- /*
+  The site header: the site nav, or on the home page an empty spacer of
+  the same height. The output has no leading or trailing newline.
+*/ -}}
 <header
  id="site-header-header"
  ><div
    id="site-header-nav-wrapper"
-   class="pb0 {{ .Site.Params.background_color_class }}"
-   >{{ if not .IsHome }}{{ partial "site-nav.html" . }}{{ else }}<div class="pa3 pb4 tc"><span class="f2">&nbsp;</span></div>{{ end }}
+   class="{{ with .Site.Params.background_color_class }}{{ . }} {{ end }}pb0"
+   >{{ if .IsHome }}<div
+     class="pa3 pb4 tc"
+     ><span class="f2">&nbsp;</span></div>{{ else }}{{ replace (partial "site-nav.html" .) "\n" "\n    " | safeHTML }}{{ end }}
   </div>
 </header>
+{{- /* No trailing newline. */ -}}

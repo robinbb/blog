@@ -1,52 +1,55 @@
 {{- /*
   The list of pages in a section, headed by the section's title and
-  description. The output has no leading or trailing newline.
+  description. Its indentation continues that of the <main> element in
+  _default/baseof.html. The rendered Markdown (.Content) is left as it
+  is, because re-indenting it would change the contents of <pre> blocks.
 */ -}}
 <article
- id="default-list-article"
- class="pa3 nested-copy-line-height nested-img"
- ><header
-   ><h1
-     class="tc lh-title mt0 mb1"
-     >{{ .Title }}</h1>
-    {{- with .Description }}
-    <p
-     class="tc mv0"
-     >{{ . }}</p>
-    {{- end }}
-  </header>
-  {{- with .Content }}
-  <div
-   id="default-list-section-content"
-   class="cf ph3 ph5-l pv3 pv4-l tc center measure-wide lh-copy"
-   >{{ . }}</div>
-  {{- end }}
-  {{- with .Paginator.Pages }}
-  <ul
-   class="flex-ns flex-wrap justify-between list pl0 mt4 mt5-l mb0"
-   >
-    {{- range . }}
-    <li
-     class="relative w-100 w-30-l mb3"
-     >{{ replace (partial "summary.html" (dict "page" . "level" 2)) "\n" "\n      " | safeHTML }}
-    </li>
-    {{- end }}
-  </ul>
-  {{- end }}
-  {{- /*
-    Hugo's built-in pagination, re-indented: the list at this level, its
-    items one level deeper, and their links one level deeper still.
-  */}}
-  {{- range split (partial "pagination.html" .) "\n" }}
-    {{- with strings.TrimSpace . }}
-      {{- $indent := "  " }}
-      {{- if or (hasPrefix . "<li") (hasPrefix . "</li") }}
-        {{- $indent = "    " }}
-      {{- else if hasPrefix . "<a" }}
-        {{- $indent = "      " }}
-      {{- end }}
-      {{- printf "\n%s%s" $indent . | safeHTML }}
-    {{- end }}
-  {{- end }}
-</article>
+         id="default-list-article"
+         class="pa3 nested-copy-line-height nested-img"
+         ><header
+           ><h1
+             class="tc lh-title mt0 mb1"
+             >{{ .Title }}</h1>
+            {{- with .Description }}
+            <p
+             class="tc mv0"
+             >{{ . }}</p>
+            {{- end }}
+          </header>
+          {{- with .Content }}
+          <div
+           id="default-list-section-content"
+           class="cf ph3 ph5-l pv3 pv4-l tc center measure-wide lh-copy"
+           >{{ . }}</div>
+          {{- end }}
+          {{- with .Paginator.Pages }}
+          <ul
+           class="flex-ns flex-wrap justify-between list pl0 mt4 mt5-l mb0"
+           >
+            {{- range . }}
+            <li
+             class="relative w-100 w-30-l mb3"
+             >{{ replace (partial "summary.html" (dict "page" . "level" 2)) "\n" "\n              " | safeHTML }}
+            </li>
+            {{- end }}
+          </ul>
+          {{- end }}
+          {{- /*
+            Hugo's built-in pagination, re-indented: the list at this
+            level, its items one level deeper, and their links one level
+            deeper still.
+          */}}
+          {{- range split (partial "pagination.html" .) "\n" }}
+            {{- with strings.TrimSpace . }}
+              {{- $indent := "          " }}
+              {{- if or (hasPrefix . "<li") (hasPrefix . "</li") }}
+                {{- $indent = "            " }}
+              {{- else if hasPrefix . "<a" }}
+                {{- $indent = "              " }}
+              {{- end }}
+              {{- printf "\n%s%s" $indent . | safeHTML }}
+            {{- end }}
+          {{- end }}
+        </article>
 {{- /* No trailing newline. */ -}}

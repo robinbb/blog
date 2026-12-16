@@ -1,80 +1,51 @@
+{{- /*
+  Links to the site's email address and to its accounts on other sites,
+  each with an icon, for those set in the site's params. The output has
+  no leading or trailing newline.
 
-{{ $icon_size := "40px" }}
-{{ with .Param "email" }}
-<a href="mailto:{{ . }}" class="link-transition email link dib z-999" title="Email link" aria-label="send email">
-  {{ partial "svg/email.svg" (dict "size" $icon_size) }}
-</a>
-{{ end }}
-{{ with .Param "linkedin" }}
-<a href="{{ . }}" target="_blank" class="link-transition linkedin link dib z-999" title="LinkedIn link" rel="noopener" aria-label="follow on LinkedIn——Opens in a new window">
-  {{ partial "svg/linkedin.svg" (dict "size" $icon_size) }}
-</a>
-{{ end }}
-{{ with .Param "xdotcom" }}
-<a href="{{ . }}" target="_blank" class="link-transition xdotcom link dib z-999" title="X link" rel="noopener" aria-label="follow on X——Opens in a new window">
-  {{ partial "svg/xdotcom.svg" (dict "size" $icon_size) }}
-</a>
-{{ end }}
-{{ with .Param "instagram" }}
-<a href="{{ . }}" target="_blank" class="link-transition instagram link dib z-999" title="Instagram link" rel="noopener" aria-label="follow on Instagram——Opens in a new window">
-  {{ partial "svg/instagram.svg" (dict "size" $icon_size) }}
-</a>
-{{ end }}
-{{ with .Param "github" }}
-<a href="{{ . }}" target="_blank" class="link-transition github link dib z-999" title="Github link" rel="noopener" aria-label="follow on Github——Opens in a new window">
-  {{ partial "svg/github.svg" (dict "size" $icon_size) }}
-</a>
-{{ end }}
-{{ with .Param "stackoverflow" }}
-<a href="{{ . }}" target="_blank" class="link-transition stackoverflow link dib z-999" title="Stack Overflow link" rel="noopener" aria-label="follow on Stack Overflow——Opens in a new window">
-  {{ partial "svg/stackoverflow.svg" (dict "size" $icon_size) }}
-  {{- partial "new-window-icon.html" . -}}
-</a>
-{{ end }}
-{{ with .Param "facebook" }}
-<a href="{{ . }}" target="_blank" class="link-transition facebook link dib z-999" title="Facebook link" rel="noopener" aria-label="follow on Facebook——Opens in a new window">
-  {{ partial "svg/facebook.svg" (dict "size" $icon_size) }}
-  {{- partial "new-window-icon.html" . -}}
-</a>
-{{ end }}
-{{ with .Param "youtube" }}
-<a href="{{ . }}" target="_blank" class="link-transition youtube link dib z-999" title="Youtube link" rel="noopener" aria-label="follow on Youtube——Opens in a new window">
-  {{ partial "svg/youtube.svg" (dict "size" $icon_size) }}
-  {{- partial "new-window-icon.html" . -}}
-</a>
-{{ end }}
-{{ with .Param "gitlab" }}
-<a href="{{ . }}" target="_blank" class="link-transition gitlab link dib z-999" title="Gitlab link" rel="noopener" aria-label="follow on Gitlab——Opens in a new window">
-  {{ partial "svg/gitlab.svg" (dict "size" $icon_size) }}
-</a>
-{{ end }}
-{{ with .Param "keybase" }}
-<a href="{{ . }}" target="_blank" class="link-transition keybase link dib z-999" title="Keybase link" rel="noopener" aria-label="follow on Keybase——Opens in a new window">
-  {{ partial "svg/keybase.svg" (dict "size" $icon_size) }}
-  {{- partial "new-window-icon.html" . -}}
-</a>
-{{ end }}
-{{ with .Param "medium" }}
-<a href="{{ . }}" target="_blank" class="link-transition medium link dib z-999" title="Medium link" rel="noopener" aria-label="follow on Medium——Opens in a new window">
-  {{ partial "svg/medium.svg" (dict "size" $icon_size) }}
-  {{- partial "new-window-icon.html" . -}}
-</a>
-{{ end }}
-{{ with .Param "mastodon" }}
-<a href="{{ . }}" target="_blank" class="link-transition mastodon link dib z-999" title="Mastodon link" rel="noopener" aria-label="follow on Mastodon——Opens in a new window">
-  {{ partial "svg/mastodon.svg" (dict "size" $icon_size) }}
-  {{- partial "new-window-icon.html" . -}}
-</a>
-{{ end }}
-{{ with .Param "slack" }}
-<a href="{{ . }}" target="_blank" class="link-transition slack link dib z-999" title="Slack link" rel="noopener" aria-label="follow on Slack——Opens in a new window">
-  {{ partial "svg/slack.svg" (dict "size" $icon_size) }}
-  {{- partial "new-window-icon.html" . -}}
-</a>
-{{ end }}
-{{ with .Param "rss" }}
-<a href="{{ . }}" target="_blank" class="link-transition rss link dib z-999" title="RSS link" rel="noopener" aria-label="RSS——Opens in a new window">
-  {{ partial "svg/rss.svg" (dict "size" $icon_size) }}
-  {{- partial "new-window-icon.html" . -}}
-</a>
-{{ end }}
+  Each network gives its param, its name as shown in the link's title
+  and label, and whether its icon is followed by a new-window icon.
+*/ -}}
+{{- $icon_size := "40px" }}
+{{- $networks := slice
+  (dict "param" "linkedin" "name" "LinkedIn")
+  (dict "param" "xdotcom" "name" "X")
+  (dict "param" "instagram" "name" "Instagram")
+  (dict "param" "github" "name" "Github")
+  (dict "param" "stackoverflow" "name" "Stack Overflow" "new_window_icon" true)
+  (dict "param" "facebook" "name" "Facebook" "new_window_icon" true)
+  (dict "param" "youtube" "name" "Youtube" "new_window_icon" true)
+  (dict "param" "gitlab" "name" "Gitlab")
+  (dict "param" "keybase" "name" "Keybase" "new_window_icon" true)
+  (dict "param" "medium" "name" "Medium" "new_window_icon" true)
+  (dict "param" "mastodon" "name" "Mastodon" "new_window_icon" true)
+  (dict "param" "slack" "name" "Slack" "new_window_icon" true)
+  (dict "param" "rss" "name" "RSS" "label" "RSS——Opens in a new window" "new_window_icon" true)
+}}
+{{- $links := slice }}
+{{- with .Param "email" }}
+  {{- $links = $links | append (printf `<a
+ href="mailto:%s"
+ class="link-transition email link dib z-999"
+ title="Email link"
+ aria-label="send email"
+ >%s</a>` (. | htmlEscape) (partial "svg/email.svg" (dict "size" $icon_size) | strings.TrimSpace)) }}
+{{- end }}
+{{- range $networks }}
+  {{- $network := . }}
+  {{- with $.Param .param }}
+    {{- $icon := partial (printf "svg/%s.svg" $network.param) (dict "size" $icon_size) | strings.TrimSpace }}
+    {{- if $network.new_window_icon }}
+      {{- $icon = printf "%s%s" $icon (partial "new-window-icon.html" . | strings.TrimSpace) }}
+    {{- end }}
+    {{- $links = $links | append (printf `<a
+ href="%s"
+ target="_blank"
+ class="link-transition %s link dib z-999"
+ title="%s link"
+ rel="noopener"
+ aria-label="%s"
+ >%s</a>` (. | htmlEscape) $network.param $network.name ($network.label | default (printf "follow on %s——Opens in a new window" $network.name)) $icon) }}
+  {{- end }}
+{{- end }}
+{{- delimit $links "\n" | safeHTML -}}

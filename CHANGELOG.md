@@ -5,6 +5,34 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Removed stray whitespace from the `<body>`.**
+  - No HTML page has a blank or whitespace-only line, or trailing
+    whitespace, any more. Every page had about 30 blank lines in its
+    `<body>`.
+  - Brought the remaining templates into line with the whitespace rule:
+    `_default/baseof.html` (the `<body>` itself), the site header, nav
+    and footer, the social links, and `partials/single-content.html`.
+  - Kept the style of one attribute per line, with the closing `>` at
+    the start of the next line, followed by the first child. Robin chose
+    it over putting each opening tag on one line, because it reads
+    vertically. `AGENTS.md` now describes it.
+  - `partials/single-content.html` and `partials/list-content.html` now
+    write their output at its final indentation, as `blog/single.html`
+    does. Before, their callers re-indented their output, which would
+    also have re-indented a list page's own content, against the rule
+    that rendered Markdown is not re-indented.
+  - Rendered Markdown now has its final newline removed, so that the
+    `</div>` after it is never left at the start of a line.
+  - `partials/social-follow.html` repeated one block for each of 13
+    networks; it is now one block over a list of networks, producing the
+    same links in the same order.
+  - Removed doubled spaces from the `<body>` class and from the `<svg>`
+    tags of the five icons in use, and stray spaces from the classes of
+    the header and footer.
+  - A comparison of every page before and after, ignoring white space
+    between tags, found no difference in elements, attributes or text,
+    and the contents of every `<pre>` are unchanged.
+
 - **Recorded the update to "Install Nix on macOS Catalina" with
   `lastmod`.**
   - The post marked its update of 18 November 2020 with a line written

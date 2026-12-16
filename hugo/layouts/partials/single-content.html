@@ -1,14 +1,22 @@
+{{- /*
+  A page other than a blog post. Its indentation continues that of the
+  <main> element in _default/baseof.html. The rendered Markdown
+  (.Content) is left as it is, apart from a final newline, because
+  re-indenting it would change the contents of <pre> blocks.
+*/ -}}
 <article
- id="default-single-article"
- class="cf pa3 center mw7"
- ><header
-   id="default-single-header"
-   ><h1
-     id="default-single-title"
-     class="tc lh-title mt0 mb1"
-     >{{ .Title }}</h1>
-  </header>
-  <div
-    id="default-single-content-wrapper"
-    class="nested-copy-line-height lh-copy nested-links nested-img">{{- .Content -}}</div>
-</article>
+         id="default-single-article"
+         class="cf pa3 center mw7"
+         ><header
+           id="default-single-header"
+           ><h1
+             id="default-single-title"
+             class="tc lh-title mt0 mb1"
+             >{{ .Title }}</h1>
+          </header>
+          <div
+           id="default-single-content-wrapper"
+           class="nested-copy-line-height lh-copy nested-links nested-img"
+           >{{ strings.TrimRight "\n" .Content | safeHTML }}</div>
+        </article>
+{{- /* No trailing newline. */ -}}

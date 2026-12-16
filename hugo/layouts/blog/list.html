@@ -1,1 +1,1 @@
-{{- define "main" }}{{ replace (partial "list-content.html" .) "\n" "\n        " | safeHTML }}{{ end -}}
+{{- define "main" }}{{ partial "list-content.html" . }}{{ end -}}
