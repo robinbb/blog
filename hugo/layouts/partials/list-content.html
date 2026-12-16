@@ -19,17 +19,18 @@
    id="default-list-section-content"
    class="cf ph3 ph5-l pv3 pv4-l tc center measure-wide lh-copy"
    >{{ .Content }}</section>
-  <section
-   id="default-list-section-pages"
-   class="flex-ns flex-wrap justify-between"
+  {{- with .Paginator.Pages }}
+  <ul
+   class="flex-ns flex-wrap justify-between list pl0 mv0"
    >
-    {{- range .Paginator.Pages }}
-    <div
+    {{- range . }}
+    <li
      class="relative w-100 w-30-l mb3"
      >{{ replace (partial "summary.html" (dict "page" . "level" 2)) "\n" "\n      " | safeHTML }}
-    </div>
+    </li>
     {{- end }}
-  </section>
+  </ul>
+  {{- end }}
   {{- /*
     Hugo's built-in pagination, re-indented: the list at this level, its
     items one level deeper, and their links one level deeper still.

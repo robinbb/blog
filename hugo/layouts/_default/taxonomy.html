@@ -1,22 +1,27 @@
-{{ define "main" }}
+{{- /*
+  The page for one tag: the pages that have it. Its indentation continues
+  that of the <main> element in _default/baseof.html.
+*/ -}}
+{{- define "main" -}}
 <article
- id="default-list-article"
- class="pa3 nested-copy-line-height nested-img"
- ><h2 class="tc ma3 mb5">{{i18n "taxonomyPageList" .}}</h2>
-  {{ with .Content }}
-  <section
-   id="default-taxonomy-section-content"
-   class="cf ph3 ph5-l pv3 pv4-l tc-l center measure-wide lh-copy"
-   >{{- . -}}</section>
-  {{ end }}
-  <section
-   id="default-taxonomy-section-pages"
-   class="flex-ns flex-wrap justify-around"
-    >{{ range .Pages }}
-     <div
-      class="relative w-100 w-30-l mb3"
-      >{{- partial "summary.html" . -}}</div>
-     {{ end }}
-  </section>
-</article>
-{{ end }}
+         id="default-list-article"
+         class="pa3 nested-copy-line-height nested-img"
+         ><h2 class="tc ma3 mb5">{{ i18n "taxonomyPageList" . }}</h2>
+          {{- with .Content }}
+          <section
+           id="default-taxonomy-section-content"
+           class="cf ph3 ph5-l pv3 pv4-l tc-l center measure-wide lh-copy"
+           >{{ . }}</section>
+          {{- end }}
+          <ul
+           class="flex-ns flex-wrap justify-around list pl0 mv0"
+           >
+            {{- range .Pages }}
+            <li
+             class="relative w-100 w-30-l mb3"
+             >{{ replace (partial "summary.html" .) "\n" "\n              " | safeHTML }}
+            </li>
+            {{- end }}
+          </ul>
+        </article>
+{{- end -}}

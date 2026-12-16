@@ -8,19 +8,7 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Rebuild the post summaries as a list of articles.**
-   - In `partials/summary.html` and the templates that loop over it
-     (`partials/list-content.html`, `_default/taxonomy.html`,
-     `_default/terms.html`), replace the three nested `div`s with
-     `<ul>` / `<li><article>`.
-   - Remove `id="partials-summary-div-summary"`, which is repeated on
-     every summary and so makes the pages invalid HTML.
-   - Remove the nonstandard `x-class` attribute.
-   - Show the post's date in a `<time datetime="…">` element.
-   - Omit the `<p>` when a post has no description, rather than emitting
-     an empty `<p></p>`.
-
-2. **Rewrite the tag index (`/tags/`).**
+1. **Rewrite the tag index (`/tags/`).**
    - In `_default/terms.html`, the heading "Taxonomy Terms" comes after
      the content it introduces, and the tag list sits outside the
      `article` in a `div > section`.
@@ -28,27 +16,28 @@ resulting changes to `public/` with it.
      that tag: more than 150 headings, with posts repeated many times.
    - Replace it with `<h1>Tags</h1>` and a `<ul>` of tag links, each with
      its post count (`{{ .Count }}`).
+   - The tag index still lists its summaries outside any `<ul>`; the
+     rewrite removes them, so it was left alone when the summaries were
+     rebuilt.
 
-3. **Fix the tag pages (for example `/tags/leadership/`).**
+2. **Fix the tag pages (for example `/tags/leadership/`).**
    - Make the title an `h1` rather than an `h2`, and then make the
      summary titles `h2`s, as on the list pages (pass `"level" 2` to
      `partials/summary.html`).
-   - Use the new summary markup (see "Rebuild the post summaries as a
-     list of articles").
    - Rename `_default/taxonomy.html` to `_default/term.html`, which is
      the name current Hugo uses for a single tag's page, and check that
      the lookup still resolves.
    - Remove the tags from `hugo/content/blog/_index.md`, which make the
      Blog index itself appear as a post under those tags.
 
-4. **Correct the heading levels inside blog posts.**
+3. **Correct the heading levels inside blog posts.**
    - Post headings in Markdown start at `###`, so each post jumps from
      `h1` to `h3`.
    - Change the top level of headings within posts to `##`, and shift the
      lower levels to match.
    - Check the other pages under `hugo/content/` for the same problem.
 
-5. **Give the parts of a blog post their proper elements.**
+4. **Give the parts of a blog post their proper elements.**
    - In `blog/single.html`, make the tag list the article's `<footer>`,
      or a `<nav aria-label="Tags">`, instead of `div#default-single-tags`.
    - In `partials/menu-contextual.html`, make the related-posts list an
@@ -61,7 +50,7 @@ resulting changes to `public/` with it.
    - Remove the " - " separators written into the reading-time and
      word-count `span`s; draw them with CSS if wanted.
 
-6. **Write the other missing descriptions.**
+5. **Write the other missing descriptions.**
    - A page without a `description` in its front matter has no
      description `<meta>` at all. These published pages ought to have
      one:
@@ -75,7 +64,7 @@ resulting changes to `public/` with it.
      drafts have none: 7 in `blog/`, all 8 in `daily/` and all 3 in
      `workout/`.
 
-7. **Write a new article, or revise "Motivating Engagement", using
+6. **Write a new article, or revise "Motivating Engagement", using
    Gallup's current Q12 data.**
    - "Motivating Engagement" (`hugo/content/blog/motivating-engagement.md`)
      draws on Gallup's 2016 Q12 meta-analysis: 82,000 business units and
@@ -89,7 +78,7 @@ resulting changes to `public/` with it.
      or keep the post as a record of the 2016 findings and write a new
      article on the current data, linking the two.
 
-8. **Write a new post revisiting remote work.**
+7. **Write a new post revisiting remote work.**
    - "Work-From-Home Essentials Cheat Sheet" was written in 2020 for teams
      moving home in a hurry, and was updated on 2026-12-16 only to
      replace outdated tools and reorganise the checklist.
@@ -108,7 +97,7 @@ resulting changes to `public/` with it.
    - Link the new post from the cheat sheet, and the cheat sheet from the
      new post.
 
-9. **Record the update to "Install Nix on macOS Catalina" with
+8. **Record the update to "Install Nix on macOS Catalina" with
    `lastmod`.**
    - The post (`hugo/content/blog/install-nix-on-macos-catalina.md`)
      marks its update with a line written into the text, "**Updated on:
@@ -117,63 +106,63 @@ resulting changes to `public/` with it.
      in the front matter, so that the post template shows the update like
      any other (see "Updating Posts" in `AGENTS.md`).
 
-10. **Remove stray whitespace from the `<body>`.**
-    - Apply the whitespace rule in `AGENTS.md` to the remaining templates
-      and partials that generate the `<body>`: one tag per line,
-      consistently indented, with no blank or whitespace-only lines.
-    - The `<head>`, the `<main>` of list pages and blog posts, and the 404
-      page already follow it. What remains is mainly `_default/baseof.html`
-      (the `<body>` itself), the site header and nav, the footer and its
-      social links, `partials/single-content.html`, and the tag templates
-      (`_default/taxonomy.html` and `_default/terms.html`).
-    - At present, about 30 lines of the `<body>` are still blank on every
-      page, and many more on the tag index.
-    - Decide whether to keep the current style of one attribute per line
-      with the closing `>` on the following line (as in `<body`, `<main`
-      and `<article`), or to put each opening tag on a single line.
-    - Doing this before the other `<body>` items keeps their diffs small;
-      otherwise, clean up each template as it is changed for another item.
+9. **Remove stray whitespace from the `<body>`.**
+   - Apply the whitespace rule in `AGENTS.md` to the remaining templates
+     and partials that generate the `<body>`: one tag per line,
+     consistently indented, with no blank or whitespace-only lines.
+   - The `<head>`, the `<main>` of list pages and blog posts, and the 404
+     page already follow it. What remains is mainly `_default/baseof.html`
+     (the `<body>` itself), the site header and nav, the footer and its
+     social links, `partials/single-content.html`, and the tag index
+     (`_default/terms.html`).
+   - At present, about 30 lines of the `<body>` are still blank on every
+     page, and many more on the tag index.
+   - Decide whether to keep the current style of one attribute per line
+     with the closing `>` on the following line (as in `<body`, `<main`
+     and `<article`), or to put each opening tag on a single line.
+   - Doing this before the other `<body>` items keeps their diffs small;
+     otherwise, clean up each template as it is changed for another item.
 
-11. **Tidy `robots.txt`.**
+10. **Tidy `robots.txt`.**
     - `hugo/layouts/robots.txt` emits stray blank lines and an indented
       `Disallow:` line, and its comment describes the template rather than
       the site.
     - Add `Sitemap: https://robinbb.com/sitemap.xml`, so that crawlers
       find the sitemap.
 
-12. **Consider real redirects for Hugo's alias pages.**
+11. **Consider real redirects for Hugo's alias pages.**
     - Aliases such as `/post/74880055672/our-tech-startup-was-acquired/`
       and `/blog/page/1/` are served as pages with a
       `<meta http-equiv="refresh">` and status 200.
     - Redirects in `netlify.toml` (status 301) would be cleaner for
       browsers and search engines.
 
-13. **Wrap the pagination in a `nav`.**
+12. **Wrap the pagination in a `nav`.**
     - In `partials/list-content.html`, put the re-indented output of
       Hugo's built-in `pagination.html` inside
       `<nav aria-label="Pagination">…</nav>`.
 
-14. **Fix the empty header on the home page.**
+13. **Fix the empty header on the home page.**
     - In `partials/site-header.html`, the home page's `header` contains
       only a spacer `div` with `&nbsp;`, which gives screen readers an
       empty banner landmark.
     - Either show the site nav on the home page as well, or omit the
       header there and create the space with CSS.
 
-15. **Remove redundant ARIA roles.**
+14. **Remove redundant ARIA roles.**
     - Remove `role="main"` (`_default/baseof.html`), `role="navigation"`
       (`partials/site-nav.html`) and `role="contentinfo"`
       (`partials/site-footer.html`); the elements already have these
       roles.
 
-16. **Remove unused IDs.**
+15. **Remove unused IDs.**
     - Almost every element carries an ID, such as `default-single-article`
       or `site-header-nav-wrapper`, left over from the Ananke theme.
     - Only `#default-single-content-wrapper` is used by the CSS
       (`hugo/theme-src/css/`). Remove the others, then rebuild the theme
       and check that nothing changes.
 
-17. **Simplify the footer.**
+16. **Simplify the footer.**
     - In `partials/site-footer.html`, mark up the copyright line as
       `<p><small>…</small></p>` instead of a bare `div`.
     - In `partials/social-follow.html`, give each link a single accessible
@@ -181,7 +170,7 @@ resulting changes to `public/` with it.
       attributes that repeat it, and fix the doubled em-dash ("——") in the
       current labels.
 
-18. **Replace other leftover markup.**
+17. **Replace other leftover markup.**
     - In `partials/list-content.html`, the `<section>` around `.Content`
       has no heading; make it a `div`.
     - Remove `partials/i18nlist.html`, which nothing uses.

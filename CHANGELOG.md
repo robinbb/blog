@@ -5,6 +5,25 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Rebuilt the post summaries as a list of articles.**
+  - Each summary, in `partials/summary.html`, is now an `<article>` with
+    its heading, the post's date in a `<time datetime="…">` element,
+    and its description. It replaces three nested `div`s.
+  - On the Blog, Daily and Workout pages (`partials/list-content.html`)
+    and on the tag pages (`_default/taxonomy.html`), the summaries are
+    now the items of a `<ul>`, which replaces a `section` of `div`s. The
+    Tachyons classes `list pl0 mv0` remove the bullets, indentation and
+    margins of the list, so that the layout is unchanged.
+  - Removed `id="partials-summary-div-summary"`, which was repeated on
+    every summary and so made those pages invalid HTML, and the
+    nonstandard `x-class` attribute.
+  - A post without a description no longer produces an empty `<p></p>`.
+  - The one visible change is the date beneath each title, in small
+    type.
+  - `_default/taxonomy.html` now follows the whitespace rule in
+    `AGENTS.md`. The tag index (`_default/terms.html`) was left alone,
+    because "Rewrite the tag index" removes its summaries.
+
 - **Removed the double redirect for `/meet`.**
   - `/meet` redirected to `/contact`, which Netlify then redirected to
     `/contact/`, so visitors took two hops to reach the Contact page.
