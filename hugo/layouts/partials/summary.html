@@ -1,6 +1,23 @@
+{{- /*
+  A summary of one page, for a list of pages. Call it with the page, or
+  with (dict "page" $page "level" 2) to give its heading a level other
+  than the default, 3. The output has no leading or trailing newline.
+*/}}
+{{- $page := . }}
+{{- $level := 3 }}
+{{- if reflect.IsMap . }}
+  {{- $page = .page }}
+  {{- $level = .level | default 3 }}
+{{- end }}
+{{- with $page -}}
 <div class="b--gray relative w-100 nested-copy-line-height"
  ><div class="overflow-hidden"
-   ><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+   >
+   {{- if eq $level 2 -}}
+   <h2 class="summary-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+   {{- else -}}
+   <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+   {{- end }}
     <div
      id="partials-summary-div-summary"
      x-class="weather nested-links lh-copy nested-copy-line-height"
@@ -8,3 +25,4 @@
     </div>
   </div>
 </div>
+{{- end -}}

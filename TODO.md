@@ -14,20 +14,24 @@ commit the resulting changes to `public/` with it.
     "robinbb".
   - This also removed the Hugo deprecation warnings about `.Params.title`.
 
-- [ ] **Add an `h1` to every list page** (Blog, Daily, Workout).
-  - In `partials/list-content.html`, render the section's title, which is
-    currently never shown.
-  - Replace `<header><section>{{ .Description }}</section></header>` with
-    `<header><h1>{{ .Title }}</h1><p>{{ .Description }}</p></header>`.
-  - A `section` without a heading is the wrong element for the
-    description.
+- [x] **Add an `h1` to every list page** (Blog, Daily, Workout).
+  - In `partials/list-content.html`, render the section's title as a
+    visible `h1`, styled like the `h1` of other pages.
+  - Put the description in a `<p>` instead of a `<section>`, and omit it
+    when a section has none.
+  - The list pages once had an `h1` with the `hidden` attribute, removed
+    in commit `085567a`; `hidden` hides an element from screen readers as
+    well as from sight, so that heading served no one.
 
 - [ ] **Rebuild the post summaries as a list of articles.**
   - In `partials/summary.html` and the templates that loop over it
     (`partials/list-content.html`, `_default/taxonomy.html`,
     `_default/terms.html`), replace the three nested `div`s with
     `<ul>` / `<li><article>`.
-  - Make each summary title an `h2` (beneath the page's `h1`), not an `h3`.
+  - [x] On list pages, make each summary title an `h2` (beneath the page's
+    `h1`), not an `h3`. The class `summary-title` keeps the size of an
+    `h3`. Tag pages and the tag index still use `h3`, until their own
+    headings are fixed.
   - Remove `id="partials-summary-div-summary"`, which is repeated on every
     summary and so makes the pages invalid HTML.
   - Remove the nonstandard `x-class` attribute.
