@@ -1,28 +1,26 @@
-{{/*
-  Use Hugo's native Table of contents feature. You must set `toc: true` in your parameters for this to show.
-  https://gohugo.io/content-management/toc/
-*/}}
-{{- if .Params.toc -}}
-  <div class="bg-light-gray pa3 nested-list-reset nested-copy-line-height nested-links">
-    <p class="b mb3">{{ i18n "whatsInThis" . }}</p>
-      {{ .TableOfContents }}
-  </div>
-{{- end -}}
-
-{{/*
-  Use Hugo's native related content feature to pull in content that may have similar parameters, like tags. etc.
-  https://gohugo.io/content-management/related/
-*/}}
-
-{{ $related := .Site.RegularPages.Related . | first 15 }}
-{{ with $related }}
+{{- /*
+  The page's table of contents, if `toc: true` is set in its front matter
+  (https://gohugo.io/content-management/toc/), followed by related pages
+  (https://gohugo.io/content-management/related-content/). Each block
+  starts on a new line; the output has no trailing newline.
+*/ -}}
+{{- if .Params.toc }}
+<div
+ class="bg-light-gray pa3 nested-list-reset nested-copy-line-height nested-links"
+ ><p class="b mb3">{{ i18n "whatsInThis" . }}</p>
+  {{ replace .TableOfContents "\n" "\n  " | safeHTML }}
+</div>
+{{- end }}
+{{- with .Site.RegularPages.Related . | first 15 }}
 <div
  id="partials-menu-contextual"
  class="bt b--gray nested-list-reset"
- ><ul class="pa0 nested-list-reset list"
-   >{{ range . }}
-    <li><a href="{{ .RelPermalink }}">{{- .Title -}}</a></li>
-    {{ end }}
+ ><ul
+   class="pa0 nested-list-reset list"
+   >
+  {{- range . }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+  {{- end }}
   </ul>
 </div>
-{{ end }}
+{{- end -}}

@@ -1,14 +1,21 @@
+{{- /*
+  The page's tags, as a list of links. The output has no leading or
+  trailing newline.
+*/ -}}
 <div
  id="partials-tags"
  class="bt b--gray nested-list-reset"
- ><ul class="pa0 list"
-   >{{ range .Params.tags }}
-    <li class="dib"
+ ><ul
+   class="pa0 list"
+   >
+  {{- range .Params.tags }}
+    <li
+     class="dib"
      ><a
-       href="{{ "/tags/" | relLangURL }}{{ . | urlize }}"
+       href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/"
        class="link grow br-pill ba ph2 pv0 mb1 dib"
-       >{{- . -}}</a>
-    </li>
-    {{ end }}
+       >{{ . }}</a></li>
+  {{- end }}
   </ul>
 </div>
+{{- /* No trailing newline. */ -}}

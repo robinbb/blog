@@ -31,10 +31,26 @@ of the site, its layout and its build, read `README.md`.
   - Re-indent the output of Hugo's built-in templates rather than
     including it as it is (see the Open Graph, Schema.org and Twitter tags
     in `hugo/layouts/_default/baseof.html`).
-- The `<head>` already follows this rule. The `<body>` templates do not
-  yet; bring each one into line when changing it.
+  - Do not re-indent rendered Markdown (`.Content`): doing so would change
+    the contents of `<pre>` blocks.
+- The `<head>` already follows this rule, and so do some `<body>`
+  templates. Bring each of the others into line when changing it.
 - After changing a template, run `./build` and check the diff of
   `public/` for stray whitespace.
+
+## Updating Posts
+
+- Never change a post's `date`: it records when the post was written, and
+  changing it would move the post to the top of the Blog page and could
+  send it to feed subscribers again as new.
+- Make small fixes, such as dead links and typos, in place, with no
+  notice.
+- For a substantive update, edit the same file, and set `lastmod` to the
+  date of the update and `update_note` to a sentence saying what changed.
+  The post template then shows "Updated", with that date and note,
+  beneath the post's date.
+- For a new perspective or new data, write a new post instead, and link
+  the old and new posts to each other.
 
 ## To-do List and Change Log
 

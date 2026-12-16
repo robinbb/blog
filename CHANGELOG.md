@@ -5,6 +5,38 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Revised "Work-From-Home Essentials Cheat Sheet", and replaced its
+  dead link to BlueJeans.**
+  - BlueJeans has been discontinued, and its domain no longer resolves.
+    Microsoft Teams and Jitsi Meet replace it among the video-conferencing
+    tools. Zoom was removed from them, because Robin prefers open-source
+    tools where feasible, and Jitsi Meet is an open-source alternative.
+  - Phabricator, no longer maintained since 1 June 2021, was replaced by
+    its community successor, Phorge. IRC was replaced by Zulip, whose
+    threaded conversations suit asynchronous work. Microsoft Teams and
+    GitLab were added, and Rocket.Chat's link was updated to its new
+    domain.
+  - Every tool is now linked. The checklist is grouped under three
+    headings, Equipment, Software and Practices, with the paragraph on
+    choosing tools at the head of Software. The talk's slides, hosted on
+    this site, are linked beside the talk. "Like" became "such as", and
+    "video conferencing" became "video-conferencing"; the description was
+    cut to its first sentence.
+  - The post keeps its original date, 13 August 2020, since it
+    accompanies a talk given that day. It records the update with
+    `lastmod` and a new front-matter field, `update_note`.
+  - `blog/single.html` now shows "Updated", with the date and note,
+    beneath the date of any post whose `lastmod` differs from its `date`.
+    The policy for updating posts is in `AGENTS.md`.
+  - The post template, `partials/tags.html` and
+    `partials/menu-contextual.html` were brought into line with the
+    whitespace rule. Tag links now end with a slash, which avoids a
+    redirect.
+  - Suggestions for what the cheat sheet leaves out (security,
+    documentation, working hours, home-office budgets and social
+    connection) became the to-do item "Write a new post revisiting remote
+    work".
+
 - **Replaced the dead link to the Gallup Q12 report.**
   - "Motivating Engagement" and "Leadership References" linked to
     Gallup's 2016 Q12 meta-analysis report at

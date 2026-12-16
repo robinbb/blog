@@ -1,58 +1,69 @@
-{{ define "main" }}
-  {{ $featured_image := partial "func/GetFeaturedImage.html" . }}
-  {{ $section := .Site.GetPage "section" .Section }}
-  <article
-   id="default-single-article"
-   class="cf pa3 center mw9"
-   ><header
-     id="default-single-header"
-     class="fn fl-l w-50-l pr3-l"
-     ><h1
-       id="default-single-title"
-       class="lh-title"
-       >{{ .Title }}</h1>
-      {{- with .Params.author -}}
-      <p
-       class="tracked"
-       >By <strong>{{ if reflect.IsSlice . }}{{ delimit . ", " | markdownify }}{{else}}{{ . | markdownify }}{{ end }}</strong></p>
-      {{- end -}}
-      <time
-       class=""
-       {{ printf `datetime="%s"` (.Date.Format "2006-01-02T15:04:05Z07:00") | safeHTMLAttr }}
-       >{{- .Date.Format "2006 January 2" -}}</time>
-      {{/*
-          Show "reading time" and "word count" but only if one of the following are true:
-          1) A global config `params` value is set `show_reading_time = true`
-          2) A section front matter value is set `show_reading_time = true`
-          3) A page front matter value is set `show_reading_time = true`
-        */}}
-      {{ if (or (eq (.Param "show_reading_time") true) (eq $section.Params.show_reading_time true) )}}
-      <span class="mv4 dib tracked"> - {{ .ReadingTime}} minutes read</span>
-      <span class="mv4 dib tracked"> - {{ .WordCount}} words</span>
-      {{ end }}
-      {{ if $featured_image }}
-        {{ $featured_image := (trim $featured_image "/") | absURL }}
-        <div
-         class="w-100 mb3"
-         ><img
-           src="{{ $featured_image }}"
-           class="img"
-           />
-        </div>
-      {{ end }}
-    </header>
-    <div
-     id="default-single-content-wrapper"
-     class="fn fl-l w-50-l nested-copy-line-height lh-copy nested-links nested-img"
-     >{{- .Content -}}
-    </div>
-    <div
-     id="default-single-tags"
-     class="fn fl-l w-50-l pr3-l tr"
-     >{{- partial "tags.html" . -}}</div>
-    <div
-     id="default-single-contextualenu"
-     class="fn fl-l w-50-l tl"
-     >{{- partial "menu-contextual.html" . -}}</div>
-  </article>
-{{ end }}
+{{- /*
+  A blog post. Its indentation continues that of the <main> element in
+  _default/baseof.html. The rendered Markdown (.Content) is left as it is,
+  because re-indenting it would change the contents of <pre> blocks.
+
+  A post that has been substantively updated sets `lastmod` in its front
+  matter, and may set `update_note` to say what changed; the post then
+  shows "Updated" with that date and note beneath its date.
+*/ -}}
+{{- define "main" -}}
+{{- $featured_image := partial "func/GetFeaturedImage.html" . -}}
+{{- $section := .Site.GetPage "section" .Section -}}
+<article
+         id="default-single-article"
+         class="cf pa3 center mw9"
+         ><header
+           id="default-single-header"
+           class="fn fl-l w-50-l pr3-l"
+           ><h1
+             id="default-single-title"
+             class="lh-title"
+             >{{ .Title }}</h1>
+            {{- with .Params.author }}
+            <p
+             class="tracked"
+             >By <strong>{{ if reflect.IsSlice . }}{{ delimit . ", " | markdownify }}{{ else }}{{ . | markdownify }}{{ end }}</strong></p>
+            {{- end }}
+            <time
+             datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}"
+             >{{ .Date.Format "2006 January 2" }}</time>
+            {{- if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }}
+            <p
+             class="f6"
+             >Updated <time datetime="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Lastmod.Format "2006 January 2" }}</time>{{ with .Params.update_note }}: {{ . }}{{ end }}</p>
+            {{- end }}
+            {{- /*
+              Show the reading time and word count only if `show_reading_time`
+              is true in the site's params, the section's front matter or the
+              page's front matter.
+            */}}
+            {{- if or (eq (.Param "show_reading_time") true) (eq $section.Params.show_reading_time true) }}
+            <span class="mv4 dib tracked"> - {{ .ReadingTime }} minutes read</span>
+            <span class="mv4 dib tracked"> - {{ .WordCount }} words</span>
+            {{- end }}
+            {{- with $featured_image }}
+            <div
+             class="w-100 mb3"
+             ><img
+               src="{{ trim . "/" | absURL }}"
+               class="img"
+               ></div>
+            {{- end }}
+          </header>
+          <div
+           id="default-single-content-wrapper"
+           class="fn fl-l w-50-l nested-copy-line-height lh-copy nested-links nested-img"
+           >{{ .Content }}</div>
+          <div
+           id="default-single-tags"
+           class="fn fl-l w-50-l pr3-l tr"
+           >{{ replace (partial "tags.html" .) "\n" "\n            " | safeHTML }}
+          </div>
+          <div
+           id="default-single-contextualenu"
+           class="fn fl-l w-50-l tl"
+           >{{ replace (partial "menu-contextual.html" .) "\n" "\n            " | safeHTML }}
+          </div>
+        </article>
+{{- end -}}
