@@ -7,7 +7,7 @@
 
 [[redirects]]
   from = "/meet"
-  to = "/contact"
+  to = "/contact/"
   status = 302
 
 # The home page's feed was removed; send its subscribers to the Blog's.

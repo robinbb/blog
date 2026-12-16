@@ -5,6 +5,12 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Removed the double redirect for `/meet`.**
+  - `/meet` redirected to `/contact`, which Netlify then redirected to
+    `/contact/`, so visitors took two hops to reach the Contact page.
+  - The redirect in `netlify.toml` now points straight to `/contact/`. It
+    stays temporary (status 302).
+
 - **Checked the external links that refused an automated check, and
   replaced those that had died.**
   - The first check of the live site's links found 16 that answered
