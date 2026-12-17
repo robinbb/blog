@@ -35,21 +35,8 @@
             {{- end }}
           </ul>
           {{- end }}
-          {{- /*
-            Hugo's built-in pagination, re-indented: the list at this
-            level, its items one level deeper, and their links one level
-            deeper still.
-          */}}
-          {{- range split (partial "pagination.html" .) "\n" }}
-            {{- with strings.TrimSpace . }}
-              {{- $indent := "          " }}
-              {{- if or (hasPrefix . "<li") (hasPrefix . "</li") }}
-                {{- $indent = "            " }}
-              {{- else if hasPrefix . "<a" }}
-                {{- $indent = "              " }}
-              {{- end }}
-              {{- printf "\n%s%s" $indent . | safeHTML }}
-            {{- end }}
+          {{- with partial "pager.html" . }}
+          {{ replace . "\n" "\n          " | safeHTML }}
           {{- end }}
         </article>
 {{- /* No trailing newline. */ -}}

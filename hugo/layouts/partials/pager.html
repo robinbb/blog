@@ -1,0 +1,43 @@
+{{- /*
+  Links to the pages of a paginated list, in a nav. It replaces Hugo's
+  built-in pagination.html, keeping its classes, which the stylesheet
+  styles, but not its faults: that template marks each link as a button,
+  and renders the unavailable "First" and "Previous" (or "Next" and
+  "Last") as links without an href, which the stylesheet hides anyway.
+  Every page number is listed. The output has no leading or trailing
+  newline, and is empty when the list has only one page.
+*/ -}}
+{{- $pager := .Paginator }}
+{{- if gt $pager.TotalPages 1 }}
+  {{- $items := slice }}
+  {{- if $pager.HasPrev }}
+    {{- $items = $items | append (dict "url" $pager.First.URL "label" "First" "text" "&laquo;&laquo;") }}
+    {{- $items = $items | append (dict "url" $pager.Prev.URL "label" "Previous" "text" "&laquo;") }}
+  {{- end }}
+  {{- range $pager.Pagers }}
+    {{- $items = $items | append (dict "url" .URL "label" (printf "Page %d" .PageNumber) "number" .PageNumber "current" (eq .PageNumber $pager.PageNumber)) }}
+  {{- end }}
+  {{- if $pager.HasNext }}
+    {{- $items = $items | append (dict "url" $pager.Next.URL "label" "Next" "text" "&raquo;") }}
+    {{- $items = $items | append (dict "url" $pager.Last.URL "label" "Last" "text" "&raquo;&raquo;") }}
+  {{- end -}}
+<nav
+ aria-label="Pagination"
+ ><ul
+   class="pagination pagination-default"
+   >
+  {{- range $items }}
+    <li
+     class="page-item{{ if .current }} active{{ end }}"
+     ><a
+       href="{{ .url }}"
+       {{- if .current }}
+       aria-current="page"
+       {{- end }}
+       aria-label="{{ .label }}"
+       class="page-link"
+       >{{ with .number }}{{ . }}{{ else }}<span aria-hidden="true">{{ .text | safeHTML }}</span>{{ end }}</a></li>
+  {{- end }}
+  </ul>
+</nav>
+{{- end -}}

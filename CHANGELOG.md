@@ -5,6 +5,25 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Put the pagination in a `nav`, with the site's own template.**
+  - The links between the pages of the Blog are now a
+    `<nav aria-label="Pagination">`, written by a new partial,
+    `partials/pager.html`, in place of Hugo's built-in
+    `pagination.html`. It keeps that template's classes, which the
+    stylesheet styles, and follows the site's whitespace style.
+  - Hugo's template marked every link `role="button"`, which told
+    screen readers that the links were buttons, and it rendered the
+    unavailable "First" and "Previous" (or "Next" and "Last") as links
+    without an `href`, which the stylesheet hid. The new template has
+    no `role`, and leaves the unavailable links out.
+  - The link to the current page now has an `href` and
+    `aria-current="page"`. Because of the `href`, the stylesheet's
+    shading of the current page (`a:link` in
+    `_hugo-internal-templates.css`) now applies; it never did before.
+  - The new template lists every page number. Hugo's showed a window of
+    at most seven, which makes no difference while the Blog has three
+    pages.
+
 - **Replaced Hugo's alias pages with real redirects.**
   - Four URLs were served as small pages that redirected with a
     `<meta http-equiv="refresh">` and status 200: the old Tumblr URL of
