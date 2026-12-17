@@ -9,27 +9,20 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Fix the empty header on the home page.**
-   - In `partials/site-header.html`, the home page's `header` contains
-     only a spacer `div` with `&nbsp;`, which gives screen readers an
-     empty banner landmark.
-   - Either show the site nav on the home page as well, or omit the
-     header there and create the space with CSS.
-
-2. **Remove redundant ARIA roles.**
+1. **Remove redundant ARIA roles.**
    - Remove `role="main"` (`_default/baseof.html`), `role="navigation"`
      (`partials/site-nav.html`) and `role="contentinfo"`
      (`partials/site-footer.html`); the elements already have these
      roles.
 
-3. **Remove unused IDs.**
+2. **Remove unused IDs.**
    - Almost every element carries an ID, such as `default-single-article`
      or `site-header-nav-wrapper`, left over from the Ananke theme.
    - Only `#default-single-content-wrapper` is used by the CSS
      (`hugo/theme-src/css/`). Remove the others, then rebuild the theme
      and check that nothing changes.
 
-4. **Simplify the footer.**
+3. **Simplify the footer.**
    - In `partials/site-footer.html`, mark up the copyright line as
      `<p><small>…</small></p>` instead of a bare `div`.
    - In `partials/social-follow.html`, give each link a single accessible
@@ -37,12 +30,12 @@ resulting changes to `public/` with it.
      attributes that repeat it, and fix the doubled em-dash ("——") in the
      current labels.
 
-5. **Replace other leftover markup.**
+4. **Replace other leftover markup.**
    - Remove `partials/i18nlist.html`, which nothing uses.
    - Remove the empty `partials/site-scripts.html`, together with the
      `scripts` block in `_default/baseof.html` that includes it.
 
-6. **Remove the duplicate titles from the drafts.**
+5. **Remove the duplicate titles from the drafts.**
    - Five drafts in `hugo/content/blog/` open with a level-1 heading
      that repeats their title: `a-standard-for-dev-environments.md`,
      `levels-of-leadership.md`, `managing-up.md`, `mission.md` and

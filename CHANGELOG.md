@@ -5,6 +5,20 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Fixed the empty header on the home page.**
+  - The home page's `<header>` held only a spacer, `&nbsp;` in large
+    type, which gave it the empty banner landmark that screen readers
+    announce. The home page now has no `<header>`; the spacer is a
+    plain `div`, marked `aria-hidden="true"`, in
+    `partials/site-header.html`.
+  - Showing the site nav on the home page was rejected: it holds only
+    the site's name, which there would link to the page itself.
+  - The spacer was kept, rather than replaced by padding in the CSS,
+    because the body is a flex column with `justify-between`: on a
+    screen taller than the page, its children are spread out from top
+    to bottom, and removing one would move the home page's content.
+    The page looks as it did.
+
 - **Put the pagination in a `nav`, with the site's own template.**
   - The links between the pages of the Blog are now a
     `<nav aria-label="Pagination">`, written by a new partial,

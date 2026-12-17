@@ -1,15 +1,24 @@
 {{- /*
-  The site header: the site nav, or on the home page an empty spacer of
-  the same height. The output has no leading or trailing newline.
+  The site header, holding the site nav. The home page has no header,
+  because its nav would hold only a link to the page itself; it gets a
+  spacer of the same height instead, hidden from screen readers. The
+  spacer keeps the page's layout: the body is a flex column whose
+  children are spread out from top to bottom, so it must stay a child
+  of its own. The output has no leading or trailing newline.
 */ -}}
+{{- if .IsHome -}}
+<div
+ class="pa3 pb4 tc"
+ aria-hidden="true"
+ ><span class="f2">&nbsp;</span></div>
+{{- else -}}
 <header
  id="site-header-header"
  ><div
    id="site-header-nav-wrapper"
    class="{{ with .Site.Params.background_color_class }}{{ . }} {{ end }}pb0"
-   >{{ if .IsHome }}<div
-     class="pa3 pb4 tc"
-     ><span class="f2">&nbsp;</span></div>{{ else }}{{ replace (partial "site-nav.html" .) "\n" "\n    " | safeHTML }}{{ end }}
+   >{{ replace (partial "site-nav.html" .) "\n" "\n    " | safeHTML }}
   </div>
 </header>
+{{- end }}
 {{- /* No trailing newline. */ -}}
