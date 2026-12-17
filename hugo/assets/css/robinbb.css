@@ -9,13 +9,14 @@
   --accent: #b3d1ef;
   --accent-highlight: #c9e0f7;
   --background: #291f14;
+  --text: #efd1b3;
 }
 
 /* Default styles */
 body {
   font-family: "PT Sans Narrow", sans-serif;
   background-color: var(--background);
-  color: #efd1b3;
+  color: var(--text);
 }
 
 /* Exception: site title */
@@ -85,6 +86,20 @@ a, .nested-links a {
 a:hover, .nested-links a:hover {
   color: var(--accent-highlight);
   text-decoration: underline;
+}
+
+/*
+  The icons in the footer (partials/social-follow.html) are drawn in
+  their link's colour. They take the text colour, like the site title
+  and the copyright line, and the link colour on hover, which shows
+  that they are links.
+*/
+footer .link-transition {
+  color: var(--text);
+}
+
+footer .link-transition:hover {
+  color: var(--accent);
 }
 
 /* Long links, such as URLs, wrap rather than overflow on narrow screens. */

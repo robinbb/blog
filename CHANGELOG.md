@@ -5,6 +5,27 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Drew the social icons in the text colour.**
+  - The icons in the footer are solid tiles, drawn in their link's
+    colour, so they were the brightest blue on the page, louder than
+    anything else in the footer. They now take the text colour,
+    `#efd1b3`, like the site title and the copyright line, and turn
+    the link colour on hover, which shows that they are links. The
+    rules are in `hugo/assets/css/robinbb.css`; the text colour became
+    a custom property, `--text`, used by the body and the icons.
+  - Robin chose this from four schemes, rendered side by side. The
+    others were rejected:
+    - Keeping the link colour left the icons too loud.
+    - Ananke's intended scheme, grey with each network's own colour on
+      hover, was the only cool colour on a warm page. LinkedIn's blue
+      is darker than the grey, so on hover that icon seemed to switch
+      off, and email has no colour of its own.
+    - The muted brown of the code-block border was the quietest, but
+      made the icons, email in particular, harder to find.
+  - The computed styles of eleven typical pages were compared before
+    and after, at 1280px and 390px. Only the icons and their links
+    changed.
+
 - **Restyled the pager to match the site.**
   - The pager on the Blog's pages still had Ananke's light-theme look:
     small white boxes with dark grey text, the only light element on

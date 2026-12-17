@@ -9,17 +9,7 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Decide the colour of the social icons.**
-   - The icons in the footer (`hugo/layouts/partials/social-follow.html`)
-     are drawn in the link colour, `#b3d1ef`, and become lighter on
-     hover. Ananke's stylesheet once meant them to be grey, with each
-     network's own colour on hover, but those rules never took effect
-     and were removed on 2026-12-17.
-   - Either keep the link colour, which needs no change, or choose
-     other colours. The networks' own colours have poor contrast on
-     the dark brown background: LinkedIn's blue reaches only 3.3 to 1.
-
-2. **Replace Tachyons with a small stylesheet of the site's own.**
+1. **Replace Tachyons with a small stylesheet of the site's own.**
    - `hugo/assets/css/tachyons-4.12.0.min.css` is 13.1 KB of the
      stylesheet's 16.9 KB compressed, but the pages use only 66 of its
      2,073 classes. Version 4.12.0, from 2020, is its last release, so
