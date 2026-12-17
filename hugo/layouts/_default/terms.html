@@ -4,7 +4,7 @@
   _default/baseof.html.
 */ -}}
 {{- define "main" -}}
-<article
+<div
          class="cf pa3 pa4-m pa4-l"
          ><header
            ><h1
@@ -28,5 +28,5 @@
             <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> ({{ .Count }})</li>
             {{- end }}
           </ul>
-        </article>
+        </div>
 {{- end -}}

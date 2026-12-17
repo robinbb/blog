@@ -4,7 +4,7 @@
   _default/baseof.html. The rendered Markdown (.Content) is left as it
   is, because re-indenting it would change the contents of <pre> blocks.
 */ -}}
-<article
+<div
          class="pa3 nested-copy-line-height nested-img"
          ><header
            ><h1
@@ -41,5 +41,5 @@
           {{- with partial "pager.html" . }}
           {{ replace . "\n" "\n          " | safeHTML }}
           {{- end }}
-        </article>
+        </div>
 {{- /* No trailing newline. */ -}}

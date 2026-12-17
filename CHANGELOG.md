@@ -5,6 +5,16 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Removed the `article` around list pages.**
+  - On the Blog, Dailies, Workouts, the tag pages and the tag index
+    (`partials/list-content.html`, `_default/term.html`,
+    `_default/terms.html`), an `<article>` had held the whole page. A
+    list of posts is not one self-contained composition; the posts
+    within it, which remain `article`s, are.
+  - The outer element is now a `div` with the same classes, which the
+    layout needs for its padding and for styling the elements within
+    it. Neither the stylesheet nor the look of the pages changed.
+
 - **Corrected the X (Twitter) card type.**
   - Hugo's built-in `twitter_cards.html` asked for the large image card
     (`summary_large_image`) whenever a page had an image. For the 92

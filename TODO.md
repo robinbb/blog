@@ -9,16 +9,7 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Remove the `article` around list pages.**
-   - On the Blog, Dailies, Workouts, tag pages and the tag index
-     (`partials/list-content.html`, `_default/term.html`,
-     `_default/terms.html`), an `<article>` holds the whole page. A
-     list of posts is not one self-contained composition; the posts
-     within it are rightly `article`s.
-   - Put the page's `<header>` and list directly in `<main>`, moving
-     the `article`'s classes to a `div` if the layout needs them.
-
-2. **Tidy the templates.**
+1. **Tidy the templates.**
    - Mark up dates with the date alone, as `datetime="2020-11-25"`,
      instead of `2020-11-25T00:00:00Z`: no time of day is known
      (`partials/summary.html`, `blog/single.html`).
