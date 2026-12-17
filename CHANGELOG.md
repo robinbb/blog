@@ -5,6 +5,14 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Removed leftover template code.**
+  - `partials/i18nlist.html`, Ananke's list of translations, was
+    removed: nothing included it, and the site has one language.
+  - `partials/site-scripts.html` was empty, and was removed together
+    with the `scripts` block in `_default/baseof.html` that included
+    it.
+  - The generated site did not change.
+
 - **Simplified the footer.**
   - The copyright line is now `<p><small>…</small></p>` instead of a
     bare `div`. The `p` has `mv0`, to keep the browser's margins out,

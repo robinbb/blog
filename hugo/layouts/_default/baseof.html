@@ -65,6 +65,5 @@
        >{{ block "main" . }}{{ end }}</main>
       {{ block "footer" . }}{{ replace (partial "site-footer.html" .) "\n" "\n      " | safeHTML }}{{ end }}
     </div>
-    {{- block "scripts" . }}{{ partial "site-scripts.html" . }}{{ end }}
   </body>
 </html>

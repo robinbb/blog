@@ -9,12 +9,7 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Replace other leftover markup.**
-   - Remove `partials/i18nlist.html`, which nothing uses.
-   - Remove the empty `partials/site-scripts.html`, together with the
-     `scripts` block in `_default/baseof.html` that includes it.
-
-2. **Remove the duplicate titles from the drafts.**
+1. **Remove the duplicate titles from the drafts.**
    - Five drafts in `hugo/content/blog/` open with a level-1 heading
      that repeats their title: `a-standard-for-dev-environments.md`,
      `levels-of-leadership.md`, `managing-up.md`, `mission.md` and
