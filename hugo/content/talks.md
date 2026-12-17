@@ -4,12 +4,6 @@ description: >-
   Talks that I have given.
 draft: false
 type: page
-tags:
-- consultant
-- software
-- talks
-- speaking
-- speeches
 ---
 
 - "Software Testing: Stories From The Real World"

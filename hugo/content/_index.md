@@ -4,13 +4,6 @@ description: >-
   Robin Bate Boerop is an interim CTO and international software team
   leadership consultant, on a mission to show the world a better way to make
   software.
-tags:
-- CTO
-- manager
-- leader
-- consultant
-- software
-- DevOps
 ---
 
 ## Software Team Leadership Consultant

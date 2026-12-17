@@ -4,13 +4,6 @@ description: >-
   Robin Bate Boerop's book: Software Team Leadership.
 draft: false
 type: page
-tags:
-- software
-- team
-- leadership
-- book
-- leader
-- consultant
 ---
 
 ![Photograph of Robin Bate Boerop](/images/robinbb-profile-color.jpeg)

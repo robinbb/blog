@@ -4,13 +4,6 @@ description: >-
   Talk given to nbQ on 4 October 2016.
 draft: false
 type: page
-tags:
-- talk
-- speaking
-- testing
-- leader
-- consultant
-- software
 ---
 
 

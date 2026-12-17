@@ -17,29 +17,19 @@ anything is changed.
    - The footer of every page now links to the Blog and the Contact
      page. Robin means to add Dailies, Workouts and Subscribe to it
      later, as entries in the "footer" menu in `hugo/config.toml`.
-   - The tag index and, until they are added to the footer, Dailies and
-     Workouts are linked from no page; search engines find them only
-     through the sitemap, and judge a page's importance partly by the
-     links to it.
+   - Until they are added to the footer, Dailies and Workouts are linked
+     from no page; search engines find them only through the sitemap,
+     and judge a page's importance partly by the links to it.
+   - The tag index is linked from no page either. Since the tag pages
+     are kept out of search, this matters only to readers, who reach
+     individual tag pages from the tags under each post.
    - Five posts are linked from no other post: "Our Tech Startup Was
      Acquired" (`userevents-acquisition`), "Mission Defines Success",
      "A New Beginning" (`a-new-daily-blog`), "Code Is Not An Asset" and
      "What is Nix?". Links to them from related posts would be
      editorial work, for Robin.
 
-2. **Consider the tag pages' place in search.**
-   - There are 57 tag pages. 39 of them list a single post, and none
-     has a description. All are indexable and in the sitemap, where
-     they are 58 of its 92 addresses (with the tag index). Such thin
-     pages compete with the posts and dilute the site's quality.
-   - The home page has tags of its own (CTO, manager, leader,
-     consultant, software, DevOps), so it is listed on those tag pages
-     as though it were a post.
-   - One option: `noindex, follow` on tag pages that list one post,
-     with those pages left out of the sitemap, and a generated
-     description for the rest.
-
-3. **Consider the empty Dailies and Workouts pages' place in search.**
+2. **Consider the empty Dailies and Workouts pages' place in search.**
    - `/daily/` and `/workout/` have 17 and 12 words, yet are indexable
      and in the sitemap. "A New Beginning" (2024) announces Dailies
      that do not exist.
@@ -48,7 +38,7 @@ anything is changed.
      sitemap until they have content; the templates already support
      `sitemap_exclude`.
 
-4. **Consider the duplicate addresses without a trailing slash.**
+3. **Consider the duplicate addresses without a trailing slash.**
    - `/blog/trust` and `/index.html`, for example, return their pages
      with status 200 rather than redirecting to `/blog/trust/` and `/`.
      This followed from turning off Netlify's Pretty URLs (to stop its
@@ -62,12 +52,12 @@ anything is changed.
      Then compare the deployed site with `public/` byte for byte, as
      before.
 
-5. **Consider the site's freshness.**
+4. **Consider the site's freshness.**
    - 22 of the 24 posts date from 2020; the newest is from 2024. Search
      engines favour current content for many queries.
    - Only new writing can address this; see "Writings" below.
 
-6. **Consider the minor points.**
+5. **Consider the minor points.**
    - Two descriptions run past what search results show (about 160
      characters): "Toxic Developers Destroy Productivity" (329) and
      "Your Dev Team Needs A Mission" (288). Several others are under 50
@@ -76,7 +66,7 @@ anything is changed.
      `https://robinbb.com/`, rather than one.
    - No `Strict-Transport-Security` (HSTS) header is sent.
 
-7. **Consider verifying the site with Google Search Console.**
+6. **Consider verifying the site with Google Search Console.**
    - None of the above can be measured from the outside. Google Search
      Console, and Bing Webmaster Tools, show which pages are indexed,
      the queries that bring visitors, and any crawl errors, and accept

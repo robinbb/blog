@@ -1,12 +1,13 @@
 {{- /*
   The sitemap, listing every page except those that set `sitemap_exclude`
-  in their front matter. The site has one language, so the sitemap gives
-  no alternate translations.
+  in their front matter, and the tag index and tag pages, which are kept
+  out of search (see _default/baseof.html). The site has one language, so
+  the sitemap gives no alternate translations.
 */ -}}
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {{- range .Data.Pages }}
-  {{- if ne .Params.sitemap_exclude true }}
+  {{- if and (ne .Params.sitemap_exclude true) (not (in (slice "taxonomy" "term") .Kind)) }}
   <url>
     <loc>{{ .Permalink }}</loc>
     {{- if not .Lastmod.IsZero }}

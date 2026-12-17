@@ -5,6 +5,38 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Kept the tag pages out of search, and removed the keyword tags.**
+  - There were 57 tag pages, all indexable and in the sitemap, where
+    they were 58 of its 92 addresses. 39 listed a single page. 20
+    listed no post at all: they came from tags on the home page,
+    Interim CTO, Results, Talks, the book page and the 2016 talk page,
+    which were keywords rather than topics ("CTO for hire", "fractional
+    CTO", "virtual CTO" and so on). A page that only lists one other
+    page is thin, and can look like a doorway page made for a search
+    term.
+  - The tags were removed from those six pages, so that tags describe
+    only posts, and the home page no longer appears on tag pages as
+    though it were a post. The 20 tag pages that listed no post are
+    gone, and return 404: they were thin pages, and Google drops pages
+    that no longer exist. The search terms belong in the visible text
+    of the pages concerned, such as Interim CTO, if anywhere.
+  - The tag index and the 36 remaining tag pages now carry
+    `noindex, follow` (`hugo/layouts/_default/baseof.html`) and are
+    left out of the sitemap (`hugo/layouts/_default/sitemap.xml`), which
+    now lists 34 addresses. Readers still browse by tag, and search
+    engines still follow the tag pages' links to the posts, but the
+    tag pages no longer compete with the posts in search results.
+  - Overlapping tags were reviewed. "WFH" was merged into "work from
+    home", which the cheat sheet already had. "Remote work" stays
+    separate from "work from home", as a different thing. At Robin's
+    choice, "NixOS" stays separate from "Nix", and "management" from
+    "leadership". The "talk", "talks", "speeches" and "speaking" tags,
+    and "manager" and "leader", had been used only on the six pages
+    above, and went with their tags.
+  - Keeping tag pages with three or more posts in search, with
+    generated descriptions, was considered and rejected: the gain was
+    small, since the largest, "leadership", largely repeats the Blog.
+
 - **Described Robin as a `Person` in the structured data.**
   - The home page's JSON-LD had described only a `WebSite`, with a bare
     author name, and each post's `BlogPosting` named the same bare

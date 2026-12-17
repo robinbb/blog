@@ -5,13 +5,6 @@ description: >-
   technical software teams. Here are the results that I reliably get.
 draft: false
 type: page
-tags:
-- results
-- testimonial
-- manager
-- leader
-- consultant
-- software
 ---
 
 ## Software Teams Improved

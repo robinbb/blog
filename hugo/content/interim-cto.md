@@ -4,14 +4,6 @@ description: >-
   Robin Bate Boerop - Interim CTO. I make winning software teams.
 draft: false
 type: page
-tags:
-- CTO for hire
-- interim CTO
-- virtual CTO
-- CTO as a service
-- consultant CTO
-- freelance CTO
-- fractional CTO
 ---
 
 ![Photograph of Robin Bate Boerop](/images/robinbb-profile-color.jpeg)
