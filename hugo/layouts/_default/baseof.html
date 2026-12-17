@@ -6,7 +6,13 @@
       tag per line and no blank lines.
     */}}
     <meta charset="utf-8">
-    <title>{{ block "title" . }}{{ with .Title }}{{ . }} | {{ end }}{{ .Site.Title }}{{ end }}</title>
+    {{- /*
+      The title. Every page of a paginated section after the first adds its
+      page number, so that the pages can be told apart.
+    */}}
+    {{- $title := .Title }}
+    {{- if eq .Kind "section" }}{{ with .Paginator }}{{ if gt .PageNumber 1 }}{{ $title = printf "%s, Page %d" $title .PageNumber }}{{ end }}{{ end }}{{ end }}
+    <title>{{ with $title }}{{ . }} | {{ end }}{{ .Site.Title }}</title>
     {{- with .Description }}
     <meta name="description" content="{{ . }}">
     {{- end }}

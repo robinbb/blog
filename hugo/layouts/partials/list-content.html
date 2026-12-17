@@ -15,6 +15,11 @@
              class="tc mv0"
              >{{ . }}</p>
             {{- end }}
+            {{- with .Paginator }}{{ if gt .PageNumber 1 }}
+            <p
+             class="tc mv0"
+             >Page {{ .PageNumber }} of {{ .TotalPages }}</p>
+            {{- end }}{{ end }}
           </header>
           {{- with .Content }}
           <div

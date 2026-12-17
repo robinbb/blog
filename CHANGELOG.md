@@ -5,6 +5,20 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Gave the Blog's later pages their own titles.**
+  - `/blog/page/2/` and `/blog/page/3/` had the same `<title>` as
+    `/blog/`. Every page of a paginated section after the first now
+    adds its page number, as in "Robin Bate Boerop's Blog, Page 2 |
+    robinbb" (`_default/baseof.html`).
+  - Those pages also show "Page 2 of 3" beneath the description, in
+    the page's `<header>` (`partials/list-content.html`). The `h1` was
+    left as the section's name, which the pages share.
+  - The `title` block around the `<title>` was removed, because no
+    template defined it, and a block cannot see the variables of the
+    template around it.
+  - The description and the Open Graph title are still the same on
+    every page.
+
 - **Fixed the invalid and inconsistent links in the content.**
   - A link in `interim-cto.md` had an `alt` attribute, which is not
     valid on `<a>`; it was removed.

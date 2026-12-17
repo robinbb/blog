@@ -9,16 +9,7 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Give the Blog's later pages their own titles.**
-   - `/blog/page/2/` and `/blog/page/3/` have the same `<title>`, `h1`
-     and description as `/blog/`. Search engines see three pages with
-     one title, and a screen-reader user cannot tell them apart.
-   - Add the page number to the `<title>` of every page after the
-     first, such as "Robin Bate Boerop's Blog, Page 2 | robinbb", and
-     consider adding it to the `h1` too (`_default/baseof.html`,
-     `partials/list-content.html`).
-
-2. **Serve the fonts from the site itself.**
+1. **Serve the fonts from the site itself.**
    - `partials/head-additions.html` loads Audiowide, Lora, PT Sans
      Narrow and Roboto Mono from Google Fonts, so every visitor's
      browser contacts Google.
@@ -29,7 +20,7 @@ resulting changes to `public/` with it.
    - Check each font's license (the SIL Open Font License or Apache
      2.0) and keep a copy with the files.
 
-3. **Replace the orphaned Schema.org tags.**
+2. **Replace the orphaned Schema.org tags.**
    - Hugo's `schema.html`, included in `_default/baseof.html`, writes
      `<meta itemprop="…">` tags into the `<head>`, such as `name`,
      `datePublished` and `wordCount`. Without an `itemscope` they
@@ -39,14 +30,14 @@ resulting changes to `public/` with it.
      author and image, and perhaps a `WebSite` on the home page. Or
      remove them.
 
-4. **Correct the Twitter card type.**
+3. **Correct the Twitter card type.**
    - Hugo's `twitter_cards.html` sets `twitter:card` to
      `summary_large_image`, which wants a wide image, but the only
      image is the 250×313 portrait, which would be cropped badly.
    - Use `summary` instead, which suits a square or portrait image.
      This means writing the site's own template instead of Hugo's.
 
-5. **Remove the `article` around list pages.**
+4. **Remove the `article` around list pages.**
    - On the Blog, Dailies, Workouts, tag pages and the tag index
      (`partials/list-content.html`, `_default/term.html`,
      `_default/terms.html`), an `<article>` holds the whole page. A
@@ -55,7 +46,7 @@ resulting changes to `public/` with it.
    - Put the page's `<header>` and list directly in `<main>`, moving
      the `article`'s classes to a `div` if the layout needs them.
 
-6. **Tidy the templates.**
+5. **Tidy the templates.**
    - Mark up dates with the date alone, as `datetime="2020-11-25"`,
      instead of `2020-11-25T00:00:00Z`: no time of day is known
      (`partials/summary.html`, `blog/single.html`).
