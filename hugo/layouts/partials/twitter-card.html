@@ -1,0 +1,35 @@
+{{- /*
+  The X (Twitter) card tags. This replaces Hugo's built-in
+  twitter_cards.html, which asks for a large image card whenever a page
+  has an image, even for the portrait, which such a card crops badly.
+  The page's image is found as Hugo finds it, and the large card is used
+  only for an image at least one and a half times as wide as it is tall;
+  other images get the small card. The output starts on a new, indented
+  line and has no trailing newline.
+*/ -}}
+{{- $card := "summary" }}
+{{- $image := "" }}
+{{- with index (partial "_funcs/get-page-images" .) 0 }}
+  {{- $image = .Permalink }}
+  {{- $config := dict }}
+  {{- with .Image }}
+    {{- $config = . }}
+  {{- else }}
+    {{- $path := path.Join "static" .RelPermalink }}
+    {{- if fileExists $path }}{{ $config = imageConfig $path }}{{ end }}
+  {{- end }}
+  {{- with $config }}
+    {{- if ge (mul .Width 2) (mul .Height 3) }}{{ $card = "summary_large_image" }}{{ end }}
+  {{- end }}
+{{- end }}
+    <meta name="twitter:card" content="{{ $card }}">
+{{- with $image }}
+    <meta name="twitter:image" content="{{ . }}">
+{{- end }}
+{{- with or .Title site.Title | plainify }}
+    <meta name="twitter:title" content="{{ . }}">
+{{- end }}
+{{- with or .Description .Summary site.Params.description | plainify | htmlUnescape }}
+    <meta name="twitter:description" content="{{ trim . "\n\r\t " }}">
+{{- end }}
+{{- /* No trailing newline. */ -}}

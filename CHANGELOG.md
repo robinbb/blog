@@ -5,6 +5,21 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Corrected the X (Twitter) card type.**
+  - Hugo's built-in `twitter_cards.html` asked for the large image card
+    (`summary_large_image`) whenever a page had an image. For the 92
+    pages whose image is the 250×313 portrait, such a card would crop
+    it badly.
+  - A new partial, `partials/twitter-card.html`, replaces it. It finds
+    the page's image as Hugo does, and uses the large card only for an
+    image at least one and a half times as wide as it is tall; other
+    pages get the small card (`summary`). The three posts with wide
+    images, "What is Nix?", "Install Nix on macOS Catalina" and
+    "Essential Techniques for Leading Software Teams in the Work From
+    Home Era", keep the large card.
+  - The other tags are as before. Hugo's `twitter:site` tag, which the
+    site never used, was left out.
+
 - **Replaced the orphaned Schema.org tags with JSON-LD.**
   - Hugo's `schema.html` had written `<meta itemprop="…">` tags, such as
     `name`, `datePublished` and `wordCount`, into every page's

@@ -46,16 +46,15 @@
     <link href="{{ .RelPermalink }}" rel="alternate" type="application/rss+xml" title="{{ $feedPage.Params.rss_title | default $feedPage.Title }}">
     {{- end }}{{ end }}
     {{- /*
-      Hugo's built-in Open Graph and X (Twitter) card tags.
-      Their own indentation and blank lines are replaced with ours.
+      Hugo's built-in Open Graph tags. Their own indentation and blank
+      lines are replaced with ours.
     */}}
-    {{- range slice "opengraph.html" "twitter_cards.html" }}
-      {{- range split (partial . $) "\n" }}
-        {{- with strings.TrimSpace . }}
+    {{- range split (partial "opengraph.html" .) "\n" }}
+      {{- with strings.TrimSpace . }}
     {{ . | safeHTML }}
-        {{- end }}
       {{- end }}
     {{- end }}
+    {{- partial "twitter-card.html" . }}
     {{- partial "structured-data.html" . }}
   </head>
   {{- $body_classes := slice "ma0" }}
