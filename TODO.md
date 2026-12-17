@@ -9,24 +9,14 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Replace the orphaned Schema.org tags.**
-   - Hugo's `schema.html`, included in `_default/baseof.html`, writes
-     `<meta itemprop="…">` tags into the `<head>`, such as `name`,
-     `datePublished` and `wordCount`. Without an `itemscope` they
-     belong to no item, so search engines ignore them.
-   - Replace them with a JSON-LD block of the site's own: a
-     `BlogPosting` on posts, with the headline, dates, description,
-     author and image, and perhaps a `WebSite` on the home page. Or
-     remove them.
-
-2. **Correct the Twitter card type.**
+1. **Correct the Twitter card type.**
    - Hugo's `twitter_cards.html` sets `twitter:card` to
      `summary_large_image`, which wants a wide image, but the only
      image is the 250×313 portrait, which would be cropped badly.
    - Use `summary` instead, which suits a square or portrait image.
      This means writing the site's own template instead of Hugo's.
 
-3. **Remove the `article` around list pages.**
+2. **Remove the `article` around list pages.**
    - On the Blog, Dailies, Workouts, tag pages and the tag index
      (`partials/list-content.html`, `_default/term.html`,
      `_default/terms.html`), an `<article>` holds the whole page. A
@@ -35,7 +25,7 @@ resulting changes to `public/` with it.
    - Put the page's `<header>` and list directly in `<main>`, moving
      the `article`'s classes to a `div` if the layout needs them.
 
-4. **Tidy the templates.**
+3. **Tidy the templates.**
    - Mark up dates with the date alone, as `datetime="2020-11-25"`,
      instead of `2020-11-25T00:00:00Z`: no time of day is known
      (`partials/summary.html`, `blog/single.html`).

@@ -5,6 +5,21 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Replaced the orphaned Schema.org tags with JSON-LD.**
+  - Hugo's `schema.html` had written `<meta itemprop="…">` tags, such as
+    `name`, `datePublished` and `wordCount`, into every page's
+    `<head>`. Without an `itemscope` they belonged to no item, so
+    search engines ignored them. It is no longer included.
+  - A new partial, `partials/structured-data.html`, writes a JSON-LD
+    block instead: a `BlogPosting` for each blog post, with its
+    headline, URL, dates (`dateModified` from `lastmod`), author,
+    image, description and tags; and a `WebSite` for the home page.
+    Other pages have none, since they are neither posts nor the site's
+    entry point.
+  - A post's image is its `featured_image`, or else the site's first
+    default image, the portrait. On every post it matches the
+    `og:image`.
+
 - **Served the fonts from the site itself.**
   - The four fonts, Audiowide, Lora, PT Sans Narrow and Roboto Mono,
     had been loaded from Google Fonts, so every visitor's browser
