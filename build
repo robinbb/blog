@@ -5,10 +5,6 @@ set -u
 
 MY_DIR="$(CDPATH='' cd "$(dirname "$0")" && pwd)"
 
-echo "Building theme..."
-( cd "$MY_DIR"/hugo/theme-src  && ./build )
-echo "... theme built."
-
 echo "Invoking Hugo..."
 rm -fr "$MY_DIR"/public
 (cd "$MY_DIR"/hugo && HUGO_ENV=production hugo)

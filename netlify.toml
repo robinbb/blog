@@ -12,6 +12,14 @@
 [build.processing.html]
   pretty_urls = false
 
+# The stylesheet's name holds a hash of its contents
+# (hugo/layouts/_default/baseof.html), so a changed stylesheet gets a new
+# URL, and browsers may keep each one for a year without asking again.
+[[headers]]
+  for = "/dist/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
 [[redirects]]
   from = "/meet"
   to = "/contact/"

@@ -5,6 +5,26 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Let Hugo build the stylesheet, with a hash in its name.**
+  - The theme's CSS had been joined into `hugo/static/dist/css/robinbb.css`
+    by a shell script, `hugo/theme-src/build`, which `./build` ran
+    first. The stylesheet's name was then read from
+    `hugo/data/robinbb_assets.json`, a file written by hand, which
+    always named the same file: an indirection left over from Ananke,
+    whose build had put a hash in the name.
+  - The CSS files moved to `hugo/assets/css/`, and
+    `_default/baseof.html` now joins them with Hugo Pipes, in the same
+    order, into `dist/css/robinbb.<hash>.css`, with an MD5 hash of the
+    contents in the name. The shell script, the data file and the
+    committed copy of the joined CSS were removed. The CSS rules are
+    the same as before; only the comments that had marked each file's
+    start are gone.
+  - Since a changed stylesheet now gets a new URL, `netlify.toml` tells
+    browsers that they may keep each one for a year without asking
+    again (`Cache-Control: public, max-age=31536000, immutable`).
+  - `./watch` now also rebuilds the stylesheet when the CSS changes,
+    which it did not before.
+
 - **Removed the leftover theme assets.**
   - `hugo/static/dist/css/app.5b3f9bcfbeb4fc59015d31b9927382fe.css`
     and `hugo/static/dist/js/app.3fc0f988d21662902933.js`, the Ananke

@@ -33,9 +33,24 @@
     {{- if eq .Kind "section" }}{{ $canonical = .Paginator.URL | absURL }}{{ end }}
     <link rel="canonical" href="{{ $canonical }}">
     {{- end }}
-    {{- with hugo.Data.robinbb_assets.css }}
-    <link href="{{ relURL (printf "%s%s" "dist/" .) }}" rel="stylesheet">
-    {{- end }}
+    {{- /*
+      The stylesheet: the CSS files in assets/css/, joined in this order,
+      since later rules override earlier ones, with a hash of the result
+      in the file's name. A changed stylesheet thus gets a new URL, so
+      that browsers may keep each one indefinitely (see netlify.toml).
+    */}}
+    {{- $css := slice
+      (resources.Get "css/tachyons-4.12.0.min.css")
+      (resources.Get "css/ananke/_code.css")
+      (resources.Get "css/ananke/_hugo-internal-templates.css")
+      (resources.Get "css/ananke/_social-icons.css")
+      (resources.Get "css/ananke/_styles.css")
+      (resources.Get "css/fonts.css")
+      (resources.Get "css/robinbb.css")
+      | resources.Concat "dist/css/robinbb.css"
+      | fingerprint "md5"
+    }}
+    <link href="{{ $css.RelPermalink }}" rel="stylesheet">
     {{- block "favicon" . }}{{ partial "site-favicon.html" . }}{{ end }}
     {{- /*
       The Blog's feed is the site's only feed. The Blog's own pages, its

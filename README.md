@@ -18,14 +18,12 @@ hugo/               Hugo project root
   config.toml       Site configuration
   content/          Markdown content (blog posts, pages)
   layouts/          HTML templates and partials
-  theme-src/        Custom theme source (has its own build script)
-  static/           Static files, including the built theme CSS and the
-                    fonts, with their licenses
-  data/             Data files (names the theme's CSS file)
+  assets/css/       The theme's CSS, which Hugo joins into one stylesheet
+  static/           Static files, including the fonts, with their licenses
 public/             Generated site (build output, committed)
-build               Shell script: builds the theme, then runs Hugo
+build               Shell script: runs Hugo
 watch               Shell script: runs the Hugo development server
-netlify.toml        Netlify settings and hand-written redirects
+netlify.toml        Netlify settings, headers and hand-written redirects
 flake.nix           Nix flake development environment
 AGENTS.md           Instructions for coding agents
 TODO.md             Open work, ordered by urgency
@@ -43,9 +41,14 @@ automatically on entering the repository.
 ./build
 ```
 
-This builds the theme from `hugo/theme-src/`, concatenating its CSS into
-`hugo/static/dist/css/robinbb.css`, and then runs Hugo. Output goes to
-`public/`, as set by `publishDir` in `hugo/config.toml`.
+This runs Hugo. Output goes to `public/`, as set by `publishDir` in
+`hugo/config.toml`.
+
+Hugo also builds the stylesheet: `hugo/layouts/_default/baseof.html` joins
+the CSS files in `hugo/assets/css/`, in a fixed order, into
+`public/dist/css/robinbb.<hash>.css`. The hash changes whenever the CSS
+does, so `netlify.toml` lets browsers keep each stylesheet for a year.
+To add a CSS file, add it to the list in `baseof.html`.
 
 ## Previewing Locally
 
