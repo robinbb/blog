@@ -9,6 +9,16 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
+1. **Remove the leftover theme assets.**
+   - `hugo/static/dist/css/app.5b3f9bcfbeb4fc59015d31b9927382fe.css`
+     (82 KB) and `hugo/static/dist/js/app.3fc0f988d21662902933.js` are
+     the Ananke theme's built stylesheet and script. No page refers to
+     them; the site uses `dist/css/robinbb.css`, and has no script.
+   - `hugo/data/webpack_assets.json`, which names those two files, is
+     read by no template.
+   - Delete all three, rebuild, and check that only the two files
+     disappear from `public/`.
+
 ## Writings
 
 1. **Write a new article, or revise "Motivating Engagement", using
