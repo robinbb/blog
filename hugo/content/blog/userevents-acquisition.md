@@ -15,7 +15,7 @@ aliases:
 ---
 
 Our tech startup business was acquired. The acquisition was even
-<a href="https://techcrunch.com/2014/01/27/liveops-raises-another-30m-acquires-userevents-to-expand-its-cloud-contact-center-platform-with-routing/" target="_blank">reported on TechCrunch</a>.
+<a href="https://techcrunch.com/2014/01/27/liveops-raises-another-30m-acquires-userevents-to-expand-its-cloud-contact-center-platform-with-routing/">reported on TechCrunch</a>.
 
 Sweet.
 
@@ -25,7 +25,7 @@ _UserEvents_ first took life when its (then soon-to-be) founder and CEO pitched
 me the idea at a coffee shop in Fredericton, Canada.
 
 UserEvents was acquired by
-<a href="https://www.liveops.com/about-us/" target="_blank">LiveOps</a>,
+<a href="https://www.liveops.com/about-us/">LiveOps</a>,
 as they announced yesterday.
 
 I formed the software technology company with Jeff Thompson and Trevor Bernard
@@ -44,10 +44,10 @@ The UserEvents engine was written in the Haskell programming language.
 Here are press articles about the acquisition and about the technology that we
 created at UserEvents:
 
-- <a href="https://www.bizjournals.com/sanjose/news/2014/01/27/liveops-raises-30m-buys-canadian.html" target="_blank">LiveOps raises $30M, buys Canadian company, to expand call center offerings - Silicon Valley Business Journal</a>
+- <a href="https://www.bizjournals.com/sanjose/news/2014/01/27/liveops-raises-30m-buys-canadian.html">LiveOps raises $30M, buys Canadian company, to expand call center offerings - Silicon Valley Business Journal</a>
 
-- <a href="https://venturebeat.com/2014/01/27/liveops-raises-30m-acquires-cxengage-so-you-wont-suck-at-customer-service/" target="_blank">LiveOps raises $30M, acquires CxEngage so you won&rsquo;t suck at customer service - VentureBeat</a>
+- <a href="https://venturebeat.com/2014/01/27/liveops-raises-30m-acquires-cxengage-so-you-wont-suck-at-customer-service/">LiveOps raises $30M, acquires CxEngage so you won&rsquo;t suck at customer service - VentureBeat</a>
 
-- <a href="https://web.archive.org/web/20231003070037/https://www.businesswire.com/news/home/20140127005239/en/LiveOps-Acquires-UserEvents-Bring-Real-Time-Contextual-Routing" target="_blank">LiveOps Acquires UserEvents to Bring Real-Time, Contextual Routing to the Cloud Contact Center - BusinessWire</a> (archived copy)
+- <a href="https://web.archive.org/web/20231003070037/https://www.businesswire.com/news/home/20140127005239/en/LiveOps-Acquires-UserEvents-Bring-Real-Time-Contextual-Routing">LiveOps Acquires UserEvents to Bring Real-Time, Contextual Routing to the Cloud Contact Center - BusinessWire</a> (archived copy)
 
-- <a href="https://techcrunch.com/2014/01/27/liveops-raises-another-30m-acquires-userevents-to-expand-its-cloud-contact-center-platform-with-routing/" target="_blank">LiveOps Raises Another $30M, Acquires UserEvents To Expand Its Cloud Contact Center Platform</a>
+- <a href="https://techcrunch.com/2014/01/27/liveops-raises-another-30m-acquires-userevents-to-expand-its-cloud-contact-center-platform-with-routing/">LiveOps Raises Another $30M, Acquires UserEvents To Expand Its Cloud Contact Center Platform</a>

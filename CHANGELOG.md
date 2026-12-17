@@ -5,6 +5,17 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Fixed the invalid and inconsistent links in the content.**
+  - A link in `interim-cto.md` had an `alt` attribute, which is not
+    valid on `<a>`; it was removed.
+  - Twelve links in `talks.md`, `interim-cto.md` and
+    `blog/userevents-acquisition.md` opened in a new window, with
+    `target="_blank"` but without `rel="noopener"` or any notice to the
+    reader. The `target` was removed, so that readers choose for
+    themselves. The footer's social links still open in a new window,
+    and say so in their labels.
+  - These were small fixes, made in place without `lastmod`.
+
 - **Removed the duplicate titles from the drafts.**
   - Five drafts in `hugo/content/blog/` opened with a level-1 heading
     that repeated their title: `a-standard-for-dev-environments.md`,

@@ -39,6 +39,6 @@ I am a technology visionary who gives crucial insight to business strategy.
 - Specialize in DevOps, SRE, cloud ops, functional programming, and platform
   engineering
 - SaaS startup co-founder
-  (<a href="/blog/userevents-acquisition/" target="_blank" alt="Userevents acquisition">acquired</a> 2014)
+  (<a href="/blog/userevents-acquisition/">acquired</a> 2014)
 
 [See Results →](/results/)
