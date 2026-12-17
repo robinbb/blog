@@ -34,6 +34,10 @@ disableAliases = true
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+  # Highlight code with classes, styled by assets/css/syntax.css, instead
+  # of inline styles.
+  [markup.highlight]
+    noClasses = false
 
 [taxonomies]
   tag = "tags"

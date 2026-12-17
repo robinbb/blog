@@ -43,6 +43,7 @@ of the site, its layout and its build, read `README.md`.
   ```html
   <nav
    class="pa3 pb4 tc"
+   aria-label="Site"
    ><a
      href="/"
      class="audiowide f2 site-title"
