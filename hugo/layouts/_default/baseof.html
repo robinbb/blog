@@ -7,12 +7,15 @@
     */}}
     <meta charset="utf-8">
     {{- /*
-      The title. Every page of a paginated section after the first adds its
-      page number, so that the pages can be told apart.
+      The title: the page's own, then the site's. Every page of a paginated
+      section after the first adds its page number, so that the pages can
+      be told apart. The home page has its own title only, Robin's name,
+      which identifies the site by itself.
     */}}
     {{- $title := .Title }}
     {{- if eq .Kind "section" }}{{ with .Paginator }}{{ if gt .PageNumber 1 }}{{ $title = printf "%s, Page %d" $title .PageNumber }}{{ end }}{{ end }}{{ end }}
-    <title>{{ with $title }}{{ . }} | {{ end }}{{ .Site.Title }}</title>
+    {{- if not .IsHome }}{{ $title = cond (eq $title "") .Site.Title (printf "%s | %s" $title .Site.Title) }}{{ end }}
+    <title>{{ $title }}</title>
     {{- with .Description }}
     <meta name="description" content="{{ . }}">
     {{- end }}

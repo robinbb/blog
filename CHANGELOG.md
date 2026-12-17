@@ -5,6 +5,15 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Dropped the site's name from the home page's title.**
+  - The home page's title is now "Robin Bate Boerop", rather than
+    "Robin Bate Boerop | robinbb": Robin's name identifies the site by
+    itself, and search results show only about 60 characters of a
+    title. Every other page keeps "| robinbb" after its own title.
+  - The change is in `hugo/layouts/_default/baseof.html`. It reverses
+    the decision, recorded in the entry below, to keep the title as it
+    was.
+
 - **Rewrote the home page's description and text, and linked the
   Contact page from it.**
   - The description, which search results and link previews show, was
