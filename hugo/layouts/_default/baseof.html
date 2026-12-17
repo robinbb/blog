@@ -56,7 +56,6 @@
         {{- end }}
       {{- end }}
     {{- end }}
-    {{- block "head" . }}{{ partial "head-additions.html" . }}{{ end }}
   </head>
   {{- $body_classes := slice "ma0" }}
   {{- with $.Param "body_classes" }}{{ $body_classes = $body_classes | append . }}{{ end }}

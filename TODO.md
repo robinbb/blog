@@ -9,18 +9,7 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Serve the fonts from the site itself.**
-   - `partials/head-additions.html` loads Audiowide, Lora, PT Sans
-     Narrow and Roboto Mono from Google Fonts, so every visitor's
-     browser contacts Google.
-   - The fonts are open source. Download the `woff2` files of the
-     styles in use into `hugo/static/`, declare them with `@font-face`
-     in `hugo/theme-src/css/robinbb.css`, and remove the links to
-     Google, including the `preconnect`.
-   - Check each font's license (the SIL Open Font License or Apache
-     2.0) and keep a copy with the files.
-
-2. **Replace the orphaned Schema.org tags.**
+1. **Replace the orphaned Schema.org tags.**
    - Hugo's `schema.html`, included in `_default/baseof.html`, writes
      `<meta itemprop="…">` tags into the `<head>`, such as `name`,
      `datePublished` and `wordCount`. Without an `itemscope` they
@@ -30,14 +19,14 @@ resulting changes to `public/` with it.
      author and image, and perhaps a `WebSite` on the home page. Or
      remove them.
 
-3. **Correct the Twitter card type.**
+2. **Correct the Twitter card type.**
    - Hugo's `twitter_cards.html` sets `twitter:card` to
      `summary_large_image`, which wants a wide image, but the only
      image is the 250×313 portrait, which would be cropped badly.
    - Use `summary` instead, which suits a square or portrait image.
      This means writing the site's own template instead of Hugo's.
 
-4. **Remove the `article` around list pages.**
+3. **Remove the `article` around list pages.**
    - On the Blog, Dailies, Workouts, tag pages and the tag index
      (`partials/list-content.html`, `_default/term.html`,
      `_default/terms.html`), an `<article>` holds the whole page. A
@@ -46,7 +35,7 @@ resulting changes to `public/` with it.
    - Put the page's `<header>` and list directly in `<main>`, moving
      the `article`'s classes to a `div` if the layout needs them.
 
-5. **Tidy the templates.**
+4. **Tidy the templates.**
    - Mark up dates with the date alone, as `datetime="2020-11-25"`,
      instead of `2020-11-25T00:00:00Z`: no time of day is known
      (`partials/summary.html`, `blog/single.html`).

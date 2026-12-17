@@ -5,6 +5,27 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Served the fonts from the site itself.**
+  - The four fonts, Audiowide, Lora, PT Sans Narrow and Roboto Mono,
+    had been loaded from Google Fonts, so every visitor's browser
+    contacted Google. They are now in `hugo/static/fonts/`, one
+    directory per font, each with its license, the SIL Open Font
+    License 1.1. The pages no longer refer to Google at all.
+  - The files and their `@font-face` rules were taken from Google
+    Fonts' own CSS for the styles the site used, so the fonts are the
+    same. The rules are in a new `hugo/theme-src/css/fonts.css`, which
+    the theme's build script adds to the stylesheet.
+  - Only the Latin and Latin Extended subsets were kept, with their
+    `unicode-range`s, so a browser fetches the second only when a page
+    needs it. Lora's symbols subset was kept too, because it holds the
+    arrow (→) on the home page and the Interim CTO page; the Cyrillic,
+    Greek, Vietnamese and mathematical subsets, which no page uses,
+    were dropped. Lora is a variable font, so one file per style
+    serves both weights, 400 and 700.
+  - `partials/head-additions.html`, which held only the links to
+    Google, was removed, together with the `head` block in
+    `_default/baseof.html` that included it.
+
 - **Gave the Blog's later pages their own titles.**
   - `/blog/page/2/` and `/blog/page/3/` had the same `<title>` as
     `/blog/`. Every page of a paginated section after the first now
