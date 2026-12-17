@@ -42,7 +42,6 @@ of the site, its layout and its build, read `README.md`.
 
   ```html
   <nav
-   id="site-nav"
    class="pa3 pb4 tc"
    ><a
      href="/"

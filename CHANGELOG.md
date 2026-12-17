@@ -5,6 +5,20 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Removed unused IDs.**
+  - Sixteen IDs left over from the Ananke theme, such as
+    `default-single-article` and `site-header-nav-wrapper`, were
+    removed from the templates. Nothing referred to them: no CSS rule,
+    link or ARIA attribute. Every page changed, losing only those
+    attributes; the stylesheet was rebuilt and did not change.
+  - Three were kept: `default-single-content-wrapper`, which the
+    stylesheet uses; `related-posts-heading`, which names the related
+    posts' `aside` through `aria-labelledby`; and Hugo's
+    `TableOfContents`. The IDs inside the social icons' `<svg>`
+    elements are needed by their masks, and the IDs within rendered
+    Markdown are link targets.
+  - The example in `AGENTS.md` lost its ID too.
+
 - **Removed redundant ARIA roles.**
   - `role="main"` (`_default/baseof.html`), `role="navigation"`
     (`partials/site-nav.html`) and `role="contentinfo"`

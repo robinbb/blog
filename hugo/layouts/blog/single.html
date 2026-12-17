@@ -15,13 +15,10 @@
 {{- with $featured_image }}{{ $path := path.Join "static" . }}{{ if fileExists $path }}{{ $featured_config = imageConfig $path }}{{ end }}{{ end -}}
 {{- $section := .Site.GetPage "section" .Section -}}
 <article
-         id="default-single-article"
          class="cf pa3 center mw9"
          ><header
-           id="default-single-header"
            class="fn fl-l w-50-l pr3-l"
            ><h1
-             id="default-single-title"
              class="lh-title"
              >{{ .Title }}</h1>
             {{- with .Params.author }}
@@ -69,14 +66,12 @@
            >{{ strings.TrimRight "\n" .Content | safeHTML }}</div>
           {{- with .Params.tags }}
           <footer
-           id="default-single-tags"
            class="fn fl-l w-50-l pr3-l tr"
            >{{ replace (partial "tags.html" $) "\n" "\n            " | safeHTML }}
           </footer>
           {{- end }}
           {{- with partial "menu-contextual.html" . }}
           <div
-           id="default-single-contextualenu"
            class="fn fl-l w-50-l tl"
            >{{ replace . "\n" "\n            " | safeHTML }}
           </div>

@@ -13,9 +13,7 @@
  ><span class="f2">&nbsp;</span></div>
 {{- else -}}
 <header
- id="site-header-header"
  ><div
-   id="site-header-nav-wrapper"
    class="{{ with .Site.Params.background_color_class }}{{ . }} {{ end }}pb0"
    >{{ replace (partial "site-nav.html" .) "\n" "\n    " | safeHTML }}
   </div>
