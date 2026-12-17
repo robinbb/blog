@@ -5,6 +5,18 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Shortened the Blog's description.**
+  - The Blog page shows its description beneath its title, so it read
+    "Robin Bate Boerop's Blog", then "Robin Bate Boerop's blog about
+    DevOps and software team leadership." The description in
+    `hugo/content/blog/_index.md` is now "On DevOps and the leadership of
+    software teams." The title is unchanged.
+  - The same text is the page's meta, Open Graph and Twitter
+    description, and the feed's channel description. These still name
+    Robin through the page title and the feed title.
+  - Shortening the title to "Blog", or leaving the description out of
+    the page, were rejected.
+
 - **Rewrote five vague link texts.**
   - Links that said only "video", "slides" or "here" meant nothing out
     of context, as in a screen reader's list of links. On Talks they

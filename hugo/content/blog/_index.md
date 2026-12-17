@@ -1,7 +1,7 @@
 ---
 title: "Robin Bate Boerop's Blog"
 description: >-
-  Robin Bate Boerop's blog about DevOps and software team leadership.
+  On DevOps and the leadership of software teams.
 # The Blog is the only part of the site with an RSS feed.
 outputs:
 - html
