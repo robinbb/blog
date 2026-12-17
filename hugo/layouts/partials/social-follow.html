@@ -3,32 +3,33 @@
   each with an icon, for those set in the site's params. The output has
   no leading or trailing newline.
 
-  Each network gives its param, its name as shown in the link's title
-  and label, and whether its icon is followed by a new-window icon.
+  Each network gives its param, its name, and whether its icon is
+  followed by a new-window icon. Each link has a single accessible name,
+  its `aria-label`, such as "LinkedIn (opens in a new window)"; the
+  icon's own `<title>` shows as a tooltip.
 */ -}}
 {{- $icon_size := "40px" }}
 {{- $networks := slice
   (dict "param" "linkedin" "name" "LinkedIn")
   (dict "param" "xdotcom" "name" "X")
   (dict "param" "instagram" "name" "Instagram")
-  (dict "param" "github" "name" "Github")
+  (dict "param" "github" "name" "GitHub")
   (dict "param" "stackoverflow" "name" "Stack Overflow" "new_window_icon" true)
   (dict "param" "facebook" "name" "Facebook" "new_window_icon" true)
-  (dict "param" "youtube" "name" "Youtube" "new_window_icon" true)
-  (dict "param" "gitlab" "name" "Gitlab")
+  (dict "param" "youtube" "name" "YouTube" "new_window_icon" true)
+  (dict "param" "gitlab" "name" "GitLab")
   (dict "param" "keybase" "name" "Keybase" "new_window_icon" true)
   (dict "param" "medium" "name" "Medium" "new_window_icon" true)
   (dict "param" "mastodon" "name" "Mastodon" "new_window_icon" true)
   (dict "param" "slack" "name" "Slack" "new_window_icon" true)
-  (dict "param" "rss" "name" "RSS" "label" "RSS——Opens in a new window" "new_window_icon" true)
+  (dict "param" "rss" "name" "RSS" "new_window_icon" true)
 }}
 {{- $links := slice }}
 {{- with .Param "email" }}
   {{- $links = $links | append (printf `<a
  href="mailto:%s"
  class="link-transition email link dib z-999"
- title="Email link"
- aria-label="send email"
+ aria-label="Email"
  >%s</a>` (. | htmlEscape) (partial "svg/email.svg" (dict "size" $icon_size) | strings.TrimSpace)) }}
 {{- end }}
 {{- range $networks }}
@@ -42,10 +43,9 @@
  href="%s"
  target="_blank"
  class="link-transition %s link dib z-999"
- title="%s link"
  rel="noopener"
  aria-label="%s"
- >%s</a>` (. | htmlEscape) $network.param $network.name ($network.label | default (printf "follow on %s——Opens in a new window" $network.name)) $icon) }}
+ >%s</a>` (. | htmlEscape) $network.param (printf "%s (opens in a new window)" $network.name) $icon) }}
   {{- end }}
 {{- end }}
 {{- delimit $links "\n" | safeHTML -}}

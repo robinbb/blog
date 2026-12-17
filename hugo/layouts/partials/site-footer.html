@@ -12,9 +12,11 @@
     {{- end }}
   </div>
   {{- with .Site.Copyright }}
-  <div
-   class="f6 tc pt3"
-   >{{ . }}</div>
+  <p
+   class="tc pt3 mv0"
+   ><small
+     class="f6"
+     >{{ . }}</small></p>
   {{- end }}
 </footer>
 {{- /* No trailing newline. */ -}}

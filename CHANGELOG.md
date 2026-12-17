@@ -5,6 +5,24 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Simplified the footer.**
+  - The copyright line is now `<p><small>…</small></p>` instead of a
+    bare `div`. The `p` has `mv0`, to keep the browser's margins out,
+    and the `f6` class moved to the `small`, so that the text keeps its
+    size instead of being reduced by both `f6` and `small`. The line
+    box is about two pixels taller, because the `p` has the body's
+    font size.
+  - Each social link now has a single accessible name, its
+    `aria-label`, such as "LinkedIn (opens in a new window)" or
+    "Email". The `title` attributes ("LinkedIn link"), which repeated
+    it, were removed; the icons' own `<title>` still shows as a
+    tooltip. The old labels ("follow on LinkedIn——Opens in a new
+    window") had a doubled em dash.
+  - The names "Github", "Youtube" and "Gitlab" in
+    `partials/social-follow.html` were corrected to "GitHub",
+    "YouTube" and "GitLab", and the RSS link lost its special label,
+    since the general one now serves.
+
 - **Removed unused IDs.**
   - Sixteen IDs left over from the Ananke theme, such as
     `default-single-article` and `site-header-nav-wrapper`, were

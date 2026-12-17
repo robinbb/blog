@@ -9,20 +9,12 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Simplify the footer.**
-   - In `partials/site-footer.html`, mark up the copyright line as
-     `<p><small>…</small></p>` instead of a bare `div`.
-   - In `partials/social-follow.html`, give each link a single accessible
-     name, such as "LinkedIn (opens in a new window)": drop the `title`
-     attributes that repeat it, and fix the doubled em-dash ("——") in the
-     current labels.
-
-2. **Replace other leftover markup.**
+1. **Replace other leftover markup.**
    - Remove `partials/i18nlist.html`, which nothing uses.
    - Remove the empty `partials/site-scripts.html`, together with the
      `scripts` block in `_default/baseof.html` that includes it.
 
-3. **Remove the duplicate titles from the drafts.**
+2. **Remove the duplicate titles from the drafts.**
    - Five drafts in `hugo/content/blog/` open with a level-1 heading
      that repeats their title: `a-standard-for-dev-environments.md`,
      `levels-of-leadership.md`, `managing-up.md`, `mission.md` and
