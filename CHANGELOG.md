@@ -5,6 +5,16 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Removed the leftover theme assets.**
+  - `hugo/static/dist/css/app.5b3f9bcfbeb4fc59015d31b9927382fe.css`
+    and `hugo/static/dist/js/app.3fc0f988d21662902933.js`, the Ananke
+    theme's built stylesheet and script, had been published since the
+    site moved to its own theme in 2020, though no page referred to
+    them. `hugo/data/webpack_assets.json`, which named them and which
+    no template read, went with them.
+  - `images/robinbb-books-background-1.jpeg`, which no page uses
+    either, was kept at Robin's request, for possible use.
+
 - **Tidied the templates.**
   - Dates are marked up with the date alone, as
     `datetime="2020-11-25"`, instead of `2020-11-25T00:00:00Z`, since

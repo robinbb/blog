@@ -21,7 +21,7 @@ hugo/               Hugo project root
   theme-src/        Custom theme source (has its own build script)
   static/           Static files, including the built theme CSS and the
                     fonts, with their licenses
-  data/             Data files (asset manifests)
+  data/             Data files (names the theme's CSS file)
 public/             Generated site (build output, committed)
 build               Shell script: builds the theme, then runs Hugo
 watch               Shell script: runs the Hugo development server
