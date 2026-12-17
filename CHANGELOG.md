@@ -5,6 +5,33 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Restyled the pager to match the site.**
+  - The pager on the Blog's pages still had Ananke's light-theme look:
+    small white boxes with dark grey text, the only light element on
+    the dark brown site. The current page was marked only by a light
+    grey (1.36 to 1 against the white), and the row sat at the left,
+    indented by the list's padding, though the rest of the page is
+    centred.
+  - Its links are now drawn like the tag links: link-coloured text in a
+    link-coloured outline, on the page's background. The current page
+    is filled with the link colour, with the page's brown as its text
+    (10.2 to 1). Each box is at least 2.5rem square, the row is centred,
+    and the text is no longer reduced to .875rem.
+  - On hover, a link takes the lighter link colour and a faint tint of
+    it. A solid fill in the lighter colour was tried first and
+    rejected: it looked almost the same as the current page.
+  - The rules in `hugo/assets/css/robinbb.css` are now the site's own,
+    so the credit to Ananke there no longer names the pager. The page's
+    background colour became a custom property, `--background`, used
+    by the body and the pager.
+  - The computed styles of eleven typical pages were compared before
+    and after, at 1280px and 390px. Only the Blog's pages changed: the
+    pager, and the heights of the elements that contain it.
+  - The review also noted that, on a screen taller than the page, the
+    content of a short page, such as a tag page or the 404 page, sits
+    in the middle of the screen. Robin likes it so, and it was left
+    unchanged.
+
 - **Made code blocks stand out from the page.**
   - The Monokai background of highlighted code (`#272822`) is almost the
     colour of the page (`#291f14`), so a code block hardly showed as a

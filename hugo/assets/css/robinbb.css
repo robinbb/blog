@@ -1,20 +1,20 @@
 /*
   robinbb.css
 
-  The rules for code blocks, block quotes, long links and the pager come
-  from the Ananke theme, copyright (c) 2016 Bud Parr, under the MIT
-  License.
+  The rules for code blocks, block quotes and long links come from the
+  Ananke theme, copyright (c) 2016 Bud Parr, under the MIT License.
 */
 
 :root {
   --accent: #b3d1ef;
   --accent-highlight: #c9e0f7;
+  --background: #291f14;
 }
 
 /* Default styles */
 body {
   font-family: "PT Sans Narrow", sans-serif;
-  background-color: #291f14;
+  background-color: var(--background);
   color: #efd1b3;
 }
 
@@ -92,29 +92,49 @@ a:hover, .nested-links a:hover {
   overflow-wrap: break-word;
 }
 
-/* The pager on the Blog's pages (partials/pager.html). */
+/*
+  The pager on the Blog's pages (partials/pager.html). Its links are
+  drawn like the tag links: link-coloured text in a link-coloured
+  outline, on the page's background. The current page is filled with
+  the link colour. On hover, a link takes the lighter link colour and a
+  faint tint of it, so that it is not mistaken for the current page.
+  Each box is at least 2.5rem square, an easy target to click or tap,
+  and the row is centred, like the rest of the page.
+*/
 .pagination {
   margin: 3rem 0;
+  padding-left: 0;
+  text-align: center;
 }
 
 .pagination li {
   display: inline-block;
-  margin-right: .375rem;
-  margin-bottom: 2.5em;
-  font-size: .875rem;
+  margin: 0 .1875rem .375rem;
 }
 
 .pagination li a {
-  padding: .5rem .625rem;
-  background-color: white;
-  color: #333;
-  border: 1px solid #ddd;
-  border-radius: 3px;
+  display: inline-block;
+  box-sizing: border-box;
+  min-width: 2.5rem;
+  height: 2.5rem;
+  padding: 0 .5rem;
+  line-height: calc(2.5rem - 2px);
+  border: 1px solid var(--accent);
+  border-radius: .25rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.pagination li a:hover {
+  border-color: var(--accent-highlight);
+  background-color: rgba(201, 224, 247, .15);
+  color: var(--accent-highlight);
   text-decoration: none;
 }
 
 .pagination li.active a {
-  background-color: #ddd;
+  background-color: var(--accent);
+  color: var(--background);
 }
 
 #default-single-content-wrapper ul {

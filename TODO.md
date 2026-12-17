@@ -9,16 +9,7 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Restyle the pager to match the site.**
-   - The pager on the Blog's pages (`hugo/layouts/partials/pager.html`,
-     styled by the `.pagination` rules in `hugo/assets/css/robinbb.css`)
-     shows white boxes with dark grey text: a light theme's look, and
-     the only light element on the dark brown site.
-   - Decide on colours that match the rest of the site, such as the
-     link colour on the page's background, with the current page
-     marked.
-
-2. **Decide the colour of the social icons.**
+1. **Decide the colour of the social icons.**
    - The icons in the footer (`hugo/layouts/partials/social-follow.html`)
      are drawn in the link colour, `#b3d1ef`, and become lighter on
      hover. Ananke's stylesheet once meant them to be grey, with each
@@ -28,7 +19,7 @@ resulting changes to `public/` with it.
      other colours. The networks' own colours have poor contrast on
      the dark brown background: LinkedIn's blue reaches only 3.3 to 1.
 
-3. **Replace Tachyons with a small stylesheet of the site's own.**
+2. **Replace Tachyons with a small stylesheet of the site's own.**
    - `hugo/assets/css/tachyons-4.12.0.min.css` is 13.1 KB of the
      stylesheet's 16.9 KB compressed, but the pages use only 66 of its
      2,073 classes. Version 4.12.0, from 2020, is its last release, so
