@@ -9,24 +9,6 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Replace Tachyons with a small stylesheet of the site's own.**
-   - `hugo/assets/css/tachyons-4.12.0.min.css` is 13.1 KB of the
-     stylesheet's 16.9 KB compressed, but the pages use only 66 of its
-     2,073 classes. Version 4.12.0, from 2020, is its last release, so
-     there is no upgrade to make.
-   - Visitors download the stylesheet once, before the first page can
-     render; after that their browsers keep it. Replacing Tachyons
-     would save about 12 KB on a first visit, and leave a stylesheet
-     that can be read in full.
-   - The replacement must keep the classes in use and the parts of
-     Tachyons' built-in reset (normalize.css) on which the pages rely.
-     Compare the computed styles of the pages before and after, as was
-     done when Ananke's rules were removed.
-   - In that comparison, measure only after the fonts have loaded, and
-     test phone widths inside a frame: headless Chrome will not make a
-     window narrower than 500px, which is wider than Tachyons' narrowest
-     layout (below 30em, or 480px).
-
 ## Writings
 
 1. **Write a new article, or revise "Motivating Engagement", using

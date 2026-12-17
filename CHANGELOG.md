@@ -5,6 +5,33 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Decided to keep Tachyons as it is.**
+  - `hugo/assets/css/tachyons-4.12.0.min.css` is 13.1 KB of the
+    stylesheet's 16.9 KB compressed. The pages need only about 94 of
+    its rules: their 66 classes, with their variants for other screen
+    widths, and 17 rules of its built-in reset. Those come to 1.4 KB
+    compressed, so replacing it would save first-time visitors about
+    11.7 KB; after a first visit, browsers keep the stylesheet. Version
+    4.12.0, from 2020, is its last release, so there is no upgrade to
+    make.
+  - Four options were weighed, and Robin chose to keep it. The others
+    were rejected:
+    - A hand-kept subset of the rules in use, with the same class names.
+      It would give the whole saving, but a template that later used a
+      class outside the subset would silently get no style.
+    - Pruning at each build, with Hugo's list of the classes in use
+      (`hugo_stats.json`) and PurgeCSS. It would add Node and npm
+      packages to a build that needs only Hugo.
+    - Rewriting the templates with named classes, styled in
+      `robinbb.css`. It is the largest job, changes every page's HTML,
+      and gains visitors nothing beyond what the subset would.
+  - Anyone who revisits this should compare the computed styles of the
+    pages before and after, as was done for the other changes to the
+    CSS on this date. Measure only after the fonts have loaded, and test
+    phone widths inside a frame: headless Chrome will not make a window
+    narrower than 500px, which is wider than Tachyons' narrowest layout
+    (below 30em, or 480px).
+
 - **Drew the social icons in the text colour.**
   - The icons in the footer are solid tiles, drawn in their link's
     colour, so they were the brightest blue on the page, louder than
