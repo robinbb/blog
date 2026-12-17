@@ -5,6 +5,28 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Described Robin as a `Person` in the structured data.**
+  - The home page's JSON-LD had described only a `WebSite`, with a bare
+    author name, and each post's `BlogPosting` named the same bare
+    author. Nothing tied the site to Robin's profiles elsewhere.
+  - The home page now has a `ProfilePage` beside the `WebSite`. Its
+    subject is a `Person` with the identifier
+    `https://robinbb.com/#person`, Robin's photograph, the job titles
+    "Interim CTO" and "Software Team Leadership Consultant", and
+    `sameAs` links to LinkedIn, GitHub, X and Instagram. Search engines
+    use these to connect the site and the profiles to one person, as
+    for a profile or knowledge panel in searches for Robin's name. The
+    `WebSite` and every post's author refer to the `Person` by its
+    identifier.
+  - The data comes from the site params in `hugo/config.toml`: the
+    social links that the footer uses, the first of `images`, and a new
+    `author_job_titles` (`hugo/layouts/partials/structured-data.html`).
+  - At Robin's choice, the site's name stays "robinbb". The email
+    address was left out: it does nothing for search, and would only
+    make the address easier to harvest.
+  - Every page's JSON-LD was parsed and checked: all 24 posts' authors
+    refer to the home page's `Person`.
+
 - **Linked the Blog and the Contact page from every page's footer.**
   - The Blog had been reached only through Results, and the Contact
     page only from the home page. A reader arriving at a post from a

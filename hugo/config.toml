@@ -56,6 +56,9 @@ disableAliases = true
 [params]
   title = "robinbb"
   author = "Robin Bate Boerop"
+  # The author's job titles, for the structured data that describes the
+  # author (layouts/partials/structured-data.html).
+  author_job_titles = [ "Interim CTO", "Software Team Leadership Consultant" ]
   description = "Robin Bate Boerop's Blog"
   favicon = "/granola-favicon.ico"
   images = [ "/images/robinbb-profile-color.jpeg", "/images/robinbb-books-background-1.jpeg" ]

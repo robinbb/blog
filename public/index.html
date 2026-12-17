@@ -23,15 +23,39 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "author": {
-          "@type": "Person",
-          "name": "Robin Bate Boerop",
-          "url": "https://robinbb.com/"
-        },
-        "description": "Robin Bate Boerop is an interim CTO and international software team leadership consultant, on a mission to show the world a better way to make software.",
-        "name": "robinbb",
-        "url": "https://robinbb.com/"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "author": {
+              "@id": "https://robinbb.com/#person"
+            },
+            "description": "Robin Bate Boerop is an interim CTO and international software team leadership consultant, on a mission to show the world a better way to make software.",
+            "name": "robinbb",
+            "url": "https://robinbb.com/"
+          },
+          {
+            "@type": "ProfilePage",
+            "mainEntity": {
+              "@id": "https://robinbb.com/#person",
+              "@type": "Person",
+              "image": "https://robinbb.com/images/robinbb-profile-color.jpeg",
+              "jobTitle": [
+                "Interim CTO",
+                "Software Team Leadership Consultant"
+              ],
+              "name": "Robin Bate Boerop",
+              "sameAs": [
+                "https://www.linkedin.com/in/robinbb/",
+                "https://github.com/robinbb/",
+                "https://x.com/robinbateboerop/",
+                "https://www.instagram.com/robinbateboerop"
+              ],
+              "url": "https://robinbb.com/"
+            },
+            "name": "Robin Bate Boerop",
+            "url": "https://robinbb.com/"
+          }
+        ]
       }
     </script>
   </head>

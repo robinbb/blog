@@ -27,15 +27,7 @@ anything is changed.
      "What is Nix?". Links to them from related posts would be
      editorial work, for Robin.
 
-2. **Consider `Person` structured data for searches for Robin's name.**
-   - The home page has only `WebSite` structured data, with a bare
-     author name (`hugo/layouts/partials/structured-data.html`).
-   - A `ProfilePage` whose subject is a `Person`, with a job title, a
-     photograph and `sameAs` links to the profiles that the footer
-     already lists (LinkedIn, GitHub, X, Instagram), is what Google uses
-     for a profile in its results. It needs a template change only.
-
-3. **Consider the tag pages' place in search.**
+2. **Consider the tag pages' place in search.**
    - There are 57 tag pages. 39 of them list a single post, and none
      has a description. All are indexable and in the sitemap, where
      they are 58 of its 92 addresses (with the tag index). Such thin
@@ -47,7 +39,7 @@ anything is changed.
      with those pages left out of the sitemap, and a generated
      description for the rest.
 
-4. **Consider the empty Dailies and Workouts pages' place in search.**
+3. **Consider the empty Dailies and Workouts pages' place in search.**
    - `/daily/` and `/workout/` have 17 and 12 words, yet are indexable
      and in the sitemap. "A New Beginning" (2024) announces Dailies
      that do not exist.
@@ -56,7 +48,7 @@ anything is changed.
      sitemap until they have content; the templates already support
      `sitemap_exclude`.
 
-5. **Consider the duplicate addresses without a trailing slash.**
+4. **Consider the duplicate addresses without a trailing slash.**
    - `/blog/trust` and `/index.html`, for example, return their pages
      with status 200 rather than redirecting to `/blog/trust/` and `/`.
      This followed from turning off Netlify's Pretty URLs (to stop its
@@ -70,12 +62,12 @@ anything is changed.
      Then compare the deployed site with `public/` byte for byte, as
      before.
 
-6. **Consider the site's freshness.**
+5. **Consider the site's freshness.**
    - 22 of the 24 posts date from 2020; the newest is from 2024. Search
      engines favour current content for many queries.
    - Only new writing can address this; see "Writings" below.
 
-7. **Consider the minor points.**
+6. **Consider the minor points.**
    - Two descriptions run past what search results show (about 160
      characters): "Toxic Developers Destroy Productivity" (329) and
      "Your Dev Team Needs A Mission" (288). Several others are under 50
@@ -84,7 +76,7 @@ anything is changed.
      `https://robinbb.com/`, rather than one.
    - No `Strict-Transport-Security` (HSTS) header is sent.
 
-8. **Consider verifying the site with Google Search Console.**
+7. **Consider verifying the site with Google Search Console.**
    - None of the above can be measured from the outside. Google Search
      Console, and Bing Webmaster Tools, show which pages are indexed,
      the queries that bring visitors, and any crawl errors, and accept

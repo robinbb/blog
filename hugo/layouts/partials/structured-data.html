@@ -1,18 +1,45 @@
 {{- /*
-  Schema.org structured data, as JSON-LD: a BlogPosting for each blog
-  post, and a WebSite for the home page. Other pages have none. The
+  Schema.org structured data, as JSON-LD. Other pages have none. The
   output starts on a new, indented line and has no trailing newline.
+
+  - The home page describes the WebSite, and a ProfilePage whose subject
+    is the author: a Person with a photograph, job titles and sameAs
+    links to the author's profiles elsewhere (the same site params that
+    the footer's social links use). Search engines use these to connect
+    the site and the profiles to one person.
+  - Each blog post is a BlogPosting, whose author refers to that Person
+    by its @id, so that every post is credited to the same person.
 */ -}}
-{{- $author := dict "@type" "Person" "name" site.Params.author "url" site.Home.Permalink }}
+{{- $personID := printf "%s#person" site.Home.Permalink }}
+{{- $author := dict "@type" "Person" "@id" $personID "name" site.Params.author "url" site.Home.Permalink }}
 {{- $data := dict }}
 {{- if .IsHome }}
+  {{- $sameAs := slice }}
+  {{- range slice "linkedin" "github" "xdotcom" "instagram" "stackoverflow" "facebook" "youtube" "gitlab" "keybase" "medium" "mastodon" }}
+    {{- with index site.Params . }}{{ $sameAs = $sameAs | append . }}{{ end }}
+  {{- end }}
+  {{- $person := merge $author (dict
+    "image" (index site.Params.images 0 | absURL)
+    "jobTitle" site.Params.author_job_titles
+    "sameAs" $sameAs
+  ) }}
   {{- $data = dict
     "@context" "https://schema.org"
-    "@type" "WebSite"
-    "name" site.Title
-    "url" .Permalink
-    "description" .Description
-    "author" $author
+    "@graph" (slice
+      (dict
+        "@type" "WebSite"
+        "name" site.Title
+        "url" .Permalink
+        "description" .Description
+        "author" (dict "@id" $personID)
+      )
+      (dict
+        "@type" "ProfilePage"
+        "name" .Title
+        "url" .Permalink
+        "mainEntity" $person
+      )
+    )
   }}
 {{- else if and .IsPage (eq .Section "blog") }}
   {{- $image := partial "func/GetFeaturedImage.html" . | default (index site.Params.images 0) }}
