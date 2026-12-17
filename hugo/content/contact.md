@@ -1,7 +1,8 @@
 ---
-title: "Contact Robin"
-description: "How to get in touch with Robin Bate Boerop by email."
+title: "Contact Robin Bate Boerop"
+description: "Contact: how to get in touch with Robin Bate Boerop."
 type: page
 ---
 
-Email: [me@robinbb.com](mailto:me@robinbb.com)
+[Email](mailto:me@robinbb.com)  
+[LinkedIn](https://www.linkedin.com/in/robinbb/)

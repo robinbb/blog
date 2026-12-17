@@ -5,6 +5,33 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Rewrote the home page's description and text, and linked the
+  Contact page from it.**
+  - The description, which search results and link previews show, was
+    left over from the old About page: "About Robin Bate Boerop -
+    Global Software Leadership Consultant". It now reads "Robin Bate
+    Boerop is an interim CTO and international software team leadership
+    consultant, on a mission to show the world a better way to make
+    software." (152 characters, so that search results show it nearly
+    whole, and the first 120 carry the name and both roles).
+  - Robin set the aim: the page answers "Who am I?", while its search
+    artefacts sell the professional self. "Global" was replaced by
+    "international", which says the same (clients in many countries,
+    and travel to them) without the vagueness of "global" on its own.
+    "Canadian" was kept in the body, where it reads as background, but
+    not in the description, where it could suggest that Robin works
+    only in Canada; most of Robin's clients are in Europe.
+  - In the body, "writes code" became "ships code": a practitioner's
+    verb that says nothing of whether the code was typed or written by
+    AI. "AI is changing that." follows the sentence about how software
+    gets made. The mission now comes after it.
+  - A "Contact me →" link now follows "Explore my professional work →".
+    The Contact page had been linked from no page. Robin also retitled
+    the Contact page "Contact Robin Bate Boerop", and gave it links to
+    email and LinkedIn.
+  - The page's title stays "Robin Bate Boerop | robinbb", at Robin's
+    choice.
+
 - **Decided to keep Tachyons as it is.**
   - `hugo/assets/css/tachyons-4.12.0.min.css` is 13.1 KB of the
     stylesheet's 16.9 KB compressed. The pages need only about 94 of

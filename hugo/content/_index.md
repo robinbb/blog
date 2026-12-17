@@ -1,8 +1,9 @@
 ---
 title: "Robin Bate Boerop"
 description: >-
-  About Robin Bate Boerop - Global Software Leadership Consultant
-draft: false
+  Robin Bate Boerop is an interim CTO and international software team
+  leadership consultant, on a mission to show the world a better way to make
+  software.
 tags:
 - CTO
 - manager
@@ -16,9 +17,10 @@ tags:
 
 ![Photograph of Robin Bate Boerop](/images/robinbb-profile-color.jpeg)
 
+I am a Canadian software professional who ships code, builds teams, and studies
+how software gets made. AI is changing that.
+
 My life's mission is to show the world a better way to make software.
 
-I'm a Canadian software professional who writes code, builds teams, and studies
-how software gets made. Too often, it doesn't.
-
-[Explore my professional work →](/results/)
+[Explore my professional work →](/results/)  
+[Contact me →](/contact/)
