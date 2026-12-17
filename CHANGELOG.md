@@ -5,6 +5,24 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Linked the Blog and the Contact page from every page's footer.**
+  - The Blog had been reached only through Results, and the Contact
+    page only from the home page. A reader arriving at a post from a
+    search could find neither, and search engines judge a page's
+    importance partly by the links to it.
+  - The footer (`hugo/layouts/partials/site-footer.html`) now opens
+    with a `nav` labelled "Footer", listing the "footer" menu from
+    `hugo/config.toml`: Blog and Contact. The link to the current page
+    has `aria-current="page"`. The unused "main" menu, left over from
+    the theme, was replaced by it. Robin means to add Dailies, Workouts
+    and Subscribe later, as entries in that menu.
+  - Links in the header were rejected, as in the earlier structural
+    review: the header stays as bare as Robin chose it to be, and the
+    home page stays without one. The footer is the one part of every
+    page.
+  - The rest of the item, about the tag index and the posts that no
+    post links to, stays in `TODO.md`.
+
 - **Dropped the site's name from the home page's title.**
   - The home page's title is now "Robin Bate Boerop", rather than
     "Robin Bate Boerop | robinbb": Robin's name identifies the site by

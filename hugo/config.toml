@@ -27,12 +27,17 @@ disableAliases = true
 #   priority = 0.5
 #   filename = "sitemap.xml"
 
-# SectionPagesMenu = "main"
+# The links in the site footer (layouts/partials/site-footer.html), in
+# order of weight. To add a link, add an entry here.
 [menu]
-  [[menu.main]]
-    identifier = "blog"
+  [[menu.footer]]
     name = "Blog"
-    url = "/blog/"
+    pageRef = "/blog"
+    weight = 10
+  [[menu.footer]]
+    name = "Contact"
+    pageRef = "/contact"
+    weight = 20
 
 [markup]
   [markup.goldmark]

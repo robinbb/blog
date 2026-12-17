@@ -13,20 +13,19 @@ The items below came from a review of the site's search engine
 optimisation (SEO) on 2026-12-17. Each is a question to consider before
 anything is changed.
 
-1. **Consider the internal links between pages.**
-   - The site nav holds only the "robinbb" link to the home page. The
-     Blog is reached only through Results ("Explore my professional
-     work →"). The Contact page is linked only from the home page, and
-     the tag index, Dailies and Workouts from no page at all; search
-     engines find them through the sitemap, and judge a page's
-     importance partly by the links to it.
+1. **Consider the rest of the internal links between pages.**
+   - The footer of every page now links to the Blog and the Contact
+     page. Robin means to add Dailies, Workouts and Subscribe to it
+     later, as entries in the "footer" menu in `hugo/config.toml`.
+   - The tag index and, until they are added to the footer, Dailies and
+     Workouts are linked from no page; search engines find them only
+     through the sitemap, and judge a page's importance partly by the
+     links to it.
    - Five posts are linked from no other post: "Our Tech Startup Was
      Acquired" (`userevents-acquisition`), "Mission Defines Success",
      "A New Beginning" (`a-new-daily-blog`), "Code Is Not An Asset" and
-     "What is Nix?".
-   - Navigation was rejected in an earlier structural review; this
-     item asks whether search engines change that decision. Two links
-     in the footer, "Blog" and "Contact", would do much of the good.
+     "What is Nix?". Links to them from related posts would be
+     editorial work, for Robin.
 
 2. **Consider `Person` structured data for searches for Robin's name.**
    - The home page has only `WebSite` structured data, with a bare
