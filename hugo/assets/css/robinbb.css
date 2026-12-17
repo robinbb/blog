@@ -47,13 +47,17 @@ code {
 /*
   Code blocks scroll sideways, and only when the code is too wide. The
   colours apply to blocks without syntax highlighting; the highlighting
-  rules in syntax.css replace them.
+  rules in syntax.css replace them. The background of either is close to
+  the page's, so a border marks the block; its colour has a contrast of
+  3.6 to 1 with the page. The corners match those of images in posts.
 */
 pre {
   overflow-x: auto;
   overflow-y: hidden;
   background-color: #222;
   color: #ddd;
+  border: 1px solid #8c7356;
+  border-radius: 0.5em;
 }
 
 pre code {

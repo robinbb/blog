@@ -5,6 +5,23 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Made code blocks stand out from the page.**
+  - The Monokai background of highlighted code (`#272822`) is almost the
+    colour of the page (`#291f14`), so a code block hardly showed as a
+    box. Code blocks now have a 1px border in `#8c7356`, a muted brown
+    with a contrast of 3.6 to 1 against the page, and corners rounded
+    by 0.5em, like the images in posts. The rule is on `pre`, so that
+    blocks without highlighting get the same box.
+  - A lighter background was rejected: Monokai's comment colour has a
+    contrast of only 3.03 to 1 on its own background, and a lighter
+    one would lower it further. The Monokai colours were left as
+    designed, at Robin's instruction, though comments fall short of
+    the 4.5 to 1 that WCAG asks of text.
+  - The computed styles of eleven typical pages were compared before
+    and after, at 1280px and at 390px. Only "Install Nix on macOS
+    Catalina", the one page with a code block, changed: its block
+    gained the border, and 2px of height.
+
 - **Removed the leftover Ananke stylesheets.**
   - The four files in `hugo/assets/css/ananke/` came from the Ananke
     theme. Their rules for code blocks, block quotes, long links and
@@ -22,10 +39,13 @@ Completed items from `TODO.md`, newest first, with what changed and why.
     disabled pager item, which the pager never produces; and
     declarations that repeated browser defaults.
   - Headless Chrome compared the computed style of every element on
-    eleven typical pages, at desktop and phone widths, before and after.
+    eleven typical pages, at 1280px, 500px and 390px, before and after.
     Apart from the scrollbars and the dropped no-op declarations, the
     only differences were in the inherited `fill` of the icons' wrapper
-    elements, which paint nothing.
+    elements, which paint nothing. (The 390px comparison was run after
+    the first commit of this entry, which said "phone widths" of what
+    was in fact 500px: headless Chrome will not make a window narrower,
+    so 390px was tested inside a frame.)
   - Three questions of design that the review raised, and the
     replacement of Tachyons, went to `TODO.md`. Tachyons has had no
     release since 4.12.0, so it cannot be upgraded.
