@@ -5,6 +5,31 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Removed the leftover Ananke stylesheets.**
+  - The four files in `hugo/assets/css/ananke/` came from the Ananke
+    theme. Their rules for code blocks, block quotes, long links and
+    the pager were in use, and moved to `hugo/assets/css/robinbb.css`,
+    with a credit to Ananke under its MIT License. The directory, its
+    licence file and its entries in `hugo/layouts/_default/baseof.html`
+    were removed.
+  - Moving the rules fixed a bug: `overflow: scroll` overrode
+    `overflow-x: auto`, so code blocks showed empty scrollbars on both
+    axes wherever scrollbars are always visible, as on Windows. Code
+    blocks now scroll sideways, and only when the code is too wide.
+  - The rest were dropped, since they had no effect: the colours of the
+    social icons, which draw themselves in the link colour; the
+    new-window icon and the table of contents, which no page has; the
+    disabled pager item, which the pager never produces; and
+    declarations that repeated browser defaults.
+  - Headless Chrome compared the computed style of every element on
+    eleven typical pages, at desktop and phone widths, before and after.
+    Apart from the scrollbars and the dropped no-op declarations, the
+    only differences were in the inherited `fill` of the icons' wrapper
+    elements, which paint nothing.
+  - Three questions of design that the review raised, and the
+    replacement of Tachyons, went to `TODO.md`. Tachyons has had no
+    release since 4.12.0, so it cannot be upgraded.
+
 - **Shortened the Blog's description.**
   - The Blog page shows its description beneath its title, so it read
     "Robin Bate Boerop's Blog", then "Robin Bate Boerop's blog about

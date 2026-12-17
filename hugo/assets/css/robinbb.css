@@ -1,4 +1,10 @@
-/* robinbb.css */
+/*
+  robinbb.css
+
+  The rules for code blocks, block quotes, long links and the pager come
+  from the Ananke theme, copyright (c) 2016 Bud Parr, under the MIT
+  License.
+*/
 
 :root {
   --accent: #b3d1ef;
@@ -38,6 +44,34 @@ code {
   font-family: "Roboto Mono", monospace;
 }
 
+/*
+  Code blocks scroll sideways, and only when the code is too wide. The
+  colours apply to blocks without syntax highlighting; the highlighting
+  rules in syntax.css replace them.
+*/
+pre {
+  overflow-x: auto;
+  overflow-y: hidden;
+  background-color: #222;
+  color: #ddd;
+}
+
+pre code {
+  display: block;
+  padding: 1.5em;
+  font-size: .875rem;
+  line-height: 2;
+}
+
+blockquote {
+  font-size: .875em;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  margin-left: 2rem;
+  border-left: 4px solid #ccc;
+  padding-left: 1rem;
+}
+
 a, .nested-links a {
   color: var(--accent);
   text-decoration: none;
@@ -47,6 +81,36 @@ a, .nested-links a {
 a:hover, .nested-links a:hover {
   color: var(--accent-highlight);
   text-decoration: underline;
+}
+
+/* Long links, such as URLs, wrap rather than overflow on narrow screens. */
+.nested-links a {
+  overflow-wrap: break-word;
+}
+
+/* The pager on the Blog's pages (partials/pager.html). */
+.pagination {
+  margin: 3rem 0;
+}
+
+.pagination li {
+  display: inline-block;
+  margin-right: .375rem;
+  margin-bottom: 2.5em;
+  font-size: .875rem;
+}
+
+.pagination li a {
+  padding: .5rem .625rem;
+  background-color: white;
+  color: #333;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  text-decoration: none;
+}
+
+.pagination li.active a {
+  background-color: #ddd;
 }
 
 #default-single-content-wrapper ul {

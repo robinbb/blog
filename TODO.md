@@ -9,6 +9,48 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
+1. **Make code blocks stand out from the page.**
+   - The highlighting background of code blocks (`#272822`, in
+     `hugo/assets/css/syntax.css`) is almost the colour of the page
+     (`#291f14`): the contrast between them is 1.09 to 1, so a block
+     hardly shows as a box. The text inside is legible.
+   - Mark the block with a border, or with a background clearly lighter
+     than the page, in `hugo/assets/css/robinbb.css`. Only "Install Nix
+     on macOS Catalina" has a code block at present.
+
+2. **Restyle the pager to match the site.**
+   - The pager on the Blog's pages (`hugo/layouts/partials/pager.html`,
+     styled by the `.pagination` rules in `hugo/assets/css/robinbb.css`)
+     shows white boxes with dark grey text: a light theme's look, and
+     the only light element on the dark brown site.
+   - Decide on colours that match the rest of the site, such as the
+     link colour on the page's background, with the current page
+     marked.
+
+3. **Decide the colour of the social icons.**
+   - The icons in the footer (`hugo/layouts/partials/social-follow.html`)
+     are drawn in the link colour, `#b3d1ef`, and become lighter on
+     hover. Ananke's stylesheet once meant them to be grey, with each
+     network's own colour on hover, but those rules never took effect
+     and were removed on 2026-12-17.
+   - Either keep the link colour, which needs no change, or choose
+     other colours. The networks' own colours have poor contrast on
+     the dark brown background: LinkedIn's blue reaches only 3.3 to 1.
+
+4. **Replace Tachyons with a small stylesheet of the site's own.**
+   - `hugo/assets/css/tachyons-4.12.0.min.css` is 13.1 KB of the
+     stylesheet's 16.9 KB compressed, but the pages use only 66 of its
+     2,073 classes. Version 4.12.0, from 2020, is its last release, so
+     there is no upgrade to make.
+   - Visitors download the stylesheet once, before the first page can
+     render; after that their browsers keep it. Replacing Tachyons
+     would save about 12 KB on a first visit, and leave a stylesheet
+     that can be read in full.
+   - The replacement must keep the classes in use and the parts of
+     Tachyons' built-in reset (normalize.css) on which the pages rely.
+     Compare the computed styles of the pages before and after, as was
+     done when Ananke's rules were removed.
+
 ## Writings
 
 1. **Write a new article, or revise "Motivating Engagement", using
