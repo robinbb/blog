@@ -5,6 +5,16 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Removed redundant ARIA roles.**
+  - `role="main"` (`_default/baseof.html`), `role="navigation"`
+    (`partials/site-nav.html`) and `role="contentinfo"`
+    (`partials/site-footer.html`) restated the roles that `<main>`,
+    `<nav>` and `<footer>` already have, so they were removed. Every
+    page changed.
+  - The `role="img"` on the social icons' `<svg>` elements was kept:
+    it is not redundant, and it makes screen readers treat each icon as
+    one image named by its `<title>`.
+
 - **Fixed the empty header on the home page.**
   - The home page's `<header>` held only a spacer, `&nbsp;` in large
     type, which gave it the empty banner landmark that screen readers

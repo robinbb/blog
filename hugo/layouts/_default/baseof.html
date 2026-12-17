@@ -63,7 +63,6 @@
       <main
        id="default-baseof-main"
        class="w-100"
-       role="main"
        >{{ block "main" . }}{{ end }}</main>
       {{ block "footer" . }}{{ replace (partial "site-footer.html" .) "\n" "\n      " | safeHTML }}{{ end }}
     </div>
