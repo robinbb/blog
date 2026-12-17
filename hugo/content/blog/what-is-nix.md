@@ -11,7 +11,7 @@ images:
 tags:
  - Nix
  - NixOS
- - Package Management
+ - package management
  - DevOps
 ---
 

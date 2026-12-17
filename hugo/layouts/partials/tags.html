@@ -1,6 +1,6 @@
 {{- /*
-  The page's tags, as a list of links. The output has no leading or
-  trailing newline.
+  The page's tags, as a list of links to their pages, named as those
+  pages are. The output has no leading or trailing newline.
 */ -}}
 <nav
  class="bt b--gray nested-list-reset"
@@ -8,13 +8,13 @@
  ><ul
    class="pa0 list"
    >
-  {{- range .Params.tags }}
+  {{- range .GetTerms "tags" }}
     <li
      class="dib"
      ><a
-       href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/"
+       href="{{ .RelPermalink }}"
        class="link grow br-pill ba ph2 pv0 mb1 dib"
-       >{{ . }}</a></li>
+       >{{ .LinkTitle }}</a></li>
   {{- end }}
   </ul>
 </nav>

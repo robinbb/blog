@@ -10,9 +10,9 @@ update_note: >-
   checklist into equipment, software and practices.
 draft: false
 tags:
-- remote-work
-- work-from-home
-- cheat-sheet
+- remote work
+- work from home
+- cheat sheet
 - WFH
 ---
 

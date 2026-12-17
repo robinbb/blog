@@ -9,6 +9,10 @@ enableRobotsTXT = true
 disableHugoGeneratorInject = true
 publishDir = "../public"
 
+# Show each tag as it is written in front matter, as on the posts, rather
+# than title-cased by Hugo (which would turn "macOS" into "MacOS").
+capitalizeListTitles = false
+
 # Netlify redirects each alias, and the first page of each paginated list,
 # with a 301, from public/_redirects, which the home page generates
 # (layouts/home.redirects). Hugo makes no pages for them (see also

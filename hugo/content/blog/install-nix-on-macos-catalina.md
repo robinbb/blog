@@ -13,8 +13,8 @@ images:
 tags:
  - Nix
  - macOS
- - Package Management
- - Developer Environment
+ - package management
+ - developer environment
 ---
 
 Recent changes by Apple to macOS have made that operating system less

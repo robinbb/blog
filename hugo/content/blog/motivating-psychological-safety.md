@@ -7,7 +7,7 @@ date: "2020-11-25"
 draft: false
 tags:
 - leadership
-- psychological-safety
+- psychological safety
 ---
 
 

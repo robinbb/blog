@@ -5,6 +5,24 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Showed each tag's name one way throughout.**
+  - Under a post, tags had been shown as written in front matter
+    ("psychological-safety"), but on the tag index and the tag pages as
+    Hugo title-cased them ("Psychological-Safety"), which also turned
+    "macOS" into "MacOS".
+  - Hugo no longer title-cases them (`capitalizeListTitles = false` in
+    `hugo/config.toml`), and a post's tags are now taken from the tag
+    pages themselves (`.GetTerms` in `partials/tags.html`), so the two
+    cannot differ again.
+  - Tags are written in lower case, except for names and acronyms
+    ("Nix", "macOS", "CTO"), and with spaces rather than hyphens:
+    "cheat sheet", "psychological safety", "remote work", "toxic
+    worker" and "work from home" lost their hyphens, and "Package
+    Management" and "Developer Environment" their capitals, in the
+    front matter of six posts. "1-on-1s" and "decision-making" kept
+    theirs. The tag pages' URLs did not change, since Hugo makes them
+    from the same names.
+
 - **Named the site nav, and removed the inline styles.**
   - Both were found by html-validate, an open-source HTML checker run
     on Node.js, which was used in place of the Nu Html Checker, since

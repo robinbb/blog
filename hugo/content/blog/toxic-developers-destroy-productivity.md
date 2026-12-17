@@ -10,7 +10,7 @@ date: "2020-11-03"
 draft: false
 tags:
 - leadership
-- toxic-worker
+- toxic worker
 - tip
 - productivity
 ---

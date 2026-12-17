@@ -13,8 +13,8 @@ images:
 draft: false
 tags:
 - leadership
-- remote-work
-- work-from-home
+- remote work
+- work from home
 
 ---
 
