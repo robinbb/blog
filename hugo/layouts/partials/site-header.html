@@ -13,10 +13,10 @@
  ><span class="f2">&nbsp;</span></div>
 {{- else -}}
 <header
- ><div
-   class="{{ with .Site.Params.background_color_class }}{{ . }} {{ end }}pb0"
-   >{{ replace (partial "site-nav.html" .) "\n" "\n    " | safeHTML }}
-  </div>
+ {{- with .Site.Params.background_color_class }}
+ class="{{ . }}"
+ {{- end }}
+ >{{ replace (partial "site-nav.html" .) "\n" "\n  " | safeHTML }}
 </header>
 {{- end }}
 {{- /* No trailing newline. */ -}}

@@ -4,13 +4,11 @@
 */ -}}
 <footer
  class="{{ with .Site.Params.background_color_class }}{{ . }} {{ end }}bottom-0 w-100 pa3 mt4"
- ><div
-   class="w-100 pv3 tc"
+ >{{ with partial "social-follow.html" . }}<ul
+   class="w-100 pv3 tc list pl0 mv0"
    >
-    {{- with partial "social-follow.html" . }}
     {{ replace . "\n" "\n    " | safeHTML }}
-    {{- end }}
-  </div>
+  </ul>{{ end }}
   {{- with .Site.Copyright }}
   <p
    class="tc pt3 mv0"

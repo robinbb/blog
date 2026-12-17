@@ -9,19 +9,6 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Tidy the templates.**
-   - Mark up dates with the date alone, as `datetime="2020-11-25"`,
-     instead of `2020-11-25T00:00:00Z`: no time of day is known
-     (`partials/summary.html`, `blog/single.html`).
-   - Remove the wrapper `div` inside the site header
-     (`partials/site-header.html`), whose only class is `pb0`.
-   - Move the classes of the `div` around the related posts' `aside`
-     (`blog/single.html`) to the `aside`, and remove the `div`.
-   - Make the footer's social links a `<ul>`
-     (`partials/social-follow.html`, `partials/site-footer.html`).
-   - Put the 404 page's `h1` in a `<header>`, as on every other page
-     (`404.html`).
-
 ## Writings
 
 1. **Write a new article, or revise "Motivating Engagement", using

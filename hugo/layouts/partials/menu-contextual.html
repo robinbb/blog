@@ -7,14 +7,14 @@
 */ -}}
 {{- if .Params.toc }}
 <div
- class="bg-light-gray pa3 nested-list-reset nested-copy-line-height nested-links"
+ class="fn fl-l w-50-l tl bg-light-gray pa3 nested-list-reset nested-copy-line-height nested-links"
  ><p class="b mb3">{{ i18n "whatsInThis" . }}</p>
   {{ replace (replace .TableOfContents `<nav id="TableOfContents">` `<nav id="TableOfContents" aria-label="Contents">`) "\n" "\n  " | safeHTML }}
 </div>
 {{- end }}
 {{- with .Site.RegularPages.Related . | first 15 }}
 <aside
- class="bt b--gray nested-list-reset"
+ class="fn fl-l w-50-l tl bt b--gray nested-list-reset"
  aria-labelledby="related-posts-heading"
  ><h2
    id="related-posts-heading"

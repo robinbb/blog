@@ -1,7 +1,7 @@
 {{- /*
   Links to the site's email address and to its accounts on other sites,
-  each with an icon, for those set in the site's params. The output has
-  no leading or trailing newline.
+  each with an icon, for those set in the site's params, as the items
+  of a list. The output has no leading or trailing newline.
 
   Each network gives its param, its name, and whether its icon is
   followed by a new-window icon. Each link has a single accessible name,
@@ -48,4 +48,8 @@
  >%s</a>` (. | htmlEscape) $network.param (printf "%s (opens in a new window)" $network.name) $icon) }}
   {{- end }}
 {{- end }}
-{{- delimit $links "\n" | safeHTML -}}
+{{- $items := slice }}
+{{- range $links }}
+  {{- $items = $items | append (printf "<li\n class=\"dib\"\n >%s</li>" (replace . "\n" "\n  ")) }}
+{{- end }}
+{{- delimit $items "\n" | safeHTML -}}

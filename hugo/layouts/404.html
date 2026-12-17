@@ -5,9 +5,11 @@
 {{- define "main" -}}
 <article
          class="center tc pv5 measure-wide-l"
-         ><h1
-           class="tc lh-title mt0 mb1"
-           >Page not found</h1>
+         ><header
+           ><h1
+             class="tc lh-title mt0 mb1"
+             >Page not found</h1>
+          </header>
           <p>This is not the page you are looking for.</p>
           <p><a href="{{ .Site.Home.RelPermalink }}">Go to the home page</a></p>
         </article>

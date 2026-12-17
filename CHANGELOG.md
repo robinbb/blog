@@ -3,6 +3,31 @@
 Completed items from `TODO.md`, newest first, with what changed and why.
 `AGENTS.md` explains how to manage this file.
 
+## 2026-12-17
+
+- **Tidied the templates.**
+  - Dates are marked up with the date alone, as
+    `datetime="2020-11-25"`, instead of `2020-11-25T00:00:00Z`, since
+    no time of day is known (`partials/summary.html`,
+    `blog/single.html`).
+  - The `div` inside the site header, whose only class was `pb0`, was
+    removed; the `<nav>` is now the `<header>`'s only child. The
+    optional `background_color_class` param, which the site does not
+    set, now applies to the `<header>` itself
+    (`partials/site-header.html`).
+  - The `div` around the related posts was removed, and its classes
+    moved to the `aside` (`blog/single.html`,
+    `partials/menu-contextual.html`). The optional table of contents,
+    which shared the `div` but which no post uses, got the same
+    classes.
+  - The footer's social links are now the items of a `<ul>`, each in
+    an `li` with `dib`, so that they stay side by side
+    (`partials/social-follow.html`, `partials/site-footer.html`).
+  - The 404 page's `h1` is now in a `<header>`, as on every other page
+    (`404.html`).
+  - Every page changed in its markup. The classes were chosen so that
+    the look of the pages would not change.
+
 ## 2026-12-16
 
 - **Removed the `article` around list pages.**
