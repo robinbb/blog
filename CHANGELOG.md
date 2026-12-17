@@ -5,6 +5,20 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-16
 
+- **Removed the duplicate titles from the drafts.**
+  - Five drafts in `hugo/content/blog/` opened with a level-1 heading
+    that repeated their title: `a-standard-for-dev-environments.md`,
+    `levels-of-leadership.md`, `managing-up.md`, `mission.md` and
+    `remote-work.md`. Published, each would have had two `h1`s, since
+    the post template shows the title as the page's `h1`. The headings
+    were removed.
+  - `mission.md` had no `title` in its front matter, so its heading,
+    "Mission", moved there.
+  - None of the drafts had other headings to promote, apart from the
+    `## References` in `levels-of-leadership.md`, which was already at
+    the right level. The drafts are not published, so the generated
+    site did not change.
+
 - **Removed leftover template code.**
   - `partials/i18nlist.html`, Ananke's list of translations, was
     removed: nothing included it, and the site has one language.

@@ -6,9 +6,6 @@ tags:
 - levels
 ---
 
-
-# Levels Of Leadership
-
 Levels of leadership is useful language for discussing leadership skills.
 (Advanced by John Maxwell Company Executive Leadership.)
 

@@ -1,9 +1,7 @@
 ---
+title: "Mission"
 draft: true
 ---
-
-
-# Mission
 
 Some people buy into the leader before buying into the vision.
 

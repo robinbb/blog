@@ -9,16 +9,6 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-1. **Remove the duplicate titles from the drafts.**
-   - Five drafts in `hugo/content/blog/` open with a level-1 heading
-     that repeats their title: `a-standard-for-dev-environments.md`,
-     `levels-of-leadership.md`, `managing-up.md`, `mission.md` and
-     `remote-work.md`. Published, each would have two `h1`s.
-   - Remove that heading from each, and start the post's own headings at
-     `##` (`levels-of-leadership.md` has a `## References` already).
-   - `mission.md` has no `title` in its front matter; move its heading
-     there instead.
-
 ## Writings
 
 1. **Write a new article, or revise "Motivating Engagement", using

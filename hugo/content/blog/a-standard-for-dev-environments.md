@@ -7,7 +7,6 @@ tags:
 - direnv
 
 ---
-# A Standard For Developer Environments
 
 - Many editors support direnv (.envrc).
 - Nix users should use with [lorri](https://www.tweag.io/blog/2019-03-28-introducing-lorri).

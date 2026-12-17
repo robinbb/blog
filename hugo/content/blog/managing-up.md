@@ -4,9 +4,6 @@ description: "Managing up or up-managing"
 draft: true
 ---
 
-
-# Managing Up
-
 Who am I to suggest these things?
 - Have a boss.
 - Am a boss.

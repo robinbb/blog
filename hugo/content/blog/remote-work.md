@@ -3,9 +3,6 @@ title: "Remote Work"
 draft: true
 ---
 
-
-# Remote Work
-
 Interaction fuels action (Law of Communication).
 
 IRL interactions provide the communicator with feedback on whether their
