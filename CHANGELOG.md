@@ -5,6 +5,19 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-17
 
+- **Rewrote five vague link texts.**
+  - Links that said only "video", "slides" or "here" meant nothing out
+    of context, as in a screen reader's list of links. On Talks they
+    now read "video of the interview", "slides of the January 2013
+    talk" and "slides of the February 2012 talk"; in "Motivating
+    Psychological Safety", "video of Julia Rozovsky's talk"; and in
+    the Work From Home post, "The slides for this talk are available
+    as a PDF", with the link on "slides for this talk". These were
+    small fixes, made in place.
+  - Three other points from the same review were left as they are, at
+    Robin's choice: the line breaks in "What is Nix?", the home page's
+    subtitle as an `h2`, and the empty Dailies and Workouts pages.
+
 - **Showed each tag's name one way throughout.**
   - Under a post, tags had been shown as written in front matter
     ("psychological-safety"), but on the tag index and the tag pages as

@@ -33,7 +33,7 @@ effective.
 Google’s internal research into team effectiveness lists psychological safety
 in [1st position on a 5-item list](https://rework.withgoogle.com/blog/how-google-thinks-team-effectiveness/)
 of factors affecting team performance
-[[video](https://www.youtube.com/watch?v=xMMBpRDwp1s)].
+[[video of Julia Rozovsky’s talk](https://www.youtube.com/watch?v=xMMBpRDwp1s)].
 (The results are described in a [_New York Times_ article](https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html).)
 This research is especially compelling for software team leaders, as it deals
 not merely with knowledge workers generally, but with software teams

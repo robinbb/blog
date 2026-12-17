@@ -47,7 +47,7 @@ This is not an article about how to better use Slack and Zoom. It is about
 techniques without which your leadership efforts will fall flat when working
 remotely.
 
-Slides for this talk are [here](/slides/robinbb-skills-matter-2020-08-13.pdf).
+The [slides for this talk](/slides/robinbb-skills-matter-2020-08-13.pdf) are available as a PDF.
 
 
 ## Context, Part 1: Work-From-Home Needs
