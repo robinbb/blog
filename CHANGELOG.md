@@ -5,6 +5,21 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-18
 
+- **Excluded the Goodreads link from `./check`.**
+  - After the push, `./check` passed everything but one link: Goodreads'
+    page for Lencioni's "The Advantage", in "Employees Are More
+    Important Than Customers and Investors", which answered 503 three
+    times running, though earlier runs had passed.
+  - Robin found the page working in a browser. Goodreads answers any
+    automated client 503 at times and 200 at others, with `./check`'s
+    own user agent as with a browser's: Ruby's HTTP client got 503,
+    503, 200, 200, 200, and lychee 503, 200, 200. `./check`'s three
+    retries, 5 seconds apart, did not get past it.
+  - Checking it with longer retries, or making a 503 only a warning,
+    were considered; Robin chose to exclude it. The one address was
+    added to `tools/external-link-exclusions.txt`; other Goodreads links
+    would still be checked.
+
 - **Settled the links that refuse automated checks, and stopped
   accepting them.**
   - `tools/accepted.yml` had accepted nine links, on eight sites, that

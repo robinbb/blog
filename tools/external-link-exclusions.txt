@@ -23,3 +23,8 @@
 ^https://www\.bizjournals\.com/sanjose/news/2014/01/27/liveops-raises-30m-buys-canadian\.html$
 ^https://www\.forbes\.com/sites/kevinkruse/2013/04/09/what-is-leadership/$
 ^https://www\.inc\.com/marissa-levin/harvard-research-proves-toxic-employees-destroy-your-culture-your-bottom-line\.html$
+
+# Goodreads answers automated requests with 503 now and then, whatever
+# the client or user agent, and retries 5 seconds apart do not get past
+# it. Robin found the page working in a browser on 2026-12-18.
+^https://www\.goodreads\.com/book/show/12975375-the-advantage$
