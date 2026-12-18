@@ -1,7 +1,8 @@
 ---
 title: "Leadership for Software Teams"
 description: >-
-  A primer on the concept of leadership.
+  A primer on leadership for any member of a software team: leadership is
+  the practice of social influence, and it is not the same as management.
 date: "2020-07-27"
 draft: false
 tags:

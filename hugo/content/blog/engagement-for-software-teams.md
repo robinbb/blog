@@ -1,7 +1,8 @@
 ---
 title: "Employee Engagement for Software Teams"
 description: >-
-  A primer on employee engagement for new leaders.
+  A primer on employee engagement for new leaders of software teams: what
+  engagement is, what it is not, and why it predicts productivity.
 date: "2020-08-02"
 draft: false
 tags:

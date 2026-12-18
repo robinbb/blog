@@ -1,7 +1,8 @@
 ---
 title: "Leadership References"
 description: >-
-  A list of useful references on the concept of leadership.
+  A list of useful readings on leadership: articles from Harvard Business
+  Review and Forbes, Gallup's research on engagement, talks and videos.
 date: "2020-09-08"
 draft: false
 tags:

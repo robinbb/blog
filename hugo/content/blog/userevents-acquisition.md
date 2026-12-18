@@ -1,7 +1,8 @@
 ---
 title: "Our Tech Startup Was Acquired"
 description: >-
-  The business UserEvents was acquired by LiveOps in January of 2014.
+  UserEvents, the tech startup that I co-founded in 2012 and served as CTO,
+  was acquired by LiveOps in January 2014.
 date: "2014-01-28"
 draft: false
 tags:

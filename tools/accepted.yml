@@ -31,6 +31,12 @@
   reason: >-
     The post's title is long, and has been kept as it is.
 
+- check: seo
+  rule: title-length
+  path: public/blog/essential-leadership-techniques-in-wfh/index.html
+  reason: >-
+    The post's title is long, and has been kept as it is.
+
 - check: spelling
   rule: fulfilment
   reason: >-

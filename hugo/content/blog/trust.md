@@ -1,7 +1,8 @@
 ---
 title: "On Trust"
 description: >-
-  This is a primer on the concept of trust for software teams.
+  A primer on trust for software teams: why leaders need it to have
+  influence, and how authenticity, logic and empathy engender it.
 date: "2020-08-09"
 draft: false
 tags:

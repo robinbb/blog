@@ -1,7 +1,8 @@
 ---
 title: "Essential Techniques for Leading Software Teams in the Work From Home Era"
 description: >-
-  Learn essential leadership techniques for remote work.
+  The essential techniques for leading a software team whose members work
+  from home. The post accompanies Robin's Skills Matter talk of August 2020.
 date: "2020-08-13"
 featured_image: "/images/robinbb-skills-matter-2020-08-13-promo.jpeg"
 featured_image_alt: >-

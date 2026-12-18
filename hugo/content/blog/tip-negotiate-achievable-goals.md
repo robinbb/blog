@@ -1,7 +1,9 @@
 ---
 title: "Tip: Negotiate Achievable Goals"
 description: >-
-  Leaders must ensure that the software team's goals are achievable.
+  Leaders must ensure that their software team's goals are achievable, by
+  negotiating them with the team rather than accepting goals dictated from
+  above.
 date: "2020-10-22"
 draft: false
 tags:

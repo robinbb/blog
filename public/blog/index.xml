@@ -3,7 +3,7 @@
   <channel>
     <title>Blog of Robin Bate Boerop</title>
     <link>https://robinbb.com/blog/</link>
-    <description>On DevOps and the leadership of software teams.</description>
+    <description>Robin Bate Boerop&#39;s blog on DevOps and the leadership of software teams: engagement, trust, mission, remote work, and the Nix package manager.</description>
     <language>en-US</language>
     <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
     <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
@@ -15,7 +15,7 @@
       <pubDate>Thu, 26 Nov 2020 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/mission-defines-success/</guid>
-      <description>The purpose of a software team is to complete a mission. If you are a software team leader, your success is defined by the accomplishment of that mission; you must own the result 100%.</description>
+      <description>The purpose of a software team is to complete a mission. If you lead the team, its accomplishment of that mission defines your success.</description>
     </item>
     <item>
       <title>Motivating Psychological Safety</title>
@@ -31,7 +31,7 @@
       <pubDate>Wed, 25 Nov 2020 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/your-dev-team-needs-a-mission/</guid>
-      <description>Teams exist to complete a mission. If you are a software team leader, you must ensure that the team&#39;s mission is well defined and clearly communicated. Without a clear mission, your team’s ability to make decisions is grossly impeded, as is your ability to set goals and measure progress.</description>
+      <description>A team exists to complete a mission. Without a clear one, a software team cannot make good decisions, and its leader cannot set goals or measure progress.</description>
     </item>
     <item>
       <title>Tip: Repeat Yourself Often</title>
@@ -47,7 +47,7 @@
       <pubDate>Tue, 03 Nov 2020 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/toxic-developers-destroy-productivity/</guid>
-      <description>If you are the leader of a software team, then you have heard of the legendary 10x developer - the superstar worker. To improve your team&#39;s productivity, learn this: replacing an average worker with a superstar worker is not nearly as effective as removing a toxic worker. It’s not even close. Toxic workers destroy productivity.</description>
+      <description>Replacing an average developer with a superstar does far less for a team&#39;s productivity than removing a toxic one. Toxic workers destroy productivity.</description>
     </item>
     <item>
       <title>Tip: Stop Solving Your Team&#39;s Problems</title>
@@ -55,7 +55,7 @@
       <pubDate>Mon, 02 Nov 2020 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/tip-stop-solving-your-teams-problems/</guid>
-      <description>If you lead a software team, and a team member has a problem, you may be tempted to solve it. Maybe you shouldn’t. This is an opportunity for more than a solved problem.</description>
+      <description>If you lead a software team and a team member has a problem, you may be tempted to solve it. Maybe you should not: it is an opportunity for more.</description>
     </item>
     <item>
       <title>Tip: They Don&#39;t Have to Like You</title>
@@ -79,7 +79,7 @@
       <pubDate>Thu, 22 Oct 2020 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/tip-negotiate-achievable-goals/</guid>
-      <description>Leaders must ensure that the software team&#39;s goals are achievable.</description>
+      <description>Leaders must ensure that their software team&#39;s goals are achievable, by negotiating them with the team rather than accepting goals dictated from above.</description>
     </item>
     <item>
       <title>Tip: Routinely Develop Your Influence</title>
@@ -95,7 +95,7 @@
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/code-is-not-an-asset/</guid>
-      <description>Explains that software source code is a liability, not an asset.</description>
+      <description>Software source code is a liability, not an asset: more code means more liability. Here is why, and what it means for the trade-offs that you make.</description>
     </item>
     <item>
       <title>Employees Are More Important Than Customers and Investors</title>
@@ -111,7 +111,7 @@
       <pubDate>Tue, 08 Sep 2020 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/leadership-references/</guid>
-      <description>A list of useful references on the concept of leadership.</description>
+      <description>A list of useful readings on leadership: articles from Harvard Business Review and Forbes, Gallup&#39;s research on engagement, talks and videos.</description>
     </item>
     <item>
       <title>Essential Techniques for Leading Software Teams in the Work From Home Era</title>
@@ -119,7 +119,7 @@
       <pubDate>Thu, 13 Aug 2020 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/essential-leadership-techniques-in-wfh/</guid>
-      <description>Learn essential leadership techniques for remote work.</description>
+      <description>The essential techniques for leading a software team whose members work from home. The post accompanies Robin&#39;s Skills Matter talk of August 2020.</description>
     </item>
     <item>
       <title>Work-From-Home Essentials Cheat Sheet</title>
@@ -135,7 +135,7 @@
       <pubDate>Sun, 09 Aug 2020 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/trust/</guid>
-      <description>This is a primer on the concept of trust for software teams.</description>
+      <description>A primer on trust for software teams: why leaders need it to have influence, and how authenticity, logic and empathy engender it.</description>
     </item>
     <item>
       <title>Employee Engagement for Software Teams</title>
@@ -143,7 +143,7 @@
       <pubDate>Sun, 02 Aug 2020 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/engagement-for-software-teams/</guid>
-      <description>A primer on employee engagement for new leaders.</description>
+      <description>A primer on employee engagement for new leaders of software teams: what engagement is, what it is not, and why it predicts productivity.</description>
     </item>
     <item>
       <title>Questions for Measuring Software Team Engagement</title>
@@ -159,7 +159,7 @@
       <pubDate>Mon, 27 Jul 2020 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/leadership/</guid>
-      <description>A primer on the concept of leadership.</description>
+      <description>A primer on leadership for any member of a software team: leadership is the practice of social influence, and it is not the same as management.</description>
     </item>
     <item>
       <title>Motivating Engagement</title>
@@ -167,7 +167,7 @@
       <pubDate>Mon, 27 Jul 2020 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/motivating-engagement/</guid>
-      <description>Why care about employee engagement on software teams?</description>
+      <description>Why care about your software team&#39;s engagement? Engaged teams are more profitable, and working to engage a team builds the trust that leading it needs.</description>
     </item>
     <item>
       <title>What is Nix?</title>
@@ -183,7 +183,7 @@
       <pubDate>Sat, 22 Feb 2020 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/install-nix-on-macos-catalina/</guid>
-      <description>How to install Nix on macOS 10.15 (Catalina).</description>
+      <description>How to install the Nix package manager on macOS 10.15 (Catalina), working around the changes that Apple made to the operating system.</description>
     </item>
     <item>
       <title>Our Tech Startup Was Acquired</title>
@@ -191,7 +191,7 @@
       <pubDate>Tue, 28 Jan 2014 00:00:00 +0000</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/userevents-acquisition/</guid>
-      <description>The business UserEvents was acquired by LiveOps in January of 2014.</description>
+      <description>UserEvents, the tech startup that I co-founded in 2012 and served as CTO, was acquired by LiveOps in January 2014.</description>
     </item>
   </channel>
 </rss>

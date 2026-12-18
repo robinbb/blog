@@ -5,6 +5,25 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-18
 
+- **Cleared `./lint`'s SEO warnings: new descriptions, and titles
+  without the site's name.**
+  - Part of "Consider the minor points". Robin approved new descriptions
+    for 20 pages whose descriptions fell outside 70–155 characters: four
+    ran past what search results show (up to 329 characters), and the
+    rest were too short to tell a searcher much. Each is also the
+    page's summary on the list pages.
+  - Browser titles no longer end with " | robinbb"
+    (`hugo/layouts/_default/baseof.html`). Search engines now show a
+    site's name apart from the title, taking it from the structured
+    data and `og:site_name`, which the site gives; the suffix only took
+    room. Removing it brought two of three long titles under 60
+    characters. A conditional suffix, dropped only where a title would
+    run long, was considered and rejected as more complex for no gain.
+  - The third, "Essential Techniques for Leading Software Teams in the
+    Work From Home Era" (73 characters), is kept, as Robin had decided
+    for html-validate's `long-title`; `tools/accepted.yml` now accepts
+    its `title-length` warning too.
+
 - **Dealt with the 17 templates that Hugo reported as unused.**
   - Each was tested by removing it, building, and comparing the result
     with `public/`, since Hugo's report had proved wrong for

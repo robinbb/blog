@@ -1,7 +1,9 @@
 ---
 title: "Motivating Engagement"
 description: >-
-  Why care about employee engagement on software teams?
+  Why care about your software team's engagement? Engaged teams are more
+  profitable, and working to engage a team builds the trust that leading it
+  needs.
 date: "2020-07-27"
 tags:
 - leadership

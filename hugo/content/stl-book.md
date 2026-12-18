@@ -1,7 +1,8 @@
 ---
 title: "Software Team Leadership"
 description: >-
-  Robin Bate Boerop's book: Software Team Leadership.
+  Software Team Leadership, Robin Bate Boerop's forthcoming book on making
+  winning software teams with hands-on engineering leadership.
 draft: false
 type: page
 ---

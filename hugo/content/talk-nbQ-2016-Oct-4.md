@@ -1,7 +1,8 @@
 ---
 title: "Talk - Software Testing: Stories From The Real World"
 description: >-
-  Talk given to nbQ on 4 October 2016.
+  The agenda of Robin's talk to nbQ on 4 October 2016: software testing at a
+  university, a startup, consultancies, Mozilla and IBM, with career tips.
 draft: false
 type: page
 ---

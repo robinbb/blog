@@ -1,7 +1,9 @@
 ---
 title: "Code Is Not An Asset"
 description: >-
-  Explains that software source code is a liability, not an asset.
+  Software source code is a liability, not an asset: more code means more
+  liability. Here is why, and what it means for the trade-offs that you
+  make.
 date: "2020-10-21"
 draft: false
 tags:

@@ -1,7 +1,8 @@
 ---
 title: "Install Nix on macOS Catalina"
 description: >-
-  How to install Nix on macOS 10.15 (Catalina).
+  How to install the Nix package manager on macOS 10.15 (Catalina), working
+  around the changes that Apple made to the operating system.
 date: "2020-02-22"
 lastmod: "2020-11-18"
 update_note: "The command that downloads the Nix installer now follows redirects."

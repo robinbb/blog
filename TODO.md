@@ -49,12 +49,6 @@ anything is changed.
    - Only new writing can address this; see "Writings" below.
 
 4. **Consider the minor points.**
-   - Two descriptions run past what search results show (about 160
-     characters): "Toxic Developers Destroy Productivity" (329) and
-     "Your Dev Team Needs A Mission" (288). Several others are under 50
-     characters, short to persuade a searcher. `./lint` lists every
-     description outside 70–155 characters, and every title over 60, as
-     warnings.
    - `http://www.robinbb.com/` takes two redirects to reach
      `https://robinbb.com/`, rather than one. `./check` allows this.
    - No `Strict-Transport-Security` (HSTS) header is sent.

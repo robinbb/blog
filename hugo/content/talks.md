@@ -1,7 +1,8 @@
 ---
 title: "Speaking Engagements"
 description: >-
-  Talks that I have given.
+  Talks by Robin Bate Boerop on software testing, functional programming and
+  startups, with slides, videos and agendas where available.
 draft: false
 type: page
 ---
