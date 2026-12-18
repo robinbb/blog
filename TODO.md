@@ -9,25 +9,15 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-Most of the items below came from a review of the site's search engine
-optimisation (SEO) on 2026-12-17. Each is a question to consider before
+The item below came from a review of the site's search engine
+optimisation (SEO) on 2026-12-17. It is a question to consider before
 anything is changed.
 
-1. **Consider the site's freshness.**
-   - 22 of the 24 posts date from 2020; the newest is from 2024. Search
-     engines favour current content for many queries.
-   - Only new writing can address this; see "Writings" below.
-
-2. **Consider the minor points.**
-   - `http://www.robinbb.com/` takes two redirects to reach
-     `https://robinbb.com/`, rather than one. `./check` allows this.
-   - No `Strict-Transport-Security` (HSTS) header is sent.
-
-3. **Consider verifying the site with Google Search Console.**
-   - None of the above can be measured from the outside. Google Search
-     Console, and Bing Webmaster Tools, show which pages are indexed,
-     the queries that bring visitors, and any crawl errors, and accept
-     the sitemap. Only Robin can verify the domain.
+1. **Consider verifying the site with Google Search Console.**
+   - How the site fares in search cannot be measured from the outside.
+     Google Search Console, and Bing Webmaster Tools, show which pages are
+     indexed, the queries that bring visitors, and any crawl errors, and
+     accept the sitemap. Only Robin can verify the domain.
 
 ## Writings
 

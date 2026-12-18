@@ -5,6 +5,22 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-18
 
+- **Closed "Consider the minor points" and "Consider the site's
+  freshness".**
+  - The site already sends HSTS: every response from
+    `https://robinbb.com/`, and the redirect from `www`, carries
+    `Strict-Transport-Security: max-age=31536000`, which Netlify adds by
+    default. The item had said that no such header was sent.
+  - `http://www.robinbb.com/` still takes two 301 redirects, by way of
+    `https://www.robinbb.com/`, both made by Netlify. Robin decided to
+    leave them: search engines follow such chains without loss, the
+    extra hop costs readers only milliseconds on a first visit (HSTS
+    skips it afterwards), and a redirect rule from `http://www.` might
+    never apply, since Netlify may redirect to HTTPS before it reads the
+    site's rules.
+  - The site's freshness can be addressed only by new writing, which the
+    "Writings" list in `TODO.md` already holds.
+
 - **Closed "Consider the duplicate addresses without a trailing slash".**
   - Every page is served with status 200 at three addresses (`/blog/trust/`,
     `/blog/trust` and `/blog/trust/index.html`), and each slide deck at
