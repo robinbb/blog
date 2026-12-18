@@ -36,54 +36,6 @@
   reason: >-
     The Canadian (and British) spelling, which the site uses.
 
-# Links to sites that refuse automated requests. Each answers a link
-# checker, and even headless Chrome, with a bot challenge rather than
-# the page, so no automated check can see whether the page is there.
-# Each entry matches the status code as well as the address, so that a
-# different failure, such as 404, still fails. Open these in a browser
-# from time to time.
-
-- check: external-links
-  rule: broken-link
-  match: ["https://www.linkedin.com/in/robinbb/", "999"]
-  reason: >-
-    LinkedIn answers automated requests with status 999.
-
-- check: external-links
-  rule: broken-link
-  match: ["https://doi.org/10.5465/256287", "403"]
-  reason: Cloudflare bot challenge (at journals.aom.org).
-
-- check: external-links
-  rule: broken-link
-  match: ["https://venturebeat.com/", "429"]
-  reason: Vercel bot challenge.
-
-- check: external-links
-  rule: broken-link
-  match: ["https://www.bizjournals.com/", "403"]
-  reason: Cloudflare bot challenge.
-
-- check: external-links
-  rule: broken-link
-  match: ["https://www.forbes.com/", "403"]
-  reason: Bot challenge.
-
-- check: external-links
-  rule: broken-link
-  match: ["https://www.inc.com/", "403"]
-  reason: Bot challenge.
-
-- check: external-links
-  rule: broken-link
-  match: ["https://www.investopedia.com/", "403"]
-  reason: Cloudflare bot challenge.
-
-- check: external-links
-  rule: broken-link
-  match: ["https://www.nytimes.com/", "403"]
-  reason: Bot challenge.
-
 # Syntax highlighting: some Monokai colours fall below WCAG AA contrast
 # against the code blocks' background. The colours are kept as Monokai
 # defines them, by Robin's decision.

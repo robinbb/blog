@@ -92,7 +92,9 @@ disabled. Extra arguments are passed through to Hugo.
 - compares every file in `public/` with what robinbb.com serves. Right
   after a push, Netlify may still be deploying: run it again a minute
   later;
-- checks every link to another site, with lychee;
+- checks every link to another site, with lychee, except those that
+  match `tools/external-link-exclusions.txt`: sites that refuse all
+  automated requests, and the Wayback Machine;
 - requests each redirect, the other forms of the site's address, and a
   missing page, and checks the answers.
 

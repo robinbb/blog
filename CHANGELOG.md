@@ -5,6 +5,39 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-18
 
+- **Settled the links that refuse automated checks, and stopped
+  accepting them.**
+  - `tools/accepted.yml` had accepted nine links, on eight sites, that
+    answered every automated request with a bot challenge (status 403,
+    429 or 999). Robin reviewed each; a re-check found all still
+    blocked.
+  - Six links keep pointing to the live pages, and `./check` no longer
+    requests them: the articles from VentureBeat, the Silicon Valley
+    Business Journal, Forbes, Inc. and the New York Times, and
+    Investopedia's definition of "contingent liability". Robin found
+    all but the New York Times article working in a browser (the
+    Business Journal not through a VPN). VentureBeat's article had
+    moved, and is now linked at its current address. Linking to
+    Wayback Machine copies was tried and rejected: the live pages work
+    for readers.
+  - The site's other five Wayback links were re-checked, and stay: the
+    Gallup Q12 report and the higherorderlogic.com article return 404,
+    `ebzzry.io` still leads to a gambling site, and, as Robin found in
+    a browser, the Skills Matter page returns 404 and the Business Wire
+    release redirects to Business Wire's newsroom.
+  - `./check` no longer requests LinkedIn, which answers with status
+    999, nor `doi.org`, since a DOI is kept working by its publisher.
+    Robin chose to keep the DOI link rather than the publisher's
+    current address, which may move. The link to the LinkedIn
+    recommendations also stays, although visitors not signed in to
+    LinkedIn are sent to the profile or a sign-up page instead.
+  - Nor does `./check` request the Wayback Machine, which often closes
+    connections: an archived copy does not change once made, so it is
+    checked by hand, once, when a link to it is added.
+  - The exclusions live in `tools/external-link-exclusions.txt`, each
+    with its reason. The external-link check now has no accepted
+    findings, and takes about 5 seconds rather than 40.
+
 - **Reformatted the Markdown, and fixed the typos and dead links that
   the new checks found.**
   - 35 content files were brought into line with

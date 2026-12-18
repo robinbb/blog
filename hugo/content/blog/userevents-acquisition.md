@@ -52,7 +52,7 @@ we created at UserEvents:
   Silicon Valley Business Journal</a>
 
 - <a
-  href="https://venturebeat.com/2014/01/27/liveops-raises-30m-acquires-cxengage-so-you-wont-suck-at-customer-service/">LiveOps
+  href="https://venturebeat.com/business/liveops-raises-30m-acquires-cxengage-so-you-wont-suck-at-customer-service">LiveOps
   raises $30M, acquires CxEngage so you won&rsquo;t suck at customer
   service - VentureBeat</a>
 

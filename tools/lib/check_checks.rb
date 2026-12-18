@@ -77,15 +77,24 @@ module SiteCheck
       r.say("#{all.size} files compared with #{base}")
     end
 
+    # The patterns in tools/external-link-exclusions.txt: links to other
+    # sites that ./check does not request.
+    def excluded_links
+      File.readlines(File.join(TOOLS, "external-link-exclusions.txt"))
+          .map(&:strip).reject { |l| l.empty? || l.start_with?("#") }
+    end
+
     # Checks every link to another site, with lychee. Links to the site
-    # itself are covered by ./lint and by the deployment check.
+    # itself are covered by ./lint and by the deployment check; those in
+    # tools/external-link-exclusions.txt are not requested.
     def external_links(r)
       host = Regexp.escape(URI(SiteCheck.base_url).host)
       Dir.mktmpdir("robinbb-check-") do |tmp|
         report = File.join(tmp, "report.json")
         out, status = r.run("lychee", "--root-dir", PUBLIC,
                             "--scheme", "https", "--scheme", "http",
-                            "--exclude", "^https?://(www\\.)?#{host}",
+                            "--exclude", "^https?://(www\.)?#{host}",
+                            *excluded_links.flat_map { |re| ["--exclude", re] },
                             "--max-retries", "3", "--retry-wait-time", "5",
                             "--timeout", "20", "--host-concurrency", "2",
                             "--host-request-interval", "500ms",

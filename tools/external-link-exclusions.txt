@@ -1,0 +1,25 @@
+# Links to other sites that ./check does not request, one regular
+# expression per line. A link that matches is not checked at all, so add
+# one only when checking it cannot work, and say why.
+
+# LinkedIn answers automated requests with status 999.
+^https://www\.linkedin\.com/
+
+# A DOI is a permanent identifier, kept working by its publisher. The
+# publishers behind them often show automated requests a bot challenge.
+^https://doi\.org/
+
+# The Wayback Machine often closes connections. An archived copy at a
+# fixed timestamp does not change once made; check it by hand, once,
+# when the link is added.
+^https?://web\.archive\.org/
+
+# These answer automated requests with a bot challenge. Robin chose on
+# 2026-12-18 to keep the live links, and found all but the New York
+# Times working in a browser. Open them in a browser from time to time.
+^https://www\.investopedia\.com/terms/c/contingentliability\.asp$
+^https://www\.nytimes\.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team\.html$
+^https://venturebeat\.com/business/liveops-raises-30m-acquires-cxengage-so-you-wont-suck-at-customer-service$
+^https://www\.bizjournals\.com/sanjose/news/2014/01/27/liveops-raises-30m-buys-canadian\.html$
+^https://www\.forbes\.com/sites/kevinkruse/2013/04/09/what-is-leadership/$
+^https://www\.inc\.com/marissa-levin/harvard-research-proves-toxic-employees-destroy-your-culture-your-bottom-line\.html$
