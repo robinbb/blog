@@ -49,3 +49,12 @@
   rule: WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail
   match: "pre > code"
   reason: The Monokai colours are kept as their designers intended.
+
+- check: build
+  rule: hugo
+  path: "hugo/layouts/partials/{new-window-icon.html,svg/{facebook,gitlab,keybase,mastodon,medium,new-window,rss,slack,stackoverflow,youtube}.svg}"
+  match: is unused
+  reason: >-
+    Icons for networks that the site does not link yet, kept by Robin's
+    decision. social-follow.html includes an icon by a computed name when
+    the network's address is set in config.toml, which Hugo cannot see.

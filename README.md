@@ -20,6 +20,8 @@ hugo/               Hugo project root
   layouts/          HTML templates and partials
   assets/css/       The theme's CSS, which Hugo joins into one stylesheet
   static/           Static files, including the fonts, with their licenses
+  LICENSE-ananke.md The licence of the Ananke theme, from which the layouts
+                    and the stylesheet derive
 public/             Generated site (build output, committed)
 build               Shell script: runs Hugo
 watch               Shell script: runs the Hugo development server

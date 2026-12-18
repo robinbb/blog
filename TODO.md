@@ -65,23 +65,6 @@ anything is changed.
      the queries that bring visitors, and any crawl errors, and accept
      the sitemap. Only Robin can verify the domain.
 
-6. **Remove the unused templates.**
-   - `./lint` passes on Hugo's report of 17 templates in `hugo/layouts/`
-     that it never uses: `_default/index.html`, `_default/section.html`,
-     `_default/term.html`, `_default/terms.html`,
-     `partials/new-window-icon.html`, ten icons in `partials/svg/` for
-     networks the site does not link, and `LICENSE.md`.
-   - The report is wrong at least for `_default/term.html`, which draws
-     every tag page: editing it on 2026-12-18 changed all 36 of them.
-     `_default/terms.html` appears to draw the tag index. Before
-     removing any template, edit it, rebuild, and see whether
-     `public/` changes.
-   - `LICENSE.md` is the Ananke theme's licence. It should stay in the
-     repository while templates derived from Ananke remain, but could
-     move out of `hugo/layouts/`.
-   - Check each template before removing it: an icon may be wanted if
-     the site comes to link another profile.
-
 ## Writings
 
 1. **Write a new article, or revise "Motivating Engagement", using

@@ -5,6 +5,30 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-18
 
+- **Dealt with the 17 templates that Hugo reported as unused.**
+  - Each was tested by removing it, building, and comparing the result
+    with `public/`, since Hugo's report had proved wrong for
+    `_default/term.html`.
+  - Three were in use, and their old names misled the report:
+    `_default/index.html` (the home page), `_default/term.html` (the tag
+    pages) and `_default/terms.html` (the tag index). They were renamed
+    to the names of Hugo's newer scheme: `home.html`, `term.html` and
+    `taxonomy.html`. The built site did not change, and Hugo no longer
+    reports them.
+  - `_default/section.html` was used by nothing, since the Blog has its
+    own layout and the Dailies borrow it, and was removed.
+  - The Ananke theme's licence moved from `hugo/layouts/LICENSE.md`,
+    where Hugo took it for a template, to `hugo/LICENSE-ananke.md`. It
+    stays in the repository because several templates and the
+    stylesheet derive from Ananke.
+  - The ten icons for networks that the site does not link, and
+    `partials/new-window-icon.html`, were kept by Robin's decision, in
+    case the site comes to link another profile.
+    `partials/social-follow.html` includes them by a computed name, which
+    Hugo cannot see, so `tools/accepted.yml` accepts the report for those
+    11 files by name. A test with two unused files added confirmed that
+    `./lint` still reports any other unused template.
+
 - **Linked every tag page to the tag index, and opened the tag index to
   search engines.**
   - Part of "Consider the rest of the internal links between pages":
