@@ -5,6 +5,27 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-18
 
+- **Closed "Consider the duplicate addresses without a trailing slash".**
+  - Every page is served with status 200 at three addresses (`/blog/trust/`,
+    `/blog/trust` and `/blog/trust/index.html`), and each slide deck at
+    two, since Netlify's Pretty URLs were turned off.
+  - Robin decided to do nothing. A search engine could find a duplicate
+    only through a link to it, and the site itself never links one: the
+    internal links, the sitemap and the feeds all use the canonical
+    address. If one were found, its canonical link would fold it into
+    the right address. The fix (moving the slide decks to folder form
+    and turning Pretty URLs back on) was judged not worth its work and
+    risk. Should Search Console show Google finding such addresses, the
+    question can be reopened.
+
+- **Closed "Consider the rest of the internal links between pages".**
+  - The footer's links and the "All tags" links had already been added.
+    What remained was editorial: links from related posts to four posts
+    that no other post's text links ("Our Tech Startup Was Acquired",
+    "Mission Defines Success", "Code Is Not An Asset" and "What is
+    Nix?"), and footer entries for Workouts and Subscribe. Robin
+    decided to do nothing further, and closed the item.
+
 - **Cleared `./lint`'s SEO warnings: new descriptions, and titles
   without the site's name.**
   - Part of "Consider the minor points". Robin approved new descriptions
