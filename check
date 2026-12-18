@@ -1,0 +1,31 @@
+#!/usr/bin/env ruby
+# Runs ./lint, then the checks that need the network: that the deployed
+# site matches public/, that links to other sites work, and that the
+# live redirects behave. With --browser, it also runs pa11y and
+# Lighthouse against the deployed site. Exits with status 1 if ./lint or
+# any check fails. See README.md.
+
+require_relative "tools/lib/sitecheck"
+require_relative "tools/lib/check_checks"
+
+browser = ARGV.delete("--browser")
+unless ARGV.empty?
+  warn "usage: ./check [--browser]"
+  exit 2
+end
+
+runner = SiteCheck::Runner.new("check")
+C = SiteCheck::Check
+runner.check("lint") do |r|
+  r.say("$ ./lint")
+  ok = system(File.join(SiteCheck::ROOT, "lint"))
+  r.error(nil, nil, "lint", "./lint failed; see its output above") unless ok
+end
+runner.check("deployed") { |r| C.deployed(r) }
+runner.check("external-links", needs: %w[lychee]) { |r| C.external_links(r) }
+runner.check("live-redirects") { |r| C.live_redirects(r) }
+if browser
+  runner.check("pa11y", needs: %w[pa11y-ci chrome]) { |r| C.pa11y(r) }
+  runner.check("lighthouse", needs: %w[lighthouse chrome]) { |r| C.lighthouse(r) }
+end
+exit runner.finish

@@ -5,6 +5,56 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-18
 
+- **Added `./lint` and `./check`, and `./prereqs` for the tools they
+  need.**
+  - Until now, the site was checked with one-off scripts, written for
+    each task and then lost. `./lint` checks it offline in a few
+    seconds; `./check` runs `./lint`, then the checks that need the
+    network. `README.md` describes what each covers.
+  - `./lint` first builds the site into a temporary directory and
+    compares it with `public/`, byte for byte, because Netlify publishes
+    `public/` as committed and a source change pushed without `./build`
+    would go out stale. Hugo's builds were found to be reproducible,
+    which this relies on.
+  - The design was settled with Robin:
+    - Ruby, which runs on version 2.6 or later.
+    - The scripts are platform-neutral. The tools published on npm
+      (html-validate, markdownlint-cli2, pa11y-ci and Lighthouse) need
+      no installation: when one is not on `PATH`, it runs through
+      `npx`, at a pinned version. The others are documented in
+      `README.md`. A Nix flake was considered and dropped, as Nix is not
+      installed on Robin's Mac.
+    - `./prereqs` reports missing tools but only warns, and a check
+      whose tool is missing is skipped with a warning.
+    - lychee checks links, internal ones offline and external ones
+      online, rather than HTMLProofer or custom code.
+    - A broken external link fails `./check`. Sites that answer all
+      automated requests with a bot challenge (LinkedIn, Forbes, the
+      New York Times and five others) are accepted, each matched by
+      address and status code, so that a real 404 would still fail.
+    - Accepted findings live in one file, `tools/accepted.yml`, each
+      with its reason. They are printed, marked "accepted", but do not
+      fail the run; an entry that matches nothing is reported.
+    - The output is in full: every finding, then a summary.
+    - Titles over 60 characters and descriptions outside 70–155 are
+      warnings, not failures; a missing title or description fails.
+    - The slide decks are checked for links only.
+    - markdownlint applies only the rules that match the site's own
+      conventions, to the documents and to all content.
+    - `./check` compares the deployed site with `public/` in the
+      working tree, so it is meaningful once a push has deployed.
+    - `./check --browser` adds pa11y-ci, which can fail the run, and
+      Lighthouse, which only reports, both against the deployed site.
+      The Monokai colours' low contrast in code blocks is accepted, as
+      those colours are kept as Monokai defines them.
+    - A pre-push hook, `.githooks/pre-push`, runs `./lint`; it is
+      enabled once per clone with `git config core.hooksPath .githooks`.
+  - Two of the earlier scripts' ideas were dropped: an `img` without
+    `loading` is not an error, and html-validate already covers
+    duplicate IDs, list children and nested links.
+  - Each check was tested against faults put into a copy of a page, a
+    post and `_redirects`, and found all of them.
+
 - **Published the first Daily, gave the Dailies a feed, linked them
   from the footer, and unpublished the Workouts.**
   - The Dailies and Workouts pages were empty (17 and 12 words; every

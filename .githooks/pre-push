@@ -1,0 +1,11 @@
+#!/usr/bin/env ruby
+# Runs ./lint before each push, since pushing to main deploys the site.
+# A failure stops the push; `git push --no-verify` overrides it.
+#
+# Enable it once per clone with: git config core.hooksPath .githooks
+
+root = File.expand_path("..", __dir__)
+exit 0 if system(File.join(root, "lint"))
+warn "", "pre-push: ./lint failed, so the push was stopped. Fix the " \
+         "findings, or accept them in tools/accepted.yml with a reason."
+exit 1

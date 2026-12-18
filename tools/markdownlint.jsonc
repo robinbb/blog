@@ -1,0 +1,31 @@
+// The Markdown rules that ./lint enforces, on the repository's documents
+// and on all content. Only the rules that match the site's conventions
+// are on; markdownlint's other rules are off.
+{
+  "default": false,
+  // No trailing spaces, except the two that make a line break.
+  "MD009": { "br_spaces": 2 },
+  // No hard tabs.
+  "MD010": true,
+  // No more than one blank line in a row.
+  "MD012": true,
+  // Prose is wrapped at 76 columns. Code blocks, tables and headings
+  // are exempt, and so is a line whose excess is a single long word,
+  // such as a URL.
+  "MD013": {
+    "line_length": 76,
+    "code_blocks": false,
+    "tables": false,
+    "headings": false
+  },
+  // A blank line before and after each heading, code block, list and
+  // table.
+  "MD022": true,
+  "MD031": true,
+  "MD032": true,
+  "MD058": true,
+  // Every file ends with a newline.
+  "MD047": true,
+  // Table cells are padded so that the columns line up.
+  "MD060": { "style": "aligned" }
+}

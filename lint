@@ -1,0 +1,24 @@
+#!/usr/bin/env ruby
+# Checks the site offline: that public/ matches a fresh build, and that
+# the built HTML, links, feeds, redirects and source files follow the
+# site's rules. Findings accepted in tools/accepted.yml do not fail the
+# run. Exits with status 1 if any check fails. See README.md.
+
+require_relative "tools/lib/sitecheck"
+require_relative "tools/lib/lint_checks"
+
+runner = SiteCheck::Runner.new("lint")
+L = SiteCheck::Lint
+runner.check("build", needs: %w[hugo]) { |r| L.build(r) }
+runner.check("html-validate", needs: %w[html-validate]) { |r| L.html_validate(r) }
+runner.check("links", needs: %w[lychee]) { |r| L.links(r) }
+runner.check("xml", needs: %w[xmllint]) { |r| L.xml(r) }
+runner.check("structure", needs: %w[gem:nokogiri]) { |r| L.structure(r) }
+runner.check("seo", needs: %w[gem:nokogiri]) { |r| L.seo(r) }
+runner.check("redirects") { |r| L.redirects(r) }
+runner.check("feeds", needs: %w[gem:nokogiri]) { |r| L.feeds(r) }
+runner.check("whitespace") { |r| L.whitespace(r) }
+runner.check("front-matter") { |r| L.front_matter(r) }
+runner.check("markdown", needs: %w[markdownlint-cli2]) { |r| L.markdown(r) }
+runner.check("spelling", needs: %w[codespell]) { |r| L.spelling(r) }
+exit runner.finish

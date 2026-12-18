@@ -9,7 +9,7 @@ Templates are under `hugo/layouts/`. Items about HTML structure ignore
 styling and content. After each change, run `./build` and commit the
 resulting changes to `public/` with it.
 
-The items below came from a review of the site's search engine
+Most of the items below came from a review of the site's search engine
 optimisation (SEO) on 2026-12-17. Each is a question to consider before
 anything is changed.
 
@@ -49,9 +49,11 @@ anything is changed.
    - Two descriptions run past what search results show (about 160
      characters): "Toxic Developers Destroy Productivity" (329) and
      "Your Dev Team Needs A Mission" (288). Several others are under 50
-     characters, short to persuade a searcher.
+     characters, short to persuade a searcher. `./lint` lists every
+     description outside 70–155 characters, and every title over 60, as
+     warnings.
    - `http://www.robinbb.com/` takes two redirects to reach
-     `https://robinbb.com/`, rather than one.
+     `https://robinbb.com/`, rather than one. `./check` allows this.
    - No `Strict-Transport-Security` (HSTS) header is sent.
 
 5. **Consider verifying the site with Google Search Console.**
@@ -59,6 +61,18 @@ anything is changed.
      Console, and Bing Webmaster Tools, show which pages are indexed,
      the queries that bring visitors, and any crawl errors, and accept
      the sitemap. Only Robin can verify the domain.
+
+6. **Remove the unused templates.**
+   - `./lint` reports 17 templates in `hugo/layouts/` that Hugo never
+     uses: `_default/index.html`, `_default/section.html`,
+     `_default/term.html`, `_default/terms.html`,
+     `partials/new-window-icon.html`, ten icons in `partials/svg/` for
+     networks the site does not link, and `LICENSE.md`.
+   - `LICENSE.md` is the Ananke theme's licence. It should stay in the
+     repository while templates derived from Ananke remain, but could
+     move out of `hugo/layouts/`.
+   - Check each template before removing it: an icon may be wanted if
+     the site comes to link another profile.
 
 ## Writings
 

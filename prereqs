@@ -1,0 +1,39 @@
+#!/usr/bin/env ruby
+# Checks that the tools used by ./build, ./lint and ./check are
+# available, and that the pre-push hook is enabled. A tool published on
+# npm counts as available when npx is, since the checks then run it
+# through npx. It only warns: a missing tool makes ./lint and ./check
+# skip the checks that need it.
+
+require_relative "tools/lib/sitecheck"
+
+missing = 0
+width = SiteCheck::PREREQS.map { |p| p[:name].size }.max
+SiteCheck::PREREQS.each do |p|
+  if SiteCheck.prereq_present?(p)
+    where = SiteCheck.prereq_location(p)
+    puts format("ok       %-#{width}s  %s", p[:name], where)
+  else
+    missing += 1
+    puts format("MISSING  %-#{width}s  %s, for %s", p[:name], p[:purpose],
+                p[:used_by])
+    hint = p[:install] ||
+           "install Node.js (https://nodejs.org/), whose npx runs #{p[:npm]}"
+    puts format("         %-#{width}s  %s", "", hint)
+  end
+end
+
+hooks = `git -C "#{SiteCheck::ROOT}" config --get core.hooksPath`.strip
+if hooks == ".githooks"
+  puts format("ok       %-#{width}s  .githooks/pre-push runs ./lint",
+              "pre-push")
+else
+  missing += 1
+  puts format("MISSING  %-#{width}s  the hook that runs ./lint before " \
+              "each push", "pre-push")
+  puts format("         %-#{width}s  enable: git config core.hooksPath " \
+              ".githooks", "")
+end
+
+puts "", missing.zero? ? "All prerequisites are present." :
+  "Warning: #{missing} #{missing == 1 ? "prerequisite is" : "prerequisites are"} missing (see README.md)."

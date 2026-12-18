@@ -1,0 +1,99 @@
+# Findings of ./lint and ./check that have been looked at and accepted.
+# They are still printed, marked "accepted", but do not fail the run.
+#
+# Each entry names the check and the rule (as the finding prints them)
+# and gives the reason. It may also give a path (a glob, matched against
+# the path that the finding prints) and a match (text, or a list of
+# texts, all of which must occur in the finding's message), to accept
+# less than every finding of the rule.
+# An entry that matches nothing is reported, so that it can be removed.
+#
+# Accept a finding only when it has been decided to leave it as it is.
+
+- check: html-validate
+  rule: require-sri
+  reason: >-
+    The stylesheet is served from the site's own origin, over HTTPS, so
+    an integrity hash would guard against nothing; its name already
+    carries a hash of its contents.
+
+- check: html-validate
+  rule: valid-id
+  path: public/talk-nbq-2016-oct-4/index.html
+  match: 5-different-testing-experiences
+  reason: >-
+    Hugo makes the ID from a heading that begins with a digit. HTML
+    allows such IDs; only CSS selectors would need to escape it.
+
+- check: html-validate
+  rule: long-title
+  path: public/blog/essential-leadership-techniques-in-wfh/index.html
+  reason: >-
+    The post's title is long, and has been kept as it is.
+
+- check: spelling
+  rule: fulfilment
+  reason: >-
+    The Canadian (and British) spelling, which the site uses.
+
+# Links to sites that refuse automated requests. Each answers a link
+# checker, and even headless Chrome, with a bot challenge rather than
+# the page, so no automated check can see whether the page is there.
+# Each entry matches the status code as well as the address, so that a
+# different failure, such as 404, still fails. Open these in a browser
+# from time to time.
+
+- check: external-links
+  rule: broken-link
+  match: ["https://www.linkedin.com/in/robinbb/", "999"]
+  reason: >-
+    LinkedIn answers automated requests with status 999.
+
+- check: external-links
+  rule: broken-link
+  match: ["https://doi.org/10.5465/256287", "403"]
+  reason: Cloudflare bot challenge (at journals.aom.org).
+
+- check: external-links
+  rule: broken-link
+  match: ["https://venturebeat.com/", "429"]
+  reason: Vercel bot challenge.
+
+- check: external-links
+  rule: broken-link
+  match: ["https://www.bizjournals.com/", "403"]
+  reason: Cloudflare bot challenge.
+
+- check: external-links
+  rule: broken-link
+  match: ["https://www.forbes.com/", "403"]
+  reason: Bot challenge.
+
+- check: external-links
+  rule: broken-link
+  match: ["https://www.inc.com/", "403"]
+  reason: Bot challenge.
+
+- check: external-links
+  rule: broken-link
+  match: ["https://www.investopedia.com/", "403"]
+  reason: Cloudflare bot challenge.
+
+- check: external-links
+  rule: broken-link
+  match: ["https://www.nytimes.com/", "403"]
+  reason: Bot challenge.
+
+# Syntax highlighting: some Monokai colours fall below WCAG AA contrast
+# against the code blocks' background. The colours are kept as Monokai
+# defines them, by Robin's decision.
+
+- check: pa11y
+  rule: color-contrast
+  match: "pre > code"
+  reason: The Monokai colours are kept as their designers intended.
+
+- check: pa11y
+  rule: WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail
+  match: "pre > code"
+  reason: The Monokai colours are kept as their designers intended.

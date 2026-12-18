@@ -23,6 +23,11 @@ hugo/               Hugo project root
 public/             Generated site (build output, committed)
 build               Shell script: runs Hugo
 watch               Shell script: runs the Hugo development server
+lint                Ruby script: checks the site offline
+check               Ruby script: runs ./lint, then the online checks
+prereqs             Ruby script: lists the tools the scripts need
+tools/              The checks' code, configuration and accepted findings
+.githooks/          The pre-push hook, which runs ./lint
 netlify.toml        Netlify settings, headers and hand-written redirects
 flake.nix           Nix flake development environment
 AGENTS.md           Instructions for coding agents
@@ -58,6 +63,91 @@ To add a CSS file, add it to the list in `baseof.html`.
 
 This runs `hugo server`, bound to all interfaces, with fast rendering
 disabled. Extra arguments are passed through to Hugo.
+
+## Checking
+
+```sh
+./lint               # offline, in seconds
+./check              # ./lint, then the checks that need the network
+./check --browser    # also pa11y and Lighthouse, in a headless browser
+```
+
+`./lint` checks the site without the network:
+
+- that `public/` matches a fresh build of the source, so that a source
+  change is not pushed without `./build`, and Hugo's warnings;
+- the HTML, with html-validate (`tools/html-validate.json`);
+- every link within the site, including fragments, with lychee;
+- that the feeds and the sitemap are well-formed, with xmllint;
+- the page structure, the titles, descriptions, canonical addresses,
+  robots tags, sitemap and structured data, the redirects, the feeds,
+  and the whitespace in the generated HTML, with Ruby checks;
+- the front matter, against the rules in `AGENTS.md`;
+- the Markdown's formatting, with markdownlint
+  (`tools/markdownlint.jsonc`);
+- spelling, with codespell.
+
+`./check` runs `./lint`, and then:
+
+- compares every file in `public/` with what robinbb.com serves. Right
+  after a push, Netlify may still be deploying: run it again a minute
+  later;
+- checks every link to another site, with lychee;
+- requests each redirect, the other forms of the site's address, and a
+  missing page, and checks the answers.
+
+With `--browser`, it also checks the accessibility of every page in the
+sitemap with pa11y-ci, and prints Lighthouse's scores for a few pages.
+Both run against the deployed site; only pa11y can fail the run.
+
+The checks print every finding, then a summary, and exit with status 1
+if any check fails. The code is in `tools/lib/`.
+
+### Accepted Findings
+
+A finding that has been looked at and is to be left as it is goes in
+`tools/accepted.yml`, with the reason. It is still printed, marked
+"accepted", but does not fail the run. An entry that no longer matches
+anything is reported, so that it can be removed.
+
+### Prerequisites
+
+The checks use these tools. `./prereqs` reports which are missing; a
+check whose tool is missing is skipped, with a warning.
+
+| Tool              | Used by             | Where to get it                                    |
+| ----------------- | ------------------- | -------------------------------------------------- |
+| Hugo              | `./build`, `./lint` | <https://gohugo.io/installation/>                  |
+| Ruby, Nokogiri    | all three           | `gem install nokogiri`                             |
+| html-validate     | `./lint`            | npx (see below)                                    |
+| lychee            | `./lint`, `./check` | <https://github.com/lycheeverse/lychee>            |
+| xmllint           | `./lint`            | libxml2, which most systems include                |
+| markdownlint-cli2 | `./lint`            | npx (see below)                                    |
+| codespell         | `./lint`            | `pip install codespell`                            |
+| pa11y-ci          | `./check --browser` | npx (see below)                                    |
+| Lighthouse        | `./check --browser` | npx (see below)                                    |
+| Chrome            | `./check --browser` | Google Chrome or Chromium                          |
+
+The tools published on npm need no installation. When one is not on
+`PATH` and `npx` is (it comes with Node.js), the scripts run it through
+`npx`, at the version pinned in `tools/lib/prereqs.rb`; npx keeps it in
+npm's cache. A copy on `PATH` takes precedence.
+
+The scripts run on Ruby 2.6 or later. pa11y-ci and Lighthouse drive the
+Chrome or Chromium at `$CHROME_PATH`, or else the first found on `PATH`
+or in the usual place on macOS or Windows.
+
+### Pre-push Hook
+
+`.githooks/pre-push` runs `./lint` before each push, since pushing
+deploys the site, and stops the push if it fails. Enable it once in each
+clone:
+
+```sh
+git config core.hooksPath .githooks
+```
+
+`git push --no-verify` skips it.
 
 ## Redirects
 

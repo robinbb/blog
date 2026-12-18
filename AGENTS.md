@@ -8,6 +8,17 @@ of the site, its layout and its build, read `README.md`.
 - Build the site with `./build`. Output goes to `public/`.
 - Preview it locally with `./watch`.
 
+## Checking
+
+- Run `./lint` before committing, and fix what it reports. Run `./check`
+  after a push, once Netlify has deployed. `README.md` describes both.
+- If a check's tool is missing, the check is skipped with a warning; say
+  so when reporting, rather than treating the run as clean.
+- Do not add an entry to `tools/accepted.yml` without Robin's agreement.
+  Each entry needs a reason, and should match as narrowly as it can.
+- When a check is wrong rather than the site, fix the check in
+  `tools/lib/`, and test it against a known fault.
+
 ## Development Workflow
 
 - This repository uses trunk-based development. Do not create branches;
