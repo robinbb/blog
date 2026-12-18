@@ -22,15 +22,15 @@
     <meta name="viewport" content="width=device-width,minimum-scale=1">
     {{- /*
       Indexing is the default, so only exclusions need a robots tag. The
-      tag index and the tag pages are for readers browsing the site: search
-      engines follow their links to the posts, but leave the pages
-      themselves out of search, where they would compete with the posts
-      (see also _default/sitemap.xml).
+      tag pages are for readers browsing the site: search engines follow
+      their links to the posts, but leave the pages themselves out of
+      search, where they would compete with the posts. The tag index
+      (/tags/) is indexed (see also _default/sitemap.xml).
     */}}
     {{- $production := or (eq (getenv "HUGO_ENV") "production") (eq .Site.Params.env "production") }}
     {{- if or (not $production) (eq .Params.sitemap_exclude true) }}
     <meta name="robots" content="noindex, nofollow">
-    {{- else if in (slice "taxonomy" "term") .Kind }}
+    {{- else if eq .Kind "term" }}
     <meta name="robots" content="noindex, follow">
     {{- end }}
     {{- /*

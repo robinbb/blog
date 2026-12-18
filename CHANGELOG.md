@@ -5,6 +5,25 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-18
 
+- **Linked every tag page to the tag index, and opened the tag index to
+  search engines.**
+  - Part of "Consider the rest of the internal links between pages":
+    no page linked to the tag index (`/tags/`). Each of the 36 tag
+    pages now ends with an "All tags" link to it
+    (`hugo/layouts/_default/term.html`).
+  - At Robin's choice, the tag index is now indexed and in the sitemap,
+    while the tag pages stay `noindex, follow` and out of the sitemap
+    (`_default/baseof.html`, `_default/sitemap.xml`). `./lint`'s robots
+    rule now applies to the tag pages only.
+  - Once indexed, the tag index fell under `./lint`'s SEO checks, which
+    warned that its description was too short. Robin approved a new
+    title, "Posts by Tag", and a description that names the main topics
+    (`hugo/content/tags/_index.md`). The "All tags" link keeps its text.
+  - Editing `_default/term.html` changed every tag page, which showed
+    that Hugo's report of it as unused is wrong. The to-do item "Remove
+    the unused templates" now says so, and how to test a template
+    before removing it.
+
 - **Excluded the Goodreads link from `./check`.**
   - After the push, `./check` passed everything but one link: Goodreads'
     page for Lencioni's "The Advantage", in "Employees Are More

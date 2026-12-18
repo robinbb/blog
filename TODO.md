@@ -18,13 +18,16 @@ anything is changed.
      the Contact page. Robin means to add Workouts (once republished)
      and Subscribe to it later, as entries in the "footer" menu in
      `hugo/config.toml`.
-   - The tag index is linked from no page. Since the tag pages are kept
-     out of search, this matters only to readers, who reach individual
-     tag pages from the tags under each post.
-   - Four posts are linked from no other post: "Our Tech Startup Was
-     Acquired" (`userevents-acquisition`), "Mission Defines Success",
-     "Code Is Not An Asset" and "What is Nix?". Links to them from
-     related posts would be editorial work, for Robin.
+   - Four posts are linked from the text of no other post, only from
+     the Blog's list, their tags and the feed: "Our Tech Startup Was
+     Acquired" (`userevents-acquisition`, linked also from the Interim
+     CTO page), "Mission Defines Success", "Code Is Not An Asset" and
+     "What is Nix?". Three are on the Blog's second and third pages.
+     Links to them from related posts would be editorial work, for
+     Robin. Candidates: "Install Nix on macOS Catalina" to "What is
+     Nix?"; "Your Dev Team Needs A Mission" and "Mission Defines
+     Success" to each other; the Results page to "Our Tech Startup Was
+     Acquired".
 
 2. **Consider the duplicate addresses without a trailing slash.**
    - `/blog/trust` and `/index.html`, for example, return their pages
@@ -63,11 +66,16 @@ anything is changed.
      the sitemap. Only Robin can verify the domain.
 
 6. **Remove the unused templates.**
-   - `./lint` reports 17 templates in `hugo/layouts/` that Hugo never
-     uses: `_default/index.html`, `_default/section.html`,
+   - `./lint` passes on Hugo's report of 17 templates in `hugo/layouts/`
+     that it never uses: `_default/index.html`, `_default/section.html`,
      `_default/term.html`, `_default/terms.html`,
      `partials/new-window-icon.html`, ten icons in `partials/svg/` for
      networks the site does not link, and `LICENSE.md`.
+   - The report is wrong at least for `_default/term.html`, which draws
+     every tag page: editing it on 2026-12-18 changed all 36 of them.
+     `_default/terms.html` appears to draw the tag index. Before
+     removing any template, edit it, rebuild, and see whether
+     `public/` changes.
    - `LICENSE.md` is the Ananke theme's licence. It should stay in the
      repository while templates derived from Ananke remain, but could
      move out of `hugo/layouts/`.

@@ -213,7 +213,8 @@ module SiteCheck
                   "canonical is #{canonical.inspect}, not #{base + url}")
         end
 
-        if url.start_with?("/tags/") && robots != "noindex, follow"
+        if url.start_with?("/tags/") && url != "/tags/" &&
+           robots != "noindex, follow"
           r.error(f, nil, "robots",
                   "tag page has robots #{robots.inspect}, not \"noindex, follow\"")
         end

@@ -1,6 +1,7 @@
 {{- /*
-  The page for one tag: the pages that have it. Its indentation continues
-  that of the <main> element in _default/baseof.html.
+  The page for one tag: the pages that have it, then a link to the tag
+  index. Its indentation continues that of the <main> element in
+  _default/baseof.html.
 */ -}}
 {{- define "main" -}}
 <div
@@ -30,5 +31,12 @@
             </li>
             {{- end }}
           </ul>
+          {{- with .Parent }}
+          <p
+           class="tc mt4 mb0"
+           ><a
+             href="{{ .RelPermalink }}"
+             >All tags</a></p>
+          {{- end }}
         </div>
 {{- end -}}
