@@ -61,10 +61,11 @@
     <link href="{{ $css.RelPermalink }}" rel="stylesheet">
     {{- block "favicon" . }}{{ partial "site-favicon.html" . }}{{ end }}
     {{- /*
-      The Blog's feed is the site's only feed. The Blog's own pages, its
-      posts and the home page advertise it.
+      The feed to advertise: a section's own (the Blog and the Dailies have
+      one), on the section's pages and on each of its posts; and the Blog's
+      on the home page. Other pages advertise none.
     */}}
-    {{- $feedPage := cond (or .IsHome (and .IsPage (eq .Section "blog"))) (.Site.GetPage "/blog") . }}
+    {{- $feedPage := cond .IsHome (.Site.GetPage "/blog") (cond .IsPage .CurrentSection .) }}
     {{- with $feedPage }}{{ with .OutputFormats.Get "RSS" }}
     <link href="{{ .RelPermalink }}" rel="alternate" type="application/rss+xml" title="{{ $feedPage.Params.rss_title | default $feedPage.Title }}">
     {{- end }}{{ end }}

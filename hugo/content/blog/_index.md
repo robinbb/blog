@@ -2,7 +2,7 @@
 title: "Robin Bate Boerop's Blog"
 description: >-
   On DevOps and the leadership of software teams.
-# The Blog is the only part of the site with an RSS feed.
+# The Blog has an RSS feed, as do the Dailies (content/daily/_index.md).
 outputs:
 - html
 - rss

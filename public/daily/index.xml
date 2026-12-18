@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Dailies of Robin Bate Boerop</title>
+    <link>https://robinbb.com/daily/</link>
+    <description>Short daily posts on improving software delivery pipelines: build systems, continuous integration and the DORA metrics.</description>
+    <language>en-US</language>
+    <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
+    <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://robinbb.com/daily/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A New Beginning</title>
+      <link>https://robinbb.com/daily/a-new-beginning/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <author>me@robinbb.com (Robin Bate Boerop)</author>
+      <guid>https://robinbb.com/daily/a-new-beginning/</guid>
+      <description>Software leaders need less help with leadership than with making working software, so my writing now turns to teaching how to make software better.</description>
+      <content:encoded>&lt;p&gt;I was wrong about what the software world needed.&lt;/p&gt;&#xA;&lt;p&gt;When I initiated a career change to become a software leadership consultant, my&#xA;belief was that software leaders needed help leading. I thought that those&#xA;leaders knew well how to make software, but that they did not know well how to&#xA;lead a team to do the same. I thought that they needed help with people skills,&#xA;with socially organizing their teams, with defining and communicating their&#xA;visions, or with creating psychological safety.&lt;/p&gt;&#xA;&lt;p&gt;I was wrong. This lack of leadership skill was not the problem getting in the&#xA;way of creating effective software teams.&lt;/p&gt;&#xA;&lt;p&gt;Time after time, team after team, company after company, engagement after&#xA;engagement, the same truth emerged: software leaders do not, in fact, know well&#xA;how to make software.&lt;/p&gt;&#xA;&lt;p&gt;The software world just isn&amp;rsquo;t very good at deploying working software.&lt;/p&gt;&#xA;&lt;p&gt;So, my task is simpler: teach the world how to better make software.&lt;/p&gt;&#xA;&lt;p&gt;My daily writings will now switch focus to that. Enjoy.&lt;/p&gt;&#xA;</content:encoded>
+    </item>
+  </channel>
+</rss>

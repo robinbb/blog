@@ -35,6 +35,10 @@ disableAliases = true
     pageRef = "/blog"
     weight = 10
   [[menu.footer]]
+    name = "Dailies"
+    pageRef = "/daily"
+    weight = 15
+  [[menu.footer]]
     name = "Contact"
     pageRef = "/contact"
     weight = 20

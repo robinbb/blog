@@ -3,6 +3,45 @@
 Completed items from `TODO.md`, newest first, with what changed and why.
 `AGENTS.md` explains how to manage this file.
 
+## 2026-12-18
+
+- **Published the first Daily, gave the Dailies a feed, linked them
+  from the footer, and unpublished the Workouts.**
+  - The Dailies and Workouts pages were empty (17 and 12 words; every
+    entry was a draft), yet indexable and in the sitemap, and the blog
+    post "A New Beginning" (2024) announced Dailies that did not exist.
+  - "A New Beginning" moved from the Blog to the Dailies, as the first
+    Daily (`hugo/content/daily/a-new-beginning.md`, at
+    `/daily/a-new-beginning/`). Its old address,
+    `/blog/a-new-daily-blog/`, redirects there permanently. The Daily
+    replaced an earlier draft of the same essay, which had typos and a
+    different ending; publishing both would have put nearly the same
+    text at two addresses.
+  - The Dailies' files were numbered (`0001.md` to `0008.md`), and so
+    were their addresses. They were renamed after their titles, so that
+    each address says what it holds, as the Blog's do. The two drafts
+    titled "Dev/CI Parity" became `dev-ci-parity.md` (the problem) and
+    `dev-ci-parity-tools.md` (the tools that help).
+  - At Robin's choice, its date changed from 2024-09-16 to 2026-12-17,
+    the day it became the first Daily. This departs knowingly from the
+    rule in `AGENTS.md` never to change a post's date: the post left
+    the Blog's feed, so its subscribers do not see it again, and it is
+    meant as the first item of the new feed.
+  - The Dailies have their own RSS feed, `/daily/index.xml` ("Dailies of
+    Robin Bate Boerop"), for a newsletter publisher to send by email. A
+    section that sets `rss_full_content` gets each item's full text in
+    the feed, as `content:encoded`, with its links and images made
+    absolute, since an email cannot resolve relative ones
+    (`hugo/layouts/_default/rss.xml`). The Blog's feed is unchanged
+    apart from losing the moved post.
+  - Each Daily is laid out as a blog post (a `cascade` of `type: blog`
+    in `hugo/content/daily/_index.md`), and has `BlogPosting`
+    structured data. The Dailies' pages and each Daily advertise the
+    Dailies' feed; the home page and the Blog's pages, the Blog's.
+  - The footer menu gained "Dailies", between Blog and Contact.
+  - The Workouts section is a draft until there are workouts to show,
+    so `/workout/` no longer exists.
+
 ## 2026-12-17
 
 - **Kept the tag pages out of search, and removed the keyword tags.**

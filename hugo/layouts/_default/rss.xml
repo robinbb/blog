@@ -1,10 +1,15 @@
 {{- /*
-  RSS feed. Only the Blog section has an RSS output (see the `outputs` in
-  content/blog/_index.md); the site's home page and other sections have
-  none.
+  RSS feed. Only the Blog and the Dailies have an RSS output (see the
+  `outputs` in their _index.md files); the site's home page and other
+  sections have none.
 
   RSS 2.0 gives an editor or author as an email address followed by the
   person's name in parentheses.
+
+  A section that sets `rss_full_content` (the Dailies, whose feed a
+  newsletter publisher sends by email) also gives each item's full text,
+  as content:encoded, with its links and images made absolute, since an
+  email has no address against which to resolve relative ones.
 */ -}}
 {{- $pages := .RegularPages }}
 {{- $limit := .Site.Config.Services.RSS.Limit }}
@@ -17,7 +22,8 @@
   {{- with $.Site.Params.author }}{{ $author = printf "%s (%s)" $author . }}{{ end }}
 {{- end }}
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+{{- $fullContent := eq .Params.rss_full_content true }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"{{ if $fullContent }} xmlns:content="http://purl.org/rss/1.0/modules/content/"{{ end }}>
   <channel>
     <title>{{ .Params.rss_title | default .Title }}</title>
     <link>{{ .Permalink }}</link>
@@ -48,6 +54,10 @@
       {{- end }}
       <guid>{{ .Permalink }}</guid>
       <description>{{ .Description }}</description>
+      {{- if $fullContent }}
+      {{- $html := replaceRE `(href|src)="/([^/])` (printf `$1="%s$2` site.Home.Permalink) .Content }}
+      <content:encoded>{{ $html | transform.XMLEscape | safeHTML }}</content:encoded>
+      {{- end }}
     </item>
     {{- end }}
     {{- end }}

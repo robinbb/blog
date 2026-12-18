@@ -7,8 +7,9 @@
     links to the author's profiles elsewhere (the same site params that
     the footer's social links use). Search engines use these to connect
     the site and the profiles to one person.
-  - Each blog post is a BlogPosting, whose author refers to that Person
-    by its @id, so that every post is credited to the same person.
+  - Each blog post and Daily (laid out as a blog post) is a
+    BlogPosting, whose author refers to that Person by its @id, so that
+    every post is credited to the same person.
 */ -}}
 {{- $personID := printf "%s#person" site.Home.Permalink }}
 {{- $author := dict "@type" "Person" "@id" $personID "name" site.Params.author "url" site.Home.Permalink }}
@@ -41,7 +42,7 @@
       )
     )
   }}
-{{- else if and .IsPage (eq .Section "blog") }}
+{{- else if and .IsPage (eq .Type "blog") }}
   {{- $image := partial "func/GetFeaturedImage.html" . | default (index site.Params.images 0) }}
   {{- $data = dict
     "@context" "https://schema.org"

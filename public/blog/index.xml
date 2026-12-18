@@ -7,16 +7,8 @@
     <language>en-US</language>
     <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
     <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
-    <lastBuildDate>Mon, 16 Sep 2024 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2020 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://robinbb.com/blog/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>A New Beginning</title>
-      <link>https://robinbb.com/blog/a-new-daily-blog/</link>
-      <pubDate>Mon, 16 Sep 2024 00:00:00 +0000</pubDate>
-      <author>me@robinbb.com (Robin Bate Boerop)</author>
-      <guid>https://robinbb.com/blog/a-new-daily-blog/</guid>
-      <description>Software leaders need less help with leadership than with making working software, so my writing now turns to teaching how to make software better.</description>
-    </item>
     <item>
       <title>Mission Defines Success</title>
       <link>https://robinbb.com/blog/mission-defines-success/</link>
