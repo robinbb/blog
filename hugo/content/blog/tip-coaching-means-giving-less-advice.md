@@ -11,7 +11,6 @@ tags:
 - 1-on-1s
 ---
 
-
 Coaching well means giving less advice.
 
 If you lead a software team, then you probably deliver coaching for improving
@@ -24,8 +23,8 @@ This is because we human beings have a limited capacity for change.
 
 <!--more-->
 
-If you give more than 3 pieces of advice, you risk seeing a lack of progress on
-all of the behaviours, or worse.
+If you give more than 3 pieces of advice, you risk seeing a lack of progress
+on all of the behaviours, or worse.
 
 I have seen managers, leaders, and coaches bombard their team members with
 criticism. I have made this mistake myself and learned from 2 decades of

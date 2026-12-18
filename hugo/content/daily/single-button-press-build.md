@@ -19,5 +19,5 @@ should clearly say so, and give instructions on how to rectify the problem.
 Better yet, the 'build' program should rectify the problem itself, such as by
 downloading the required dependencies.
 
-This "single button press build" is difficult to achieve, but a worthy goal to
-strive for.
+This "single button press build" is difficult to achieve, but a worthy goal
+to strive for.

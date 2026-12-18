@@ -10,7 +10,6 @@ message is being understood. Online, that is not so, or less so. Stop
 frequently in communications to determine if your message is being heard and
 understood.
 
-
 Challenges unrelated to remote work in the work-from-home era:
 
 - Changing markets.

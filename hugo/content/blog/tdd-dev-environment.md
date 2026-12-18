@@ -59,7 +59,8 @@ Since we are creating a test for a development environment, we want a test that
 passes only when the correct prerequisite programs are installed.
 
 I want to use [Hugo](https://gohugo.io) in the development environment. When
-correctly configured, `hugo version` should return success. The new `.envrc` file is:
+correctly configured, `hugo version` should return success. The new `.envrc`
+file is:
 
 ```shell
 # .envrc
@@ -82,7 +83,8 @@ So, `hugo` is not installed (or not on my `PATH`).
 
 Here is the part of the test driven development where we make the test go green.
 
-I am going to use Nix to satisfy the dependencies. I create a `default.nix` file in the root of the repo:
+I am going to use Nix to satisfy the dependencies. I create a `default.nix`
+file in the root of the repo:
 
 ```nix
 { pkgs ? import <nixpkgs> {}
@@ -96,7 +98,8 @@ pkgs.mkShell {
 ```
 
 Then, I add a `use nix` line to `.envrc`. This is taking advantage of a
-direnv-supplied Bash function that knows what to do with a `default.nix` file. The new `.envrc` is:
+direnv-supplied Bash function that knows what to do with a `default.nix`
+file. The new `.envrc` is:
 
 ```shell
 # .envrc
@@ -123,9 +126,10 @@ direnv: export +AR +AS +CC +CONFIG_SHELL +CXX +HOST_PATH +IN_NIX_SHELL +LD +NIX_
 Seeing this at the prompt may be worrisome to developers, so I would like to
 quiet the message from `hugo version`. I also would like to ensure that the
 version ("v0.64.0") is the correct one. I can achieve both of these with
-`grep`. 
+`grep`.
 
-The final `.envrc`, that both produces the dev environment and tests the dev environment, is:
+The final `.envrc`, that both produces the dev environment and tests the dev
+environment, is:
 
 ```shell
 # .envrc

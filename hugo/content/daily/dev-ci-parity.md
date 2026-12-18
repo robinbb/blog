@@ -21,13 +21,13 @@ problems - even small differences.
 - The developers can't successfully run a build. Or the tests fail on their
   machine when they pass on the CI machine. Or vice versa.
 
-Each time this happens, valuable development time is lost trying to explain the
-discrepancies.
+Each time this happens, valuable development time is lost trying to explain
+the discrepancies.
 
-The solution is to morph the developer build/test method to be more like the CI
-build/test method, and to morph the CI build/test method to be more like the
-developer build/test method, until each is as similar to the other as possible.
-Do this aggressively. Once parity is reached, maintain it.
+The solution is to morph the developer build/test method to be more like the
+CI build/test method, and to morph the CI build/test method to be more like
+the developer build/test method, until each is as similar to the other as
+possible. Do this aggressively. Once parity is reached, maintain it.
 
 This way, dev/CI parity problems will not chip away at your team's productivity.
 Most harmed by lack of dev/CI parity is the change lead time. (The other DORA

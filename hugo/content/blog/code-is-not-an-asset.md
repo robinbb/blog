@@ -11,17 +11,17 @@ tags:
 - decision-making
 ---
 
-Your software source code is not the asset that you might think it is. It is a
-liability. More code means more liability. Are you making the right trade-offs?
+Your software source code is not the asset that you might think it is. It is
+a liability. More code means more liability. Are you making the right
+trade-offs?
 
 Let me explain what I mean by “code is a liability”.
 
 <!--more-->
 
-In what follows, I use the term “tests” to refer to automated test software. I
-use the term “code” to refer to software source that implements features but
-that is not “tests”. In other words, “code” is non-test software.
-
+In what follows, I use the term “tests” to refer to automated test software.
+I use the term “code” to refer to software source that implements features
+but that is not “tests”. In other words, “code” is non-test software.
 
 ## Technical Debt
 
@@ -39,12 +39,11 @@ was debt-free (and bug-free) when the software operated in one context becomes
 debt-ridden (and buggy) when the software operates in a new context. (Example:
 Y2K bugs.)
 
-Context and opinion give code technical debt. So, any unit of code can become
-debt. The best way to model code as a financial construct is to consider it all
-debt.
+Context and opinion give code technical debt. So, any unit of code can
+become debt. The best way to model code as a financial construct is to
+consider it all debt.
 
 But, “tech debt” is not really debt.
-
 
 ## Liabilities
 
@@ -61,11 +60,11 @@ possibility that products or services that your company has already sold (with
 a warranty) are returned for repair or refund.
 
 In accounting, liabilities are classified into “current” (short-term),
-“non-current” (long term), and “contingent”.
-A [contingent liability](https://www.investopedia.com/terms/c/contingentliability.asp)
-is a liability that may or may not arise, depending on a certain event. An
-example of a contingent liability is a pending lawsuit against your company for
-$1M.
+“non-current” (long term), and “contingent”. A [contingent
+liability](https://www.investopedia.com/terms/c/contingentliability.asp) is
+a liability that may or may not arise, depending on a certain event. An
+example of a contingent liability is a pending lawsuit against your company
+for $1M.
 
 If you understand software development, then you know that without tests that
 check your code for the presence of desirable features, the desirable features
@@ -73,7 +72,6 @@ may be absent. That is, code breaks. Bugs happen, and when they do, you must
 pay the expense of fixing them.
 
 So, code is a contingent liability.
-
 
 ## Tech Debt Is Really Unhedged Call Options
 
@@ -84,7 +82,6 @@ is a misnomer - it is actually an unhedged call option, a kind of contingent
 liability that must be paid at an unknown time at an unbounded cost. This is
 explained by
 [blogger Steve Freeman](https://web.archive.org/web/20200930041637/https://www.higherorderlogic.com/2010/07/23/bad-code-isnt-technical-debt-its-an-unhedged-call-option/).
-
 
 ## Conclusion
 

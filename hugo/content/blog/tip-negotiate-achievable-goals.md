@@ -14,7 +14,6 @@ tags:
 As the leader, it is your job to make sure that your software team's goals are
 achievable.
 
-
 <!--more-->
 
 The goals ought to result from a negotiaton with the software team.

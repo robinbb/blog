@@ -12,9 +12,9 @@ But, I can't do it all. So, I choose to focus on where there is the most
 opportunity for value: the software deployment pipeline.
 
 We know from the DevOps Research and Assessment program
-([DORA](https://dora.dev/guides/dora-metrics-four-keys/)) that there are only 4
-proven reliable predictors of organizational performance for software teams.
-They are:
+([DORA](https://dora.dev/guides/dora-metrics-four-keys/)) that there are
+only 4 proven reliable predictors of organizational performance for software
+teams. They are:
 
 1. Change lead time.
 2. Deployment frequency.

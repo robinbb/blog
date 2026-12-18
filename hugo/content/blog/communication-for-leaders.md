@@ -12,4 +12,4 @@ Communication requires intentional action by leaders.
 
 Five tips to keep communication simple:
 
-1. 
+1.

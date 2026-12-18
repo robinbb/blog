@@ -11,10 +11,9 @@ tags:
 - leadership
 ---
 
-
-The purpose of a software team is to complete a mission. If you are a software
-team leader, your success is defined by the accomplishment of that mission; you
-must own the result 100%.
+The purpose of a software team is to complete a mission. If you are a
+software team leader, your success is defined by the accomplishment of that
+mission; you must own the result 100%.
 
 <!--more-->
 
@@ -29,9 +28,10 @@ responsibility of only their team members and not of themselves.
 Those are bad leaders.
 
 This way of thinking and leading does not work. It results in lack of
-commitment to the mission results. It results in blaming, which is the opposite
-of taking responsibility. It results in team members trying to lead outside of
-their sphere of influence in an attempt to fill a leadership vacuum.
+commitment to the mission results. It results in blaming, which is the
+opposite of taking responsibility. It results in team members trying to lead
+outside of their sphere of influence in an attempt to fill a leadership
+vacuum.
 
 Mission responsibility is not shared with your team.
 
@@ -61,11 +61,11 @@ sub-missions and split your team into sub-teams, and then delegate.
 Don’t know how to accomplish the mission? You probably have a leader of your
 own. They have a mission, too. Seek help from them.
 
-As a leader, the worst thing you can do is to fail at your mission and then to
-blame your team.
+As a leader, the worst thing you can do is to fail at your mission and then
+to blame your team.
 
 Accepting full responsibility for the team’s mission --- owning it --- will
-guide you to take the right actions. It is difficult to fault any leader who in
-good faith acted to accomplish their mission.
+guide you to take the right actions. It is difficult to fault any leader who
+in good faith acted to accomplish their mission.
 
 Own your results. Accept responsibility for mission success.

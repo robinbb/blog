@@ -6,9 +6,7 @@ draft: false
 type: page
 ---
 
-
 Tuesday, 4 October 2016
-
 
 ## Software Testing Env
 
@@ -19,7 +17,6 @@ Tuesday, 4 October 2016
 - What problems are exhibited by that
   process?
 
-
 ## 5 different testing experiences
 
 1. University coding project
@@ -27,7 +24,6 @@ Tuesday, 4 October 2016
 3. Enterprise software consulting project (2)
 4. Prominent open source software (Mozilla)
 5. Database software (IBM)
-
 
 ## Career Tips
 

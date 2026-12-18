@@ -11,7 +11,6 @@ tags:
 - engagement
 ---
 
-
 New leaders of tech startups need to understand that engaged employees are the
 best foundation for building a successful business.
 
@@ -44,7 +43,6 @@ their well-being is prioritized; they need to feel like they are being trusted
 to work remotely; they need to feel that concerns about work situations are
 being heard.
 
-
 ## More Important Than Your Customers
 
 How is it, do you think, that your customers become satisfied, if not by your
@@ -65,9 +63,8 @@ does not think that you pushed hard enough to make him safe?
 It is primarily your employees that satisfy the customer, not some other aspect
 of your business.
 
-So, to satisfy customers, you must satisfy employees. Employees come first, not
-the customers!
-
+So, to satisfy customers, you must satisfy employees. Employees come first,
+not the customers!
 
 ## More Important Than Your Investors
 
@@ -75,8 +72,8 @@ Having a strong, engaged team is more important than your relationship with
 your investors.
 
 Investors aren't the lifeline to funds that you think they are - not your
-particular investors, anyway.  Investors invest based on the reasonableness of
-the investment opportunity. If you make it reasonable to invest in your
+particular investors, anyway. Investors invest based on the reasonableness
+of the investment opportunity. If you make it reasonable to invest in your
 company, you will be able to find investors. So, if you have problems with
 particular investors, you can always find more.
 
@@ -91,20 +88,18 @@ not to invest, but in a way that results in a stronger, more engaged team.
 Since your team is strong, you can always find more investors.
 
 Consider the worst-case scenario of a disengaged team, quite possible in the
-fast-paced world of tech startups: your team leaves you.  If your investors are
-satisfied that you met their demands, they still won't invest because you have
-no team; then you have nothing.
+fast-paced world of tech startups: your team leaves you. If your investors
+are satisfied that you met their demands, they still won't invest because
+you have no team; then you have nothing.
 
 Of course, you should always try to satisfy your investors; but, you must
 prioritize correctly.  Strong, engaged teams are more important than satisfied
 investors, when push comes to shove.
 
-
 ## Priorities
 
 Employee engagement is more important than your customers, and more important
 than your investors, now more than ever. Make decisions accordingly.
-
 
 ## Further Reading
 

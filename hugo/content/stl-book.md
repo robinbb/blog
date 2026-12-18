@@ -10,6 +10,6 @@ type: page
 
 By [Robin Bate Boerop](/).
 
-This is the title of my
-[forthcoming book](https://leanpub.com/softwareteamleadership) that teaches how
-to make winning software teams by providing hands-on engineering leadership.
+This is the title of my [forthcoming
+book](https://leanpub.com/softwareteamleadership) that teaches how to make
+winning software teams by providing hands-on engineering leadership.

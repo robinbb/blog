@@ -11,7 +11,6 @@ tags:
 - leadership
 ---
 
-
 If you lead a software team, and a team member has a problem, you may be
 tempted to solve it. Maybe you shouldn’t.
 
@@ -22,14 +21,14 @@ This is an opportunity for more than a solved problem.
 Your analytical self wants to solve problems. Instead of simply providing a
 solution, see the problem as an opportunity to improve your empathetic self.
 
-The team member with the problem wants to be heard and understood. So, hear and
-understand them. Then, invest in them by coaching on a process for solving the
-problem.
+The team member with the problem wants to be heard and understood. So, hear
+and understand them. Then, invest in them by coaching on a process for
+solving the problem.
 
 Instead of giving them a fish, teach them to fish.
 
-This is a display of empathy, which will inspire trust. It is an investment in
-the team member’s development.
+This is a display of empathy, which will inspire trust. It is an investment
+in the team member’s development.
 
 This way, the problem gets solved and you get more from the resolution. The
 benefits are: You exercise your ability to empathize.  You inspire trust and

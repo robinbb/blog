@@ -20,8 +20,7 @@ type: page
   Developer User Group, 16 January 2013.
   [<a href="/slides/robinbb-FDUG-2013-Jan.html">slides of the January 2013 talk</a>,
   [repo](https://github.com/robinbb/FDUG-Talk-Jan-2013)]
-- "Parallel and Functional Programming" for Fredericton Developer User Group,
-  22 February 2012.
-  [<a href="/slides/robinbb-FDUG-2012-Feb.html">slides of the February 2012 talk</a>,
-  [repo](https://github.com/robinbb/FDUG-Talk-Feb-2012)]
-
+- "Parallel and Functional Programming" for Fredericton Developer User
+  Group, 22 February 2012. [<a
+  href="/slides/robinbb-FDUG-2012-Feb.html">slides of the February 2012
+  talk</a>, [repo](https://github.com/robinbb/FDUG-Talk-Feb-2012)]

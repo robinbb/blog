@@ -14,7 +14,7 @@ It is important for members of your software team to be *engaged*.
 - Working to engage employees inspires the trust that is required to lead.
 
 <!--more-->
- 
+
 ## Team Performance
 
 In 2016, in an exploration of the prediction of team success, Gallup performed
@@ -38,7 +38,6 @@ Note that engagement is an aspect of leadership that is well studied.  [Gallup
 studied 1.8 million employees][2] since 1997 to deduce the precise relationship
 between engagement and results.
 
-
 ## Trust and Team Leadership
 
 To lead is to socially influence. Developing social influence requires being
@@ -56,7 +55,6 @@ Addressing employee engagement shows empathy, which builds the trust that is
 required to lead.
 
 That is why leaders should care about employee engagement.
-
 
 ## Learn More
 

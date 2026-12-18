@@ -10,7 +10,6 @@ tags:
 - psychological safety
 ---
 
-
 When team members feel safe to take risks and to exhibit vulnerability, team
 performance improves. When that safety is absent, team members hold back ideas
 and team performance is impeded. Leaders can increase team effectiveness by
@@ -48,7 +47,6 @@ important](https://rework.withgoogle.com/guides/understanding-team-effectiveness
 Entire books have been written on the subject of psychological safety; I agree
 with [this choice of the best 3](http://cavemaninasuit.com/best-books-psychological-safety/).
 
-
 ## Learn More
 
 - Video: [Building a psychologically safe workplace](https://www.youtube.com/watch?v=LhoLuui9gX8)
@@ -62,4 +60,3 @@ with [this choice of the best 3](http://cavemaninasuit.com/best-books-psychologi
 - [Psychological Conditions of Personal Engagement and Disengagement at Work](https://doi.org/10.5465/256287)
   by William A. Kahn, Academy of Management.
 - [The Best Books about Psychological Safety](http://cavemaninasuit.com/best-books-psychological-safety/).
-

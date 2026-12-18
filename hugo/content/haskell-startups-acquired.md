@@ -14,6 +14,4 @@ Lede.
 
 <!--more-->
 
-
 - https://devblog.bu.mp/post/40786229350/haskell-at-bump
-

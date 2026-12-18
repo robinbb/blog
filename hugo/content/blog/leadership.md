@@ -10,7 +10,6 @@ tags:
 - primer
 ---
 
-
 Leadership is the practice of social influence, required to make change in an
 organization.
 
@@ -19,13 +18,11 @@ team.
 
 <!--more-->
 
-
 ## What is Leadership?
 
 Leadership is the practice of social influence. The function of leadership is
 to produce change. The skills of leadership are those required to attain the
 influence sufficient to produce that change.
-
 
 ### What Leadership Is Not
 
@@ -36,7 +33,6 @@ necessarily a leader.
 
 Leadership is not defined by the possession of any certain personal attributes.
 No specific personality characteristics are required to lead.
-
 
 ### Leadership versus Management
 
@@ -54,18 +50,16 @@ Leadership aligns people.
 Management controls and problem-solves.
 Leadership motivates and inspires.
 
-
 ## The Purpose of Leadership
 
-The purpose of leadership is to effect positive change.  It is for creating a
+The purpose of leadership is to effect positive change. It is for creating a
 great mission, for aligning to that mission, and for inspiring to accomplish
-the mission.  It is for improving team effectiveness.
+the mission. It is for improving team effectiveness.
 
 (Aside: One way to measure team effectiveness is to use team
 [engagement](/blog/engagement-for-software-teams/)
 as a proxy. Engaged teams are 4 times more likely to be successful than
 disengaged ones.)
-
 
 ## The Skills of Leadership
 
@@ -75,7 +69,6 @@ they must have emotional intelligence.
 Leaders must must have the ability to acquire and analyze information required
 for constructing a vision. They must have imagination for creating the vision.
 They must have the ability to communicate the vision.
-
 
 ## Leadership Activities
 
@@ -91,12 +84,10 @@ We can deduce from the above what leaders do. They:
 - Build the influence required to lead
 - Make change in other ways
 
-
 ## More Primers Related to Leadership
 
 - [On Trust](/blog/trust/)
 - [Employee Engagement](/blog/engagement-for-software-teams/)
-
 
 ## Further Reading
 

@@ -24,10 +24,11 @@ in the work-from-home era. This article identifies the new essential
 techniques.
 
 This is the blog post to accompany the Skills Matter talk of 13 August 2020,
-["Essential Techniques for Leading Software Teams in the Work From Home Era"](https://web.archive.org/web/20220813052005/https://skillsmatter.com/skillscasts/14842-essential-techniques-for-leading-software-teams-in-the-work-from-home-era) (archived copy).
+["Essential Techniques for Leading Software Teams in the Work From Home
+Era"](https://web.archive.org/web/20220813052005/https://skillsmatter.com/skillscasts/14842-essential-techniques-for-leading-software-teams-in-the-work-from-home-era)
+(archived copy).
 
 <!--more-->
-
 
 Leadership is the practice of social influence. Anyone can lead; team
 leadership is not restricted to the nominated leaders. This article is for
@@ -47,20 +48,18 @@ This is not an article about how to better use Slack and Zoom. It is about
 techniques without which your leadership efforts will fall flat when working
 remotely.
 
-The [slides for this talk](/slides/robinbb-skills-matter-2020-08-13.pdf) are available as a PDF.
-
+The [slides for this talk](/slides/robinbb-skills-matter-2020-08-13.pdf) are
+available as a PDF.
 
 ## Context, Part 1: Work-From-Home Needs
 
 Please see the separate blog post on
 [work-from-home essentials](/blog/wfh-essentials-cheat-sheet).
 
-
 ## Context, Part 2: Leadership
 
 Please see the separate blog post on
 [leadership](/blog/leadership).
-
 
 ## Essential Techniques for Leading Remote Teams
 
@@ -92,7 +91,6 @@ environment.
 6. Revisit how you build trust.
 7. Reach outside the company.
 
-
 ### Recognize What Was Previously Communicated With Body Language
 
 It is very easy to be oblivious to what is being communicated with body
@@ -109,7 +107,6 @@ These are all communication signals which you will now not get in a WFH
 environment. You must be conscious of this and compensate by being more
 explicit about thoughts and feelings when communicating.
 
-
 ### Document The Vision
 
 Leaders maintain the vision.  Is your company vision documented? Where is it?
@@ -117,7 +114,6 @@ Is your project's vision documented? Where can team members read that?
 
 While there may be a vision, when working from home it is easier to lose track
 of it. Make it front-and-center for your team members.
-
 
 ### Use ROWE
 
@@ -137,7 +133,6 @@ Results-oriented work environments (ROWEs) are described in the book
 
 [work-sucks]: https://www.amazon.com/Why-Work-Sucks-How-Fix/dp/1591842921
 
-
 ### Over-Communicate
 
 Don't be afraid of repeating communications that assist with your leadership.
@@ -148,8 +143,7 @@ Use more messages and more words to replace communications that were previously
 accomplished with body language. This will seem to make communications more
 wordy, more laborious, and more time consuming. Allow for this.
 
-Over-communicate. Repeat important messages often. 
-
+Over-communicate. Repeat important messages often.
 
 ### Demonstrate Exemplary Remote Tool Use
 
@@ -164,9 +158,8 @@ office. They can spark new ideas, and are good for our health.  (Schmooze or
 lose.)
 
 Also, recognize that the current pandemic (as I write this in 2020) is not
-"normal" remote work. Stress from non-work situation is much greater during the
-pandemic. Employers can help by minimizing stressors from work.
-
+"normal" remote work. Stress from non-work situation is much greater during
+the pandemic. Employers can help by minimizing stressors from work.
 
 ### Watch For Work-From-Home Habit Problems
 
@@ -184,12 +177,11 @@ meetings (for example, weekly "happy hours").
 Lack of body language cues means that you must ask about these things directly,
 and discuss. Be careful not to pry.
 
-
 ### Revisit How You Build Trust
 
 Consider how you build trust with empathy. Ask "have my behaviours been
-consistent with someone who is empathetic with the other?" "What have I done to
-display this?" "Have I listened?" "Can others see that I have listened?"
+consistent with someone who is empathetic with the other?" "What have I done
+to display this?" "Have I listened?" "Can others see that I have listened?"
 
 Consider how you build trust with logic. Ask "have I communicated my reasoning
 sufficiently well?" "Is it rigorous?" "What have I done to display this
@@ -200,7 +192,6 @@ Consider how you build trust with authenticity? Ask "have I been true to myself
 and my ideas?" "Have I been authentic and congruent in my interactions?" "How
 is this authenticity made visible in the WFH context?"
 
-
 ### Reach Outside the Company
 
 Take the opportunity to reach outside your organization for help. Now that
@@ -209,7 +200,6 @@ much easier for remote consultants to integrate with now-remote employees. This
 is an opportunity for up-skilling your team with short term consulting
 engagements. Reconsider whether that internal job, which will take months to
 hire for, can be partially filled by a consultant.
-
 
 ## Further Reading
 

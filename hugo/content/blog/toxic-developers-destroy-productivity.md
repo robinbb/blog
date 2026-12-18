@@ -15,7 +15,6 @@ tags:
 - productivity
 ---
 
-
 If you are the leader of a software team, then you have heard of the legendary
 10x developer - the superstar worker. To improve your team's productivity,
 learn this: replacing an average worker with a superstar worker is not nearly
@@ -24,9 +23,10 @@ destroy productivity.
 
 <!--more-->
 
-[The science](https://www.hbs.edu/faculty/Publication%20Files/16-057_d45c0b4f-fa19-49de-8f1b-4b12fe054fea.pdf)
-is in on the effect of toxic workers. Avoiding a toxic worker (or converting a
-toxic worker to an average worker) enhances performance to a much greater
+[The
+science](https://www.hbs.edu/ris/Publication%20Files/16-057_d45c0b4f-fa19-49de-8f1b-4b12fe054fea.pdf)
+is in on the effect of toxic workers. Avoiding a toxic worker (or converting
+a toxic worker to an average worker) enhances performance to a much greater
 extent than replacing an average worker with a superstar worker.
 
 This is because the toxic worker significantly reduces the productivity and
@@ -47,7 +47,11 @@ promptly.
 
 ## Learn More
 
-  - [Harvard Research Proves Toxic Employees Destroy Your Culture and Your Bottom Line](https://www.inc.com/marissa-levin/harvard-research-proves-toxic-employees-destroy-your-culture-your-bottom-line.html)
-  - [Hazard Warning: The Unacceptable Cost of Toxic Workers](https://hbswk.hbs.edu/item/hazard-warning-the-unacceptable-cost-of-toxic-workers)
-  - [Toxic Workers](https://www.hbs.edu/faculty/Publication%20Files/16-057_d45c0b4f-fa19-49de-8f1b-4b12fe054fea.pdf)
-    by Michael Housman and Dylan Minor, Harvard Business School Working Paper 16-057.
+  - [Harvard Research Proves Toxic Employees Destroy Your Culture and Your
+    Bottom
+    Line](https://www.inc.com/marissa-levin/harvard-research-proves-toxic-employees-destroy-your-culture-your-bottom-line.html)
+  - [Hazard Warning: The Unacceptable Cost of Toxic Workers](https://www.library.hbs.edu/working-knowledge/hazard-warning-the-unacceptable-cost-of-toxic-workers)
+  - [Toxic
+    Workers](https://www.hbs.edu/ris/Publication%20Files/16-057_d45c0b4f-fa19-49de-8f1b-4b12fe054fea.pdf)
+    by Michael Housman and Dylan Minor, Harvard Business School Working
+    Paper 16-057.

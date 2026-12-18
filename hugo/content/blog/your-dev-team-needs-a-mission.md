@@ -12,25 +12,23 @@ tags:
 - mission
 ---
 
-
 Teams exist to complete a mission. If you are a software team leader, you must
 ensure that the team’s mission is well defined and clearly communicated.
 Without a clear mission, your team’s ability to make decisions is grossly
 impeded, as is your ability to set goals and measure progress.
 
-Yet, I have encountered many software shops in which the mission is unclear or
-absent. Failing to clearly communicate a mission is a leadership mistake of the
-highest order.
+Yet, I have encountered many software shops in which the mission is unclear
+or absent. Failing to clearly communicate a mission is a leadership mistake
+of the highest order.
 
 <!--more-->
 
-Surprisingly, some teams are formed without thought for their missions. I have
-been placed in management and leadership positions on teams where there was no
-clear mission. I surmise that the senior leaders placing me on those teams
-thought that the team name (e.g., “the computing infrastructure team” or “the
-data engineering team”), along with the business context, was somehow
-sufficient to act as a guide for strategic decisions. It was not.
-
+Surprisingly, some teams are formed without thought for their missions. I
+have been placed in management and leadership positions on teams where there
+was no clear mission. I surmise that the senior leaders placing me on those
+teams thought that the team name (e.g., “the computing infrastructure team”
+or “the data engineering team”), along with the business context, was
+somehow sufficient to act as a guide for strategic decisions. It was not.
 
 ## Example Decision
 
@@ -45,14 +43,14 @@ you continue to expend serious budget on the continued development of your
 company’s new software product, elongating the timeframe for sales? The right
 answer can only come from a clarified team mission.
 
-If your team’s mission is to develop a software product to compete with that of
-the already-existing product, regardless of timeline, then you should continue
-with development. If your team’s mission is to solve your customers’ problems
-expeditiously and to make sales as soon as possible, then you should grow your
-team’s expertise in the competing company’s product.
+If your team’s mission is to develop a software product to compete with that
+of the already-existing product, regardless of timeline, then you should
+continue with development. If your team’s mission is to solve your
+customers’ problems expeditiously and to make sales as soon as possible,
+then you should grow your team’s expertise in the competing company’s
+product.
 
 These are drastically different courses of action.
-
 
 ## Define Your Team’s Mission
 

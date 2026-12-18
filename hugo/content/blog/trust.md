@@ -17,7 +17,6 @@ This is a primer on the concept of trust for software teams.
 
 <!--more-->
 
-
 Trust is the currency of influence. Social influence is the defining practice
 of [leadership](/blog/leadership/). Leaders need trust to have influence and
 inspire action.
@@ -48,7 +47,6 @@ To build and maintain trust with another, ask yourself:
 2. Have I communicated my reasoning sufficiently well? Is it rigorous?
 3. Have I been true to myself and my ideas; have I been authentic and congruent
    in my interactions?
-
 
 ## Learn More
 

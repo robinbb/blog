@@ -30,7 +30,7 @@ The 5 levels of leadership are:
    personally. Must empower others.
 
 5. Pinnacle Level.
-   Followers 
+   Followers
 
 ## References
 

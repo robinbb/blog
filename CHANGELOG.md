@@ -5,6 +5,28 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-18
 
+- **Reformatted the Markdown, and fixed the typos and dead links that
+  the new checks found.**
+  - 35 content files were brought into line with
+    `tools/markdownlint.jsonc`: paragraphs with lines over 76 columns
+    were rewrapped, runs of blank lines collapsed, stray single trailing
+    spaces removed, and a blank line put before each list that followed
+    a paragraph. A one-off script did the work. It kept code spans and
+    URLs whole, kept hard line breaks, and never began a line with
+    something Markdown would read as a list marker, heading or quote.
+  - Rewrapping changes only where the soft line breaks fall, so the
+    rendered pages say exactly what they did: after the rebuild, 83
+    files in `public/` were identical, and the other 20 differed only in
+    whitespace (compared with whitespace collapsed outside `<pre>`).
+  - codespell found five typos, fixed in place: misspellings of
+    "newsletter", "the", "analogous" and (twice) "millennial", in two
+    posts on engagement and a draft Daily. "fulfilment", the Canadian
+    spelling, was accepted.
+  - lychee found that HBS had moved the "Toxic Workers" working paper
+    from `/faculty/` to `/ris/`, and its Working Knowledge article to
+    `www.library.hbs.edu`. Both links in "Toxic Developers Destroy
+    Productivity" now point to the new addresses.
+
 - **Added `./lint` and `./check`, and `./prereqs` for the tools they
   need.**
   - Until now, the site was checked with one-off scripts, written for

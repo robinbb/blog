@@ -22,7 +22,6 @@ Methodically developing your social influence is much more effective than
 allowing your degree of social influence to develop "by accident". Make it part
 of your routine.
 
-
 <!--more-->
 
 In the worst case, failing to make influence-building a part of your routine

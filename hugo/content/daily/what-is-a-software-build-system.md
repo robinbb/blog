@@ -15,7 +15,7 @@ frequency, change fail percentage, and failed deployment recovery time. In
 turn, the 4 DORA metrics reliably predict organizational performance.
 
 In my consulting practice, I help with all aspects of the delivery pipeline.
-But, this newletter has a more narrow focus: the software build system.
+But, this newsletter has a more narrow focus: the software build system.
 
 The build system is the software that automates the software delivery pipeline.
 It builds what is delivered.
@@ -31,9 +31,9 @@ Your software build pipeline, as whole, may also include actions by humans -
 approving merge requests, verifying Terraform plans, pressing the "deploy"
 button, manually copying OCI images, manually changing DNS routes, and so on.
 
-Though these human actions are part of the delivery pipeline, I exclude these
-things from my definition of "software build system". However, here in this newsletter,
-I intend to discuss how to transform these real-world actions into software
-actions of the build system.
+Though these human actions are part of the delivery pipeline, I exclude
+these things from my definition of "software build system". However, here in
+this newsletter, I intend to discuss how to transform these real-world
+actions into software actions of the build system.
 
 Welcome to the newsletter about software build systems.
