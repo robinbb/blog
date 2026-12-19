@@ -17,7 +17,13 @@ module SiteCheck
   # One problem reported by a check. The path is relative to the
   # repository's root; the line may be nil.
   Finding = Struct.new(:check, :severity, :path, :line, :rule, :message,
-                       :accepted)
+                       :accepted) do
+    def to_s
+      where = [path, line].compact.join(":")
+      tag = accepted ? "accepted" : severity.to_s
+      [where, tag, rule, message].reject(&:empty?).join(": ")
+    end
+  end
 
   # Returns the full path of an executable found on PATH, or nil.
   def self.which(name)
@@ -145,9 +151,7 @@ module SiteCheck
       entry = @accepted.match(f)
       f.accepted = entry && entry["reason"]
       @findings << f
-      tag = f.accepted ? "accepted" : severity.to_s
-      where = [f.path, f.line].compact.join(":")
-      puts "  #{where}: #{tag}: #{rule}: #{f.message}"
+      puts "  #{f}"
       puts "      (#{f.accepted.strip.gsub(/\s+/, ' ')})" if f.accepted
     end
   end
@@ -155,6 +159,9 @@ module SiteCheck
   # Runs checks one after another and prints a summary.
   class Runner
     Result = Struct.new(:name, :findings, :skipped, :seconds)
+
+    # The most findings of one check that the end of the run repeats.
+    REPEATED = 10
 
     def initialize(title)
       @title = title
@@ -199,8 +206,9 @@ module SiteCheck
                              seconds)
     end
 
-    # Prints the summary and returns the exit status: 1 if any check
-    # reported an error that is not accepted, otherwise 0.
+    # Prints the summary, then again the findings that are not accepted, so
+    # that they need not be looked for among the others. Returns the exit
+    # status: 1 if any of them is an error, otherwise 0.
     def finish
       stale = @accepted.unused(@results.reject(&:skipped).map(&:name))
       unless stale.empty?
@@ -231,6 +239,19 @@ module SiteCheck
       end
       puts "  warning: #{stale.size} unused entries in tools/accepted.yml" \
         unless stale.empty?
+
+      unresolved = @results.map { |r| [r.name, r.findings.reject(&:accepted)] }
+                           .reject { |_, findings| findings.empty? }
+      puts "", "== #{@title}: unresolved findings ==" unless unresolved.empty?
+      unresolved.each do |name, findings|
+        puts "  #{name}"
+        # Errors first; otherwise in the order in which they were found.
+        findings = findings.partition { |f| f.severity == :error }.flatten(1)
+        findings.first(REPEATED).each { |f| puts "    #{f}" }
+        more = findings.size - REPEATED
+        puts "    ... and #{more} more, above" if more > 0
+      end
+
       failed = @results.any? do |r|
         r.findings.any? { |f| !f.accepted && f.severity == :error }
       end

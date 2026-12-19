@@ -100,6 +100,8 @@ disabled. Extra arguments are passed through to Hugo.
   (`tools/markdownlint.jsonc`);
 - spelling, with codespell.
 
+Drafts are exempt from the last three until they are published.
+
 `./check` runs `./lint`, and then:
 
 - compares every file in `public/` with what robinbb.com serves. Right
@@ -115,8 +117,9 @@ With `--browser`, it also checks the accessibility of every page in the
 sitemap with pa11y-ci, and prints Lighthouse's scores for a few pages.
 Both run against the deployed site; only pa11y can fail the run.
 
-The checks print every finding, then a summary, and exit with status 1
-if any check fails. The code is in `tools/lib/`.
+The checks print every finding, then a summary, then again the findings
+that are not accepted (see below), up to ten for each check. They exit with
+status 1 if any check fails. The code is in `tools/lib/`.
 
 ### Accepted Findings
 

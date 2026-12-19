@@ -1,6 +1,6 @@
 // The Markdown rules that ./lint enforces, on the repository's documents
-// and on all content. Only the rules that match the site's conventions
-// are on; markdownlint's other rules are off.
+// and on all content but drafts. Only the rules that match the site's
+// conventions are on; markdownlint's other rules are off.
 {
   "default": false,
   // No trailing spaces, except the two that make a line break.

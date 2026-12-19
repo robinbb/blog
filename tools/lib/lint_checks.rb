@@ -348,34 +348,47 @@ module SiteCheck
       end
     end
 
-    # AGENTS.md's rules for front matter, on every page that is not a
-    # draft: a description; alt text for a featured image; and an update
-    # note with a lastmod.
-    def front_matter(r)
-      content = File.join(ROOT, "hugo", "content")
-      files = Dir.glob("**/*.md", base: content).sort
+    # The front matter of every content file, by path. Yields the path of
+    # each file whose front matter cannot be read, with the problem.
+    def content_matter
       matter = {}
-      files.each do |f|
-        text = File.read(File.join(content, f))
-        yaml = text[/\A---\n(.*?)^---\n/m, 1]
+      Dir.glob("hugo/content/**/*.md", base: ROOT).sort.each do |f|
+        yaml = File.read(File.join(ROOT, f))[/\A---\n(.*?)^---\n/m, 1]
         if yaml.nil?
-          r.error("hugo/content/#{f}", 1, "front-matter", "no YAML front matter")
+          yield f, "no YAML front matter" if block_given?
           next
         end
         begin
           matter[f] = YAML.safe_load(yaml, permitted_classes: [Date, Time]) || {}
         rescue Psych::Exception => e
-          r.error("hugo/content/#{f}", 1, "front-matter", e.message)
+          yield f, e.message if block_given?
         end
       end
+      matter
+    end
 
-      matter.each do |f, fm|
-        # A page is a draft if it or any section above it is one.
-        dirs = File.dirname(f).split("/").reject { |d| d == "." }
-        sections = (0..dirs.size).map { |n| File.join(*dirs.first(n), "_index.md") }
-        next if fm["draft"] == true ||
-                sections.any? { |s| matter.dig(s, "draft") == true }
-        path = "hugo/content/#{f}"
+    # The content files that are drafts. A page is a draft if it or any
+    # section above it is one.
+    def drafts(matter = content_matter)
+      matter.keys.select do |f|
+        dirs = File.dirname(f).split("/")
+        sections = (1..dirs.size).map { |n| File.join(*dirs.first(n), "_index.md") }
+        [f, *sections].any? { |p| matter.dig(p, "draft") == true }
+      end
+    end
+
+    # AGENTS.md's rules for front matter, on every page that is not a
+    # draft: a description; alt text for a featured image; and an update
+    # note with a lastmod.
+    def front_matter(r)
+      unreadable = 0
+      matter = content_matter do |path, problem|
+        unreadable += 1
+        r.error(path, 1, "front-matter", problem)
+      end
+      skipped = drafts(matter)
+      matter.each do |path, fm|
+        next if skipped.include?(path)
         if fm["description"].to_s.strip.empty?
           r.error(path, 1, "description", "no description")
         end
@@ -390,15 +403,18 @@ module SiteCheck
           r.error(path, 1, "update-note", "update_note without lastmod")
         end
       end
-      r.say("#{files.size} content files checked")
+      r.say("#{matter.size + unreadable} content files, " \
+            "#{skipped.size} of them drafts, which are not checked")
     end
 
     # Formatting of the Markdown (tools/markdownlint.jsonc): the
-    # repository's documents and all content.
+    # repository's documents, and all content but drafts.
     def markdown(r)
+      skipped = drafts
       out, status = r.run("markdownlint-cli2", "--config",
                           "tools/markdownlint.jsonc", "*.md",
-                          "hugo/content/**/*.md")
+                          "hugo/content/**/*.md",
+                          *skipped.map { |f| "##{f}" })
       found = 0
       out.each_line do |l|
         next unless l =~ %r{^(\S+?):(\d+)(?::\d+)?\s+(?:error\s+|warning\s+)?(MD\d+/[\w-]+)\s+(.*)$}
@@ -411,16 +427,19 @@ module SiteCheck
                 "markdownlint-cli2 failed (exit #{status.exitstatus})")
       end
       r.say(out.lines.grep(/^Linting:/).first.to_s.strip)
+      r.say("#{skipped.size} drafts not checked")
     end
 
     # Common misspellings, in the content, the templates and the
-    # repository's own files. Words in addresses are ignored.
+    # repository's own files, but not in drafts. Words in addresses are
+    # ignored.
     def spelling(r)
+      skipped = drafts
       paths = %w[README.md AGENTS.md TODO.md CHANGELOG.md netlify.toml
                  build watch prereqs lint check .githooks tools
                  hugo/config.toml hugo/content hugo/layouts]
       out, status = r.run("codespell", "--uri-ignore-words-list", "*",
-                          "--skip", "*.svg", *paths)
+                          "--skip", ["*.svg", *skipped].join(","), *paths)
       found = 0
       out.each_line do |l|
         next unless l =~ /^(\S+?):(\d+): (\S+) ==> (.*)$/
@@ -432,6 +451,7 @@ module SiteCheck
         r.error(nil, nil, "codespell",
                 "codespell failed (exit #{status.exitstatus})")
       end
+      r.say("#{skipped.size} drafts not checked")
     end
   end
 end
