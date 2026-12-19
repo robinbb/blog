@@ -55,12 +55,12 @@ available as a PDF.
 ## Context, Part 1: Work-From-Home Needs
 
 Please see the separate blog post on
-[work-from-home essentials](/blog/wfh-essentials-cheat-sheet).
+[work-from-home essentials](/blog/wfh-essentials-cheat-sheet/).
 
 ## Context, Part 2: Leadership
 
 Please see the separate blog post on
-[leadership](/blog/leadership).
+[leadership](/blog/leadership/).
 
 ## Essential Techniques for Leading Remote Teams
 

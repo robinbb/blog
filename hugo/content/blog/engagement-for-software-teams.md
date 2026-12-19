@@ -60,6 +60,6 @@ business.
 - [The Neuroscience of Trust][3] by Paul J. Zak, Harvard Business Review, 2017.
   Motivates the understanding of trust in creating employee engagement.
 
-[1]: /blog/questions-for-measuring-engagement
-[2]: /blog/motivating-engagement
+[1]: /blog/questions-for-measuring-engagement/
+[2]: /blog/motivating-engagement/
 [3]: https://hbr.org/2017/01/the-neuroscience-of-trust
