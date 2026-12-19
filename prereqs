@@ -4,15 +4,19 @@
 # npm counts as available when npx is, since the checks then run it
 # through npx. It only warns: a missing tool makes ./lint and ./check
 # skip the checks that need it.
+#
+# With --quiet, it prints only what is missing, and nothing if all is
+# present. .envrc runs it so, on entering the repository.
 
 require_relative "tools/lib/sitecheck"
 
+quiet = ARGV.include?("--quiet")
 missing = 0
 width = SiteCheck::PREREQS.map { |p| p[:name].size }.max
 SiteCheck::PREREQS.each do |p|
   if SiteCheck.prereq_present?(p)
     where = SiteCheck.prereq_location(p)
-    puts format("ok       %-#{width}s  %s", p[:name], where)
+    puts format("ok       %-#{width}s  %s", p[:name], where) unless quiet
   else
     missing += 1
     puts format("MISSING  %-#{width}s  %s, for %s", p[:name], p[:purpose],
@@ -25,8 +29,10 @@ end
 
 hooks = `git -C "#{SiteCheck::ROOT}" config --get core.hooksPath`.strip
 if hooks == ".githooks"
-  puts format("ok       %-#{width}s  .githooks/pre-push runs ./lint",
-              "pre-push")
+  unless quiet
+    puts format("ok       %-#{width}s  .githooks/pre-push runs ./lint",
+                "pre-push")
+  end
 else
   missing += 1
   puts format("MISSING  %-#{width}s  the hook that runs ./lint before " \
@@ -35,5 +41,6 @@ else
               ".githooks", "")
 end
 
+exit if quiet && missing.zero?
 puts "", missing.zero? ? "All prerequisites are present." :
   "Warning: #{missing} #{missing == 1 ? "prerequisite is" : "prerequisites are"} missing (see README.md)."

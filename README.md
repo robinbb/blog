@@ -8,8 +8,9 @@ Netlify.
 
 - **Hugo** static site generator (TOML configuration)
 - **Netlify** for hosting and deployment
-- **Nix flake** development environment (`flake.nix` provides `hugo`),
-  loaded automatically by direnv through `.envrc`
+- **Nix flake** development environment (`flake.nix` provides Hugo and the
+  tools that the checks use), loaded automatically by direnv through
+  `.envrc`
 
 ## Repository Layout
 
@@ -40,7 +41,15 @@ CHANGELOG.md        Completed work from TODO.md, newest first
 ## Development Environment
 
 Enter the development shell with `nix develop`, or let direnv load it
-automatically on entering the repository.
+automatically on entering the repository. It provides everything under
+[Prerequisites](#prerequisites), except Chrome on macOS.
+
+Without Nix, install those tools by other means, such as MacPorts. Intel
+Macs need this, since Nixpkgs no longer supports them. direnv then uses the
+tools on `PATH`.
+
+Either way, direnv runs `./prereqs --quiet` on entering the repository,
+which prints only what is missing.
 
 ## Building
 
@@ -78,6 +87,8 @@ disabled. Extra arguments are passed through to Hugo.
 
 - that `public/` matches a fresh build of the source, so that a source
   change is not pushed without `./build`, and Hugo's warnings;
+- that no two pages share a path, since one would silently overwrite the
+  other;
 - the HTML, with html-validate (`tools/html-validate.json`);
 - every link within the site, including fragments, with lychee;
 - that the feeds and the sitemap are well-formed, with xmllint;
@@ -132,10 +143,10 @@ check whose tool is missing is skipped, with a warning.
 | Lighthouse        | `./check --browser` | npx (see below)                                    |
 | Chrome            | `./check --browser` | Google Chrome or Chromium                          |
 
-The tools published on npm need no installation. When one is not on
-`PATH` and `npx` is (it comes with Node.js), the scripts run it through
-`npx`, at the version pinned in `tools/lib/prereqs.rb`; npx keeps it in
-npm's cache. A copy on `PATH` takes precedence.
+The tools published on npm need no installation. When `npx` is on `PATH`
+(it comes with Node.js), the scripts run them through it, at the versions
+pinned in `tools/lib/prereqs.rb`; npx keeps them in npm's cache. Without
+`npx`, they use a copy on `PATH`.
 
 The scripts run on Ruby 2.6 or later. pa11y-ci and Lighthouse drive the
 Chrome or Chromium at `$CHROME_PATH`, or else the first found on `PATH`

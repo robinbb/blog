@@ -7,5 +7,5 @@ MY_DIR="$(CDPATH='' cd "$(dirname "$0")" && pwd)"
 
 echo "Invoking Hugo..."
 rm -fr "$MY_DIR"/public
-(cd "$MY_DIR"/hugo && HUGO_ENV=production hugo)
+(cd "$MY_DIR"/hugo && HUGO_ENV=production hugo --printPathWarnings)
 echo "... done."

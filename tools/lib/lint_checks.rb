@@ -15,7 +15,8 @@ module SiteCheck
     # Builds the site into a temporary directory and compares the result
     # with public/. Netlify publishes public/ as committed, so a source
     # change without ./build would otherwise go out stale. Hugo's
-    # warnings, such as unused templates, are reported too.
+    # warnings, such as unused templates, are reported too. Two pages with
+    # the same path are an error: one would silently overwrite the other.
     def build(r)
       Dir.mktmpdir("robinbb-lint-") do |tmp|
         out, status = r.run("hugo", "--source", "hugo", "--destination", tmp,
@@ -27,7 +28,9 @@ module SiteCheck
           level, text = $1, $2
           source = text[/source "([^"]+)"/, 1]
           text = text.sub(/,? source "[^"]+"/, "")
-          if level == "ERROR"
+          if text.start_with?("Duplicate target paths")
+            r.error(source, nil, "duplicate-path", text)
+          elsif level == "ERROR"
             r.error(source, nil, "hugo", text)
           else
             r.warning(source, nil, "hugo", text)

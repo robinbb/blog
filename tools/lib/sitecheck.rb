@@ -127,8 +127,8 @@ module SiteCheck
 
     # Runs a command from the repository's root and returns its output
     # (stdout and stderr together) and status. A tool published on npm
-    # that is not on PATH runs through npx (see prereqs.rb). The command
-    # is printed first, so that it can be rerun by hand.
+    # runs through npx, if there is one (see prereqs.rb). The command is
+    # printed first, so that it can be rerun by hand.
     def run(*cmd, env: {})
       cmd = (SiteCheck.command(cmd[0]) || [cmd[0]]) + cmd[1..-1]
       shown = cmd.map { |a| a =~ /[\s"'*?]/ ? a.inspect : a }

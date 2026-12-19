@@ -2,10 +2,10 @@
 # and where to get it. ./prereqs reads this list; README.md describes the
 # same tools.
 #
-# A tool published on npm needs no installation: when it is not on PATH
-# and npx is, it runs through npx, at the version given here, which npx
-# keeps in npm's cache. The versions are those the checks were tested
-# with; update them deliberately.
+# A tool published on npm needs no installation: when npx is on PATH, the
+# tool runs through it, at the version given here, which npx keeps in
+# npm's cache. Without npx, a copy on PATH is used. The versions are those
+# the checks were tested with; update them deliberately.
 
 module SiteCheck
   PREREQS = [
@@ -42,15 +42,14 @@ module SiteCheck
     PREREQS.find { |p| p[:name] == name }
   end
 
-  # The command that runs a tool: the tool on PATH, else npx running the
-  # pinned npm package, else nil.
+  # The command that runs a tool: npx running the pinned npm package, else
+  # the tool on PATH, else nil.
   def self.command(name)
-    path = which(name)
-    return [path] if path
     p = prereq(name)
-    return nil unless p && p[:npm]
-    npx = which("npx")
-    npx ? [npx, "--yes", p[:npm]] : nil
+    npx = which("npx") if p && p[:npm]
+    return [npx, "--yes", p[:npm]] if npx
+    path = which(name)
+    path && [path]
   end
 
   # Returns how the prerequisite is met, or nil if it is not.
