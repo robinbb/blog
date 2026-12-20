@@ -205,35 +205,35 @@ gone, and he did not ask.
 
 In the third week he went about with the lad from forge to forge, and they
 made them all alike, so that what rang true at one desk rang true at every
-other, and true also upon the great anvil whence releases go forth. It was
-slow work, and nobody thanked them for it. Under one desk they found a
-machine on which the whole house depended, and a note upon it that said *Do
-not unplug*, in the hand of one nine years gone.
+other, and true also upon the great anvil whence releases go forth. Slow
+work it was, and thankless. Under one desk they found a machine on which the
+whole house depended, and a note upon it that said *Do not unplug*, in the
+hand of one nine years gone.
 
 And when the forges were alike, he taught them to strike small. "What is a
 great release," said he, "but a hundred changes that fall together? And who
 then shall name the traitor among them?" So they made ready to send forth
 one change alone, and after it one more. But first he would have them learn
 the road of return. One bright morning he bade them break a thing on
-purpose, and then go back by the way that they had come, while the sun was
-up and no one was afraid. The first time it took them until evening. By the
-week's end it took as long as the boiling of a kettle, and he boiled one, to
-be sure.
+purpose, and turn back, and retrace their steps, while the sun yet shone and
+none were afraid. The first time it took them until evening. By the week's
+end it took as long as the boiling of a kettle, and he boiled one, to be
+sure.
 
 ## Of the Evil Day
 
-Yet in the fourth week the blade broke anew, and in the old place.
+In the fourth week the blade broke again, and in the old place.
 
 The Wayfarer had set out for home. He was at the edge of the car park when
 he looked back, and saw that all the windows of the long table were alight;
 and he turned about and went in again by the lesser door, past the box of
 old keyboards.
 
-They did not look up at him. Some were muttering, and did not trouble to
-mutter softly, that this Wayfarer was but a vagabond, who had released
-nothing in all his days. He heard it, and hung up his cloak, and asked where
-he might be of use. They set him to reading out the numbers, and he read out
-the numbers until midnight.
+They did not raise their heads to look upon him. Some muttered, and took no
+care to mutter under their breath, that this Wayfarer was but a rogue and a
+vagabond, who had released nothing in all his days. He heard it, and hung up
+his cloak, and asked where he might be of use. They set him to reading out
+the numbers, and he read out the numbers until midnight.
 
 Then came a messenger down from the high chamber. "The Steward would know
 who has done this," he said. "He asks for a name."
@@ -243,11 +243,10 @@ All the long table was still, and the lad had gone very white.
 "Give him mine," said the Wayfarer, and he went on with the numbers.
 
 It was mended before dawn; and this time it was not Wenna alone who mended
-it. When they had eaten something, he asked them what had broken it, and how
-the blade had let it be broken, and the answers he wrote in his book. Who
-had broken it he did not ask, then or ever. But that day the lad made a
-small guard for the old place in the blade, of his own will, and it has not
-broken there since.
+it. Once they had eaten, he asked them how the blade had come to break, and
+the answers he wrote in his book. Who had broken it he did not ask, then or
+ever. But that day the lad made a small guard for the old place in the
+blade, of his own will, and it has not broken there since.
 
 ## Of the Sending of One Word
 
@@ -256,11 +255,11 @@ In the fifth week, upon a dull Tuesday, they were ready.
 "What shall we send?" said Wenna; and the Wayfarer opened his book, and
 turned back to a page near the beginning, and showed her.
 
-So the lad sent it, since it was his. It went forth a little after two. They
-all leaned toward the glass and held their breath, as their custom was.
-Nothing happened. No bell rang, and no one was summoned, and after some
-minutes they began to feel foolish, and breathed. It was the finest nothing
-that Wenna had ever seen, and she told them so.
+So the lad sent it, since the change was his. It went forth a little after
+two. They all leaned toward the glass and held their breath, as their custom
+was. Nothing happened. No bell rang, no one was summoned; after some minutes
+they began to feel foolish, and breathed. It was the finest nothing that
+Wenna had ever seen, and she told them so.
 
 "And now?" said the lad.
 
@@ -291,8 +290,8 @@ hour the Release should be.
 
 "At lunch," said the lad.
 
-The Steward gazed about him. No face was grey, and no one kept watch. Almost
-he seemed grieved, as a captain who has ridden through the night to a
+The Steward gazed about him. No face was grey, and no one kept watch.
+Grieved almost he seemed, as a captain who has ridden through the night to a
 battle, and finds at sunrise a field of barley.
 
 "One word you promised me," he said to the Wayfarer.
