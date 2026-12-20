@@ -312,4 +312,4 @@ Maud the greatest need?"
 With apologies to J. R. R. Tolkien, and thanks to the authors of [*The
 Phoenix Project*](https://itrevolution.com/product/the-phoenix-project/).
 Conceived and directed by Robin Bate Boerop; written by Claude, an AI;
-illustrated with Gemini.
+revised with the help of Jeff Bate Boerop; illustrated with Gemini.
