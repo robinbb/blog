@@ -4,6 +4,12 @@ description: >-
   A tale of a wandering Vice President of Software Engineering, a blade in
   five pieces, one weary smith, and a customer whose name was ever misspelt.
 date: "2026-12-19"
+featured_image: "/images/the-wayfarer.jpeg"
+featured_image_alt: >-
+  A hooded traveller holds a lantern over a sword broken into five pieces,
+  in a stone cellar hung with tangled cables. Server racks glow behind him.
+images:
+- /images/the-wayfarer.jpeg
 tags:
 - fiction
 - leadership
@@ -306,4 +312,5 @@ Maud the greatest need?"
 
 With apologies to J. R. R. Tolkien, and thanks to the authors of [*The
 Phoenix Project*](https://itrevolution.com/product/the-phoenix-project/).
-Conceived and directed by Robin Bate Boerop; written by Claude, an AI.
+Conceived and directed by Robin Bate Boerop; written by Claude, an AI;
+illustrated with Gemini.
