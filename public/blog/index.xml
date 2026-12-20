@@ -7,8 +7,16 @@
     <language>en-US</language>
     <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
     <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
-    <lastBuildDate>Thu, 26 Nov 2020 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://robinbb.com/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Wayfarer and the Broken Blade</title>
+      <link>https://robinbb.com/blog/the-wayfarer-and-the-broken-blade/</link>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <author>me@robinbb.com (Robin Bate Boerop)</author>
+      <guid>https://robinbb.com/blog/the-wayfarer-and-the-broken-blade/</guid>
+      <description>A tale of a wandering Vice President of Software Engineering, a blade in five pieces, one weary smith, and a customer whose name was ever misspelt.</description>
+    </item>
     <item>
       <title>Mission Defines Success</title>
       <link>https://robinbb.com/blog/mission-defines-success/</link>
