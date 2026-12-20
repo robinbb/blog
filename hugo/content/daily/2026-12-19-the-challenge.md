@@ -1,5 +1,8 @@
 ---
 title: "The Challenge"
+description: >-
+  The software deployment pipeline is where there is the most opportunity for
+  value when it comes to making winning teams.
 tags:
 - daily
 - deployment pipeline
