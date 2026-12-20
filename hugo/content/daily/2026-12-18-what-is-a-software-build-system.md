@@ -12,9 +12,10 @@ This post is to help software leaders seeking excellent team performance by
 investing in their software delivery pipelines.
 
 Better software delivery pipelines create better performing teams. This is
-because the pipelines directly affect the 4 DORA metrics: change lead time,
-deployment frequency, change fail percentage, and failed deployment recovery
-time. In turn, the 4 DORA metrics reliably predict organizational performance.
+because the pipelines directly affect the DORA metrics: change lead time,
+deployment frequency, failed deployment recovery time, change fail rate, and
+deployment rework rate. In turn, the DORA metrics reliably predict
+organizational performance.
 
 In my consulting practice, I help with all aspects of the delivery pipeline.
 I deal with this all the time.
