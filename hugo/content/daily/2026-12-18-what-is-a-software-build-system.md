@@ -3,9 +3,9 @@ title: "What Is A Software Build System?"
 description: >-
   This post describes software build systems and why they are important for
   software delivery pipelines.
-date: "2026-12-18"
 tags:
 - daily
+- build systems
 ---
 
 This post is to help software leaders seeking excellent team performance by

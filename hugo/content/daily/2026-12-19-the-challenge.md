@@ -1,15 +1,16 @@
 ---
 title: "The Challenge"
-date: "2020-10-21"
-draft: true
 tags:
 - daily
+- deployment pipeline
+- DORA metrics
 ---
 
-So, the challenge is this: teach the world how to better make software.
+My challenge is this: teach the world how to better make software.
 
-But, I can't do it all. So, I choose to focus on where there is the most
-opportunity for value: the software deployment pipeline.
+But I can't do it all. Increasingly, I am considering narrowing my focus on
+where there might be the most opportunity for value: the software deployment
+pipeline.
 
 We know from the DevOps Research and Assessment program
 ([DORA](https://dora.dev/guides/dora-metrics-four-keys/)) that there are

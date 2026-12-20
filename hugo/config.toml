@@ -83,6 +83,21 @@ disableAliases = true
   # stackoverflow = ""
   # rss = ""
 
+# The URL of a daily post comes from its file name (or `slug`) alone, so
+# that the files can be sorted into subdirectories, such as 2026/12/,
+# without changing their URLs. File names must therefore be unique across
+# all of content/daily/; ./lint fails if two posts share a URL.
+[permalinks]
+  [permalinks.page]
+    daily = "/daily/:slugorcontentbasename/"
+
+# A file whose name begins with a full date, such as 2026-12-18-foo.md,
+# takes its date from the name, and its slug ("foo") from the rest. Such a
+# file should have no `date` in its front matter: if the two differ, the
+# page shows the other date as that of an update.
+[frontmatter]
+  date = [":filename", ":default"]
+
 [pagination]
   pagerSize = 10
   disableAliases = true

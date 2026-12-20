@@ -72,6 +72,10 @@ of the site, its layout and its build, read `README.md`.
 - Never change a post's `date`: it records when the post was written, and
   changing it would move the post to the top of the Blog page and could
   send it to feed subscribers again as new.
+- A daily post takes its date from its file name, such as
+  `hugo/content/daily/2026/12/2026-12-18-foo.md`, whose URL is
+  `/daily/foo/`. Give it no `date` in its front matter, and do not change
+  the date in its name once it is published.
 - Make small fixes, such as dead links and typos, in place, with no
   notice.
 - For a substantive update, edit the same file, and set `lastmod` to the

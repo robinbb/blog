@@ -3,7 +3,6 @@ title: "A New Beginning"
 description: >-
   Software leaders need less help with leadership than with making working
   software, so my writing now turns to teaching how to make software better.
-date: "2026-12-17"
 tags:
 - daily
 - newsletter
