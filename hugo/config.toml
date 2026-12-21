@@ -1,5 +1,9 @@
 baseURL = "https://robinbb.com/"
 locale = "en-US"
+# Dates without a time, such as those taken from a Daily's file name, mean
+# midnight here rather than in UTC. The feeds' dates are then correct, and
+# a post dated tomorrow is not published by a build made this evening.
+timeZone = "America/Vancouver"
 title = "robinbb"
 Copyright = "Copyright 2026 by Robin Bate Boerop. All rights reserved."
 

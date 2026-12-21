@@ -7,12 +7,12 @@
     <language>en-US</language>
     <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
     <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 -0700</lastBuildDate>
     <atom:link href="https://robinbb.com/blog/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>The Wayfarer and the Broken Blade</title>
       <link>https://robinbb.com/blog/the-wayfarer-and-the-broken-blade/</link>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/the-wayfarer-and-the-broken-blade/</guid>
       <description>A tale of a wandering Vice President of Software Engineering, a blade in five pieces, one weary smith, and a customer whose name was ever misspelt.</description>
@@ -20,7 +20,7 @@
     <item>
       <title>Mission Defines Success</title>
       <link>https://robinbb.com/blog/mission-defines-success/</link>
-      <pubDate>Thu, 26 Nov 2020 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 26 Nov 2020 00:00:00 -0800</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/mission-defines-success/</guid>
       <description>The purpose of a software team is to complete a mission. If you lead the team, its accomplishment of that mission defines your success.</description>
@@ -28,7 +28,7 @@
     <item>
       <title>Motivating Psychological Safety</title>
       <link>https://robinbb.com/blog/motivating-psychological-safety/</link>
-      <pubDate>Wed, 25 Nov 2020 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2020 00:00:00 -0800</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/motivating-psychological-safety/</guid>
       <description>Why software team leaders should create psychologically safe work environments.</description>
@@ -36,7 +36,7 @@
     <item>
       <title>Your Dev Team Needs A Mission</title>
       <link>https://robinbb.com/blog/your-dev-team-needs-a-mission/</link>
-      <pubDate>Wed, 25 Nov 2020 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2020 00:00:00 -0800</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/your-dev-team-needs-a-mission/</guid>
       <description>A team exists to complete a mission. Without a clear one, a software team cannot make good decisions, and its leader cannot set goals or measure progress.</description>
@@ -44,7 +44,7 @@
     <item>
       <title>Tip: Repeat Yourself Often</title>
       <link>https://robinbb.com/blog/tip-repeat-yourself-often/</link>
-      <pubDate>Mon, 16 Nov 2020 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 16 Nov 2020 00:00:00 -0800</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/tip-repeat-yourself-often/</guid>
       <description>A tip for software team leaders: to communicate clearly and to lead effectively, repeat yourself often.</description>
@@ -52,7 +52,7 @@
     <item>
       <title>Toxic Developers Destroy Productivity</title>
       <link>https://robinbb.com/blog/toxic-developers-destroy-productivity/</link>
-      <pubDate>Tue, 03 Nov 2020 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 03 Nov 2020 00:00:00 -0800</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/toxic-developers-destroy-productivity/</guid>
       <description>Replacing an average developer with a superstar does far less for a team&#39;s productivity than removing a toxic one. Toxic workers destroy productivity.</description>
@@ -60,7 +60,7 @@
     <item>
       <title>Tip: Stop Solving Your Team&#39;s Problems</title>
       <link>https://robinbb.com/blog/tip-stop-solving-your-teams-problems/</link>
-      <pubDate>Mon, 02 Nov 2020 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 02 Nov 2020 00:00:00 -0800</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/tip-stop-solving-your-teams-problems/</guid>
       <description>If you lead a software team and a team member has a problem, you may be tempted to solve it. Maybe you should not: it is an opportunity for more.</description>
@@ -68,7 +68,7 @@
     <item>
       <title>Tip: They Don&#39;t Have to Like You</title>
       <link>https://robinbb.com/blog/tip-they-dont-have-to-like-you/</link>
-      <pubDate>Tue, 27 Oct 2020 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 27 Oct 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/tip-they-dont-have-to-like-you/</guid>
       <description>Are you a software leader worried that the team members don’t like you?  You can stop worrying. They don’t have to like you. They just have to trust you.</description>
@@ -76,7 +76,7 @@
     <item>
       <title>Tip: Coaching Means Giving Less Advice</title>
       <link>https://robinbb.com/blog/tip-coaching-means-giving-less-advice/</link>
-      <pubDate>Mon, 26 Oct 2020 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 26 Oct 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/tip-coaching-means-giving-less-advice/</guid>
       <description>A tip for software team leaders: coaching well means giving less advice.</description>
@@ -84,7 +84,7 @@
     <item>
       <title>Tip: Negotiate Achievable Goals</title>
       <link>https://robinbb.com/blog/tip-negotiate-achievable-goals/</link>
-      <pubDate>Thu, 22 Oct 2020 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 22 Oct 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/tip-negotiate-achievable-goals/</guid>
       <description>Leaders must ensure that their software team&#39;s goals are achievable, by negotiating them with the team rather than accepting goals dictated from above.</description>
@@ -92,7 +92,7 @@
     <item>
       <title>Tip: Routinely Develop Your Influence</title>
       <link>https://robinbb.com/blog/tip-routinely-develop-your-influence/</link>
-      <pubDate>Thu, 22 Oct 2020 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 22 Oct 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/tip-routinely-develop-your-influence/</guid>
       <description>On a software team, leaders should make the development of social influence routine.</description>
@@ -100,7 +100,7 @@
     <item>
       <title>Code Is Not An Asset</title>
       <link>https://robinbb.com/blog/code-is-not-an-asset/</link>
-      <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 21 Oct 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/code-is-not-an-asset/</guid>
       <description>Software source code is a liability, not an asset: more code means more liability. Here is why, and what it means for the trade-offs that you make.</description>
@@ -108,7 +108,7 @@
     <item>
       <title>Employees Are More Important Than Customers and Investors</title>
       <link>https://robinbb.com/blog/employees-are-more-important-than-customers-and-investors/</link>
-      <pubDate>Wed, 23 Sep 2020 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 23 Sep 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/employees-are-more-important-than-customers-and-investors/</guid>
       <description>Employee engagement is more important than your customers, and more important than your investors. This article explains why.</description>
@@ -116,7 +116,7 @@
     <item>
       <title>Leadership References</title>
       <link>https://robinbb.com/blog/leadership-references/</link>
-      <pubDate>Tue, 08 Sep 2020 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 08 Sep 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/leadership-references/</guid>
       <description>A list of useful readings on leadership: articles from Harvard Business Review and Forbes, Gallup&#39;s research on engagement, talks and videos.</description>
@@ -124,7 +124,7 @@
     <item>
       <title>Essential Techniques for Leading Software Teams in the Work From Home Era</title>
       <link>https://robinbb.com/blog/essential-leadership-techniques-in-wfh/</link>
-      <pubDate>Thu, 13 Aug 2020 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 13 Aug 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/essential-leadership-techniques-in-wfh/</guid>
       <description>The essential techniques for leading a software team whose members work from home. The post accompanies Robin&#39;s Skills Matter talk of August 2020.</description>
@@ -132,7 +132,7 @@
     <item>
       <title>Work-From-Home Essentials Cheat Sheet</title>
       <link>https://robinbb.com/blog/wfh-essentials-cheat-sheet/</link>
-      <pubDate>Thu, 13 Aug 2020 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 13 Aug 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/wfh-essentials-cheat-sheet/</guid>
       <description>Use this cheat sheet as a checklist for the essential needs of teams making a change to working-from-home (WFH).</description>
@@ -140,7 +140,7 @@
     <item>
       <title>On Trust</title>
       <link>https://robinbb.com/blog/trust/</link>
-      <pubDate>Sun, 09 Aug 2020 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 09 Aug 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/trust/</guid>
       <description>A primer on trust for software teams: why leaders need it to have influence, and how authenticity, logic and empathy engender it.</description>
@@ -148,7 +148,7 @@
     <item>
       <title>Employee Engagement for Software Teams</title>
       <link>https://robinbb.com/blog/engagement-for-software-teams/</link>
-      <pubDate>Sun, 02 Aug 2020 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 02 Aug 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/engagement-for-software-teams/</guid>
       <description>A primer on employee engagement for new leaders of software teams: what engagement is, what it is not, and why it predicts productivity.</description>
@@ -156,7 +156,7 @@
     <item>
       <title>Questions for Measuring Software Team Engagement</title>
       <link>https://robinbb.com/blog/questions-for-measuring-engagement/</link>
-      <pubDate>Wed, 29 Jul 2020 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 29 Jul 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/questions-for-measuring-engagement/</guid>
       <description>Suggestions for choice of questions and question phrasing for measuring software team engagement.</description>
@@ -164,7 +164,7 @@
     <item>
       <title>Leadership for Software Teams</title>
       <link>https://robinbb.com/blog/leadership/</link>
-      <pubDate>Mon, 27 Jul 2020 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 27 Jul 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/leadership/</guid>
       <description>A primer on leadership for any member of a software team: leadership is the practice of social influence, and it is not the same as management.</description>
@@ -172,7 +172,7 @@
     <item>
       <title>Motivating Engagement</title>
       <link>https://robinbb.com/blog/motivating-engagement/</link>
-      <pubDate>Mon, 27 Jul 2020 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 27 Jul 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/motivating-engagement/</guid>
       <description>Why care about your software team&#39;s engagement? Engaged teams are more profitable, and working to engage a team builds the trust that leading it needs.</description>
@@ -180,7 +180,7 @@
     <item>
       <title>What is Nix?</title>
       <link>https://robinbb.com/blog/what-is-nix/</link>
-      <pubDate>Mon, 11 May 2020 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 11 May 2020 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/what-is-nix/</guid>
       <description>This article defines the terms Nix, NixOS, Nixpkgs, and Nix expression.</description>
@@ -188,7 +188,7 @@
     <item>
       <title>Install Nix on macOS Catalina</title>
       <link>https://robinbb.com/blog/install-nix-on-macos-catalina/</link>
-      <pubDate>Sat, 22 Feb 2020 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 22 Feb 2020 00:00:00 -0800</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/install-nix-on-macos-catalina/</guid>
       <description>How to install the Nix package manager on macOS 10.15 (Catalina), working around the changes that Apple made to the operating system.</description>
@@ -196,7 +196,7 @@
     <item>
       <title>Our Tech Startup Was Acquired</title>
       <link>https://robinbb.com/blog/userevents-acquisition/</link>
-      <pubDate>Tue, 28 Jan 2014 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 28 Jan 2014 00:00:00 -0800</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/blog/userevents-acquisition/</guid>
       <description>UserEvents, the tech startup that I co-founded in 2012 and served as CTO, was acquired by LiveOps in January 2014.</description>

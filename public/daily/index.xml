@@ -7,12 +7,12 @@
     <language>en-US</language>
     <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
     <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 -0700</lastBuildDate>
     <atom:link href="https://robinbb.com/daily/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Single Button Press Build</title>
       <link>https://robinbb.com/daily/single-button-press-build/</link>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/daily/single-button-press-build/</guid>
       <description>Anyone should be able to build your software with one obvious command - the &#34;button&#34;. If they cannot, your team pays for it in change lead time.</description>
@@ -21,7 +21,7 @@
     <item>
       <title>Why I Write</title>
       <link>https://robinbb.com/daily/why-i-write/</link>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/daily/why-i-write/</guid>
       <description>Software development should be predictable, valuable, and enjoyable. It rarely is, and I write to change that.</description>
@@ -30,7 +30,7 @@
     <item>
       <title>The Challenge</title>
       <link>https://robinbb.com/daily/the-challenge/</link>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/daily/the-challenge/</guid>
       <description>The software deployment pipeline is where there is the most opportunity for value when it comes to making winning teams.</description>
@@ -39,7 +39,7 @@
     <item>
       <title>What Is A Software Build System?</title>
       <link>https://robinbb.com/daily/what-is-a-software-build-system/</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/daily/what-is-a-software-build-system/</guid>
       <description>This post describes software build systems and why they are important for software delivery pipelines.</description>
@@ -48,7 +48,7 @@
     <item>
       <title>A New Beginning</title>
       <link>https://robinbb.com/daily/a-new-beginning/</link>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 -0700</pubDate>
       <author>me@robinbb.com (Robin Bate Boerop)</author>
       <guid>https://robinbb.com/daily/a-new-beginning/</guid>
       <description>Software leaders need less help with leadership than with making working software, so my writing now turns to teaching how to make software better.</description>
