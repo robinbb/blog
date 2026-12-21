@@ -7,8 +7,17 @@
     <language>en-US</language>
     <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
     <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://robinbb.com/daily/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why I Write</title>
+      <link>https://robinbb.com/daily/why-i-write/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <author>me@robinbb.com (Robin Bate Boerop)</author>
+      <guid>https://robinbb.com/daily/why-i-write/</guid>
+      <description>Software development should be predictable, valuable, and enjoyable. It rarely is, and I write to change that.</description>
+      <content:encoded>&lt;p&gt;I chose a career in software development out of frustration that the&#xA;practice is not as it should be.&lt;/p&gt;&#xA;&lt;p&gt;Humanity should be better at software development.&lt;/p&gt;&#xA;&lt;p&gt;The process of developing software should be predictable, valuable, and&#xA;enjoyable. The software developed should be easy to understand, pleasant to&#xA;use, reliable, and safe. This is not how it is.&lt;/p&gt;&#xA;&lt;p&gt;This state has not changed in the 40 years since I wrote my first line of&#xA;code.&lt;/p&gt;&#xA;&lt;p&gt;I have learned a better way. I use proven techniques and practices of&#xA;software development in my daily work that make it enjoyable, and make the&#xA;products great. Others know these things too; I have learned from them. Yet,&#xA;for so many reasons, these practices are not ubiquitous.&lt;/p&gt;&#xA;&lt;p&gt;I write so that you may know what I know, and be better at it.&lt;/p&gt;&#xA;&lt;p&gt;We must do better.&lt;/p&gt;&#xA;</content:encoded>
+    </item>
     <item>
       <title>The Challenge</title>
       <link>https://robinbb.com/daily/the-challenge/</link>

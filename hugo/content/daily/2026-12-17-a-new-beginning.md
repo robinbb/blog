@@ -5,7 +5,7 @@ description: >-
   software, so my writing now turns to teaching how to make software better.
 tags:
 - daily
-- newsletter
+- why
 aliases:
 - /blog/a-new-daily-blog/
 ---
