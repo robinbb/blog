@@ -1,6 +1,5 @@
 ---
 title: "Dev/CI Parity"
-date: "2020-10-21"
 draft: true
 tags:
 - daily
