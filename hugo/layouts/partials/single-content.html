@@ -3,6 +3,10 @@
   <main> element in _default/baseof.html. The rendered Markdown
   (.Content) is left as it is, apart from a final newline, because
   re-indenting it would change the contents of <pre> blocks.
+
+  A page that sets `center_content: true` in its front matter has its
+  text centred, like its title; the Contact page does, since it holds
+  only two short lines.
 */ -}}
 <article
          class="cf pa3 center mw7"
@@ -13,7 +17,7 @@
           </header>
           <div
            id="default-single-content-wrapper"
-           class="nested-copy-line-height lh-copy nested-links nested-img"
+           class="nested-copy-line-height lh-copy nested-links nested-img{{ if .Params.center_content }} tc{{ end }}"
            >{{ strings.TrimRight "\n" .Content | safeHTML }}</div>
         </article>
 {{- /* No trailing newline. */ -}}
