@@ -11,36 +11,16 @@ resulting changes to `public/` with it.
 
 "Consider verifying the site with Google Search Console" came from a
 review of the site's search engine optimisation (SEO) on 2026-12-17.
-"Launch the email newsletter for the Dailies" came from setting up
-Buttondown on 2026-12-21. The other items came from a review of the site
-on 2026-12-22. Items whose titles begin with "Consider" are questions to
-decide before anything is changed.
+"Give the newsletter its own sending domain" came from setting up
+Buttondown on 2026-12-21. The other items came from a review
+of the site on 2026-12-22. Items whose titles begin with "Consider" are
+questions to decide before anything is changed.
 
-1. **Launch the email newsletter for the Dailies.**
-   - The Subscribe page (`hugo/content/subscribe.md`) holds the sign-up
-     form, and the Dailies' feed dates each post at local midnight
-     (`timeZone` in `hugo/config.toml`). What remains is at Buttondown,
-     and in DNS.
-   - Connect `https://robinbb.com/daily/index.xml` under Buttondown's
-     Feeds: one email for each new item, creating a draft, with "skip old
-     items" off. The existing Dailies should be shown as "irrelevant"; if
-     any is offered for sending, stop and find out why.
-   - Subscribe through the Subscribe page with Robin's own address, confirm,
-     and read the first draft in light and in dark mode, in Gmail if
-     possible.
-   - Set the accent colour of the archive pages to `#2d80d2`, the
-     emails' accent colour.
-   - Before the first real send, put a postal address, such as a post
-     office box, in the emails' footer.
-   - After a few good drafts, switch the feed to send automatically,
-     unless each email is still to be reviewed by hand.
+1. **Give the newsletter its own sending domain.**
    - Once the DNS transfer is complete, and no earlier than 2026-12-24,
-     set up a managed sending domain, `mail.robinbb.com`, with the two
-     `NS` records that Buttondown gives, and replies sent to
+     set up a managed sending domain at Buttondown, `mail.robinbb.com`,
+     with the two `NS` records that Buttondown gives, and replies sent to
      `me@robinbb.com`.
-   - Open and click tracking stay off. Reconsider open tracking, as an
-     alarm for problems of delivery only, if the list grows into the
-     hundreds.
 
 2. **Make posts readable when printed.**
    - File: `hugo/assets/css/robinbb.css`.
@@ -123,12 +103,7 @@ decide before anything is changed.
 
 ## Writings
 
-1. **Write a post announcing the email newsletter.**
-   - Once "Launch the email newsletter for the Dailies" has been tested,
-     announce the newsletter, perhaps in a Daily of its own, and say how
-     to subscribe.
-
-2. **Write a new article, or revise "Motivating Engagement", using
+1. **Write a new article, or revise "Motivating Engagement", using
    Gallup's current Q12 data.**
    - "Motivating Engagement" (`hugo/content/blog/motivating-engagement.md`)
      draws on Gallup's 2016 Q12 meta-analysis: 82,000 business units and
@@ -142,7 +117,7 @@ decide before anything is changed.
      or keep the post as a record of the 2016 findings and write a new
      article on the current data, linking the two.
 
-3. **Write a new post revisiting remote work.**
+2. **Write a new post revisiting remote work.**
    - "Work-From-Home Essentials Cheat Sheet" was written in 2020 for teams
      moving home in a hurry, and was updated on 2026-12-16 only to
      replace outdated tools and reorganise the checklist.

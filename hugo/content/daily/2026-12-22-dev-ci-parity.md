@@ -1,5 +1,8 @@
 ---
 title: "Dev/CI Parity"
+description: >-
+  When developers and the CI machine build and test software differently,
+  the team loses time to the discrepancies. Make the two the same.
 draft: true
 tags:
 - daily
@@ -13,7 +16,7 @@ developer build/test method differ from the CI machine's build/test method.
 This is a lack of *dev/CI parity*.
 
 The points of difference between CI and the developer's experience always cause
-problems - even small differences.
+problems --- even small differences.
 
 - Developers can't reproduce problems on the CI machine.
 - The CI machine finds problems that developers did not have.

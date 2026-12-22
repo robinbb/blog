@@ -5,6 +5,33 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-22
 
+- **Completed "Launch the email newsletter for the Dailies", but for its
+  sending domain, and the writing "Write a post announcing the email
+  newsletter".**
+  - Robin connected `https://robinbb.com/daily/index.xml` under
+    Buttondown's Feeds, making a draft for each new Daily, and tested it
+    by subscribing with Robin's own address. The archive pages' accent
+    colour is `#2d80d2`, the emails' own.
+  - The emails' footer, in Buttondown's Settings → Email, says why the
+    reader receives the email, links the Dailies' archive, invites
+    replies (asking leave to quote them, as testimonials for the
+    Subscribe page), and gives Robin's name and postal address, which
+    CASL and CAN-SPAM require. It leaves the unsubscribe link to
+    Buttondown's template.
+  - The "Powered by Buttondown" credit was kept: removing it takes the
+    Whitelabeling add-on, about US$79 a month, out of proportion for a
+    new newsletter. Hiding it with CSS was rejected.
+  - After the first drafts, Robin switched the feed to send each new
+    Daily automatically, and checked that replies to the emails reach
+    `me@robinbb.com`.
+  - Open and click tracking are off, and stay off: Robin decided never to
+    track readers, so the earlier note to reconsider open tracking for a
+    larger list was dropped.
+  - The announcement, "The Dailies, by Email", was published on
+    2026-12-22.
+  - The sending domain remains in `TODO.md`, as "Give the newsletter its
+    own sending domain".
+
 - **Completed "Give ordinary pages the posts' column width".**
   - The pages that are not posts or lists (the home page, Contact,
     Interim CTO, Results, Talks, Subscribe and the others) were 48rem wide
