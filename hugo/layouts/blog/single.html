@@ -70,6 +70,9 @@
            >{{ replace (partial "tags.html" $) "\n" "\n            " | safeHTML }}
           </footer>
           {{- end }}
+          {{- if eq .Section "daily" }}{{ with partial "email-subscribe.html" . }}
+          {{ replace . "\n" "\n          " | safeHTML }}
+          {{- end }}{{ end }}
           {{- with partial "menu-contextual.html" . }}{{ replace . "\n" "\n          " | safeHTML }}{{ end }}
         </article>
 {{- end -}}

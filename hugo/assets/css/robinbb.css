@@ -190,3 +190,42 @@ footer .link-transition:hover {
 img {
   height: auto;
 }
+
+/*
+  The form for receiving the Dailies by email
+  (partials/email-subscribe.html): a line of text, with an underlined
+  field and a button drawn as a link.
+*/
+.email-subscribe {
+  clear: both;
+}
+
+.email-subscribe input,
+.email-subscribe button {
+  padding: .25rem;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+}
+
+.email-subscribe input {
+  width: 13rem;
+  border-bottom: 1px solid #8c7356;
+}
+
+.email-subscribe input::placeholder {
+  color: var(--text);
+  opacity: .7;
+}
+
+.email-subscribe button {
+  color: var(--accent);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.email-subscribe button:hover {
+  color: var(--accent-highlight);
+  text-decoration: underline;
+}

@@ -1,0 +1,33 @@
+{{- /*
+  A one-line form for receiving the Dailies by email, by way of
+  Buttondown. It is empty unless `buttondown`, the newsletter's username
+  there, is set in the site's params. The form must be submitted by the
+  browser, not by JavaScript, since Buttondown may answer with a CAPTCHA.
+  The output has no leading or trailing newline.
+*/ -}}
+{{- with .Site.Params.buttondown -}}
+<form
+ class="email-subscribe cf tc pv4"
+ action="https://buttondown.com/api/emails/embed-subscribe/{{ . }}"
+ method="post"
+ ><label
+   for="subscribe-email"
+   >Receive each Daily by email:</label>
+  <input
+   id="subscribe-email"
+   type="email"
+   name="email"
+   placeholder="you@example.com"
+   autocomplete="email"
+   required
+   >
+  <input
+   type="hidden"
+   name="embed"
+   value="1"
+   >
+  <button
+   type="submit"
+   >Subscribe</button>
+</form>
+{{- end -}}

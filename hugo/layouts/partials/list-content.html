@@ -21,6 +21,9 @@
              >Page {{ .PageNumber }} of {{ .TotalPages }}</p>
             {{- end }}{{ end }}
           </header>
+          {{- if eq .Section "daily" }}{{ with partial "email-subscribe.html" . }}
+          {{ replace . "\n" "\n          " | safeHTML }}
+          {{- end }}{{ end }}
           {{- with .Content }}
           <div
            class="cf ph3 ph5-l pv3 pv4-l tc center measure-wide lh-copy"
