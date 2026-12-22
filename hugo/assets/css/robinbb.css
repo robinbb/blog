@@ -251,15 +251,21 @@ img {
   transform: translateY(1px);
 }
 
+/* Shown only when printed; see the rules for print below. */
+.print-only {
+  display: none;
+}
+
 /*
   Printing, and saving as PDF. Browsers leave out backgrounds but keep
   the colours of text, so the page's pale text would print on white at a
   contrast of about 1.5 to 1. Print is therefore black on white, with
-  dark blue links, followed by their addresses when they lead off the
-  site. Code loses its highlighting, whose colours are made for a dark
-  background. Only the post itself is printed: the site's header and
-  footer, the link to the Subscribe page, the tags, the related posts,
-  the pager and the form are left out.
+  dark blue links. Code loses its highlighting, whose colours are made
+  for a dark background, and is smaller, so that fewer lines wrap: a
+  command that wraps at a hyphen reads wrongly. Only the post itself is
+  printed, with its author and address: the site's header and footer, the
+  link to the Subscribe page, the tags, the related posts, the pager and
+  the form are left out.
 */
 @media print {
   :root {
@@ -284,6 +290,10 @@ img {
     display: none;
   }
 
+  .print-only {
+    display: block;
+  }
+
   body > div {
     min-height: 0;
   }
@@ -304,9 +314,8 @@ img {
     white-space: pre-wrap;
   }
 
-  #default-single-content-wrapper a[href^="http"]::after {
-    content: " (" attr(href) ")";
-    font-weight: normal;
+  pre code {
+    font-size: .75rem;
   }
 
   h1,

@@ -11,6 +11,9 @@
   A post that has been substantively updated sets `lastmod` in its front
   matter, and may set `update_note` to say what changed; the post then
   shows "Updated" with that date and note beneath its date.
+
+  When printed, the post also shows its author, unless a byline already
+  does, and its address, because the site's header is not printed.
 */ -}}
 {{- define "main" -}}
 {{- $featured_image := partial "func/GetFeaturedImage.html" . -}}
@@ -37,6 +40,9 @@
              class="f6"
              >Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2006 January 2" }}</time>{{ with .Params.update_note }}: {{ . }}{{ end }}</p>
             {{- end }}
+            <p
+             class="f6 print-only"
+             >{{ if not .Params.author }}{{ .Site.Params.author }}, {{ end }}<a href="{{ .Permalink }}">{{ .Permalink }}</a></p>
             {{- /*
               Show the reading time and word count only if `show_reading_time`
               is true in the site's params, the section's front matter or the

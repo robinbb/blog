@@ -22,24 +22,13 @@ questions to decide before anything is changed.
      with the two `NS` records that Buttondown gives, and replies sent to
      `me@robinbb.com`.
 
-2. **Make posts readable when printed.**
-   - File: `hugo/assets/css/robinbb.css`.
-   - Browsers leave out backgrounds when printing, but keep the colours
-     of text. A post therefore prints, and saves as PDF, as pale tan text
-     (`#efd1b3`) on white, a contrast of about 1.5 to 1. This was found by
-     printing a Daily to PDF from Chromium and reading the colours in the
-     file.
-   - Add rules for print (`@media print`): black text on white, dark
-     links, and no site name, sign-up form, tags, Related posts or
-     footer.
-
-3. **Consider verifying the site with Google Search Console.**
+2. **Consider verifying the site with Google Search Console.**
    - How the site fares in search cannot be measured from the outside.
      Google Search Console, and Bing Webmaster Tools, show which pages are
      indexed, the queries that bring visitors, and any crawl errors, and
      accept the sitemap. Only Robin can verify the domain.
 
-4. **Resize the two heaviest images.**
+3. **Resize the two heaviest images.**
    - `hugo/static/images/the-wayfarer.jpeg`, the illustration of "The
      Wayfarer and the Broken Blade", is 600 KB and 1,401 × 736 pixels,
      but is shown at most 512 pixels wide (1,024 on screens of high
@@ -50,7 +39,7 @@ questions to decide before anything is changed.
      Social sites prefer about 1,200 × 630 pixels, and crop its wide
      shape. Make a version of that size.
 
-5. **Proofread the published posts.**
+4. **Proofread the published posts.**
    - "What Is A Software Build System?"
      (`hugo/content/daily/2026-12-18-what-is-a-software-build-system.md`)
      has "as whole" for "as a whole".
@@ -58,7 +47,7 @@ questions to decide before anything is changed.
      and slips, not style. Fix them in place, with no notice, as
      `AGENTS.md` allows for small fixes.
 
-6. **Improve the site on phones' home screens.**
+5. **Improve the site on phones' home screens.**
    - Add an `apple-touch-icon`, a PNG of 180 × 180 pixels, in
      `hugo/layouts/partials/site-favicon.html`. Without one, an iPhone
      bookmark or home-screen shortcut shows a generic letter. Robin is to
@@ -67,11 +56,11 @@ questions to decide before anything is changed.
      so that browsers draw scrollbars and form autofill to match the dark
      page.
 
-7. **Put space between a post's date and its featured image.**
+6. **Put space between a post's date and its featured image.**
    - File: `hugo/layouts/blog/single.html`. The date sits directly on top
      of the image, as on "The Wayfarer and the Broken Blade".
 
-8. **Consider one rule for capitalising titles.**
+7. **Consider one rule for capitalising titles.**
    - Some titles capitalise short words ("What Is A Software Build
      System?", "Code Is Not An Asset", "Stories From The Real World");
      others do not ("What is Nix?", "Communication for Leaders", "They
@@ -80,7 +69,7 @@ questions to decide before anything is changed.
      short conjunctions and short prepositions in lower case. Then apply
      it to every title. Changing a title does not change its address.
 
-9. **Consider putting the spare space of short pages above the footer.**
+8. **Consider putting the spare space of short pages above the footer.**
    - File: `hugo/layouts/_default/baseof.html`. The body is a flex column
      that spreads the header, the content and the footer over the height
      of the window. A page shorter than the window therefore has empty
@@ -90,13 +79,13 @@ questions to decide before anything is changed.
      above the footer. This changes every page; Robin left it as it is on
      2026-12-22.
 
-10. **Consider keeping the descriptions of list pages to the column's
-    width.**
-    - File: `hugo/layouts/partials/list-content.html`. On a laptop, the
-      description beneath the heading of the Blog and Dailies pages spans
-      the window, while the list beneath it is one narrow column.
+9. **Consider keeping the descriptions of list pages to the column's
+   width.**
+   - File: `hugo/layouts/partials/list-content.html`. On a laptop, the
+     description beneath the heading of the Blog and Dailies pages spans
+     the window, while the list beneath it is one narrow column.
 
-11. **Consider grouping the Dailies by month.**
+10. **Consider grouping the Dailies by month.**
     - Once there are several months of Dailies, a heading for each month
       on the Dailies page could help readers to find their way. With a few
       weeks of Dailies, it would add structure without benefit.

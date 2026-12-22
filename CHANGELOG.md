@@ -5,6 +5,25 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-22
 
+- **Completed "Make posts readable when printed".**
+  - Posts printed, and saved as PDF, as pale tan text on white. Rules for
+    print (`@media print` in `hugo/assets/css/robinbb.css`) now give black
+    text on white, with dark blue links, and leave out the site's header
+    and footer, the link to the Subscribe page and its form, the tags, the
+    Related posts and the pager.
+  - A post shows its author and address beneath its date when printed
+    (`print-only` in `hugo/layouts/blog/single.html`), because the site's
+    header, which names the site, is left out. A post with a byline of its
+    own shows only the address.
+  - Code is printed smaller than on screen, so that fewer lines wrap. In
+    "Install Nix on macOS Catalina", a command had wrapped after the
+    hyphen of `-mountpoint`, and so read wrongly.
+  - Printing the address of each external link after its text was tried
+    and rejected: Robin found it unnecessary, since the links in a PDF can
+    still be followed. On paper, the addresses are not shown.
+  - Checked by printing posts, a list and ordinary pages to PDF from
+    Chrome.
+
 - **Completed "Launch the email newsletter for the Dailies", but for its
   sending domain, and the writing "Write a post announcing the email
   newsletter".**
