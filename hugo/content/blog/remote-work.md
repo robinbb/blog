@@ -30,8 +30,8 @@ Tips:
   - Consider a separate work space with closed door.
   - Discuss the importance of this with family and partner.
   - Coach children to understand this fundamental new life skill.
-  - Create a physical environment which supports this - closed doors, signs,
-    posted schedules, disabled messaging, asynchronous messages.
+  - Create a physical environment which supports this --- closed doors,
+    signs, posted schedules, disabled messaging, asynchronous messages.
 
 - Decide how you will maintain existing relationships that were previously
   assisted by an office.

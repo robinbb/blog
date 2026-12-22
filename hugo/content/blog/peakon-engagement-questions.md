@@ -102,7 +102,7 @@ environment contributes positively to my ability to do my job."
 ## Freedom Of Opinions
 
 As social creatures, we human beings desire to belong to a group. We do not
-feel like we belong to a group if we cannot be ourselves - to express our
+feel like we belong to a group if we cannot be ourselves --- to express our
 opinions. Also, we desire to be safe. We do not feel psychologically safe if
 we are unable to express our opinions.
 
@@ -113,15 +113,15 @@ welcome opinions different from their own". This latter question gets more
 to the issue of psychological safety than the main driver question.
 
 Peakon's main driver question is directly analogous to Gallup's less formally
-phrased Q07 - "In ${companyName}, my opinions seem to count."
+phrased Q07 --- "In ${companyName}, my opinions seem to count."
 
 ## Goal-Setting
 
 Peakon asks the employee to what degree they agree with the statemest "At work,
 I know what I'm expected to deliver."
 
-This statement is similar to Gallup's Q01 - "I know what ${companyName} expects
-of me."
+This statement is similar to Gallup's Q01 --- "I know what ${companyName}
+expects of me."
 
 There are subtle differences in these statements. The Peakon statement implies
 that there are _deliverables_. The Gallup statement does not, suggesting that
@@ -137,11 +137,11 @@ Gallup's equivalent is Q12 "This last year, I have had opportunities to learn
 and grow due to ${companyName}."
 
 Significantly, Gallup has a second related metric which presumably gives signal
-about engagement that is not wholly delivered by Q12 - it is Q11: "In the last
-6 months, someone in ${companyName} has talked to me about my progress at
-${companyName}."
+about engagement that is not wholly delivered by Q12 --- it is Q11: "In the
+last 6 months, someone in ${companyName} has talked to me about my progress
+at ${companyName}."
 
-There is a third metric collected by Gallup's Q06 - "someone from
+There is a third metric collected by Gallup's Q06 --- "someone from
 ${companyName} encourages my development." This also is related to growth.
 
 So, it appears that Gallup believes that engagement requires not only that
@@ -166,9 +166,9 @@ not need to come from the manager, while Peakon is indicating that it does.
 
 Peakon's "The work I do is meaningful to me."
 
-Closest analogue is Q03 - "For ${companyName}, I have the opportunity to do
-what I do best every day." That is to say, there is no good analogue for this
-Peakon statement in the Gallup Q12.
+Closest analogue is Q03 --- "For ${companyName}, I have the opportunity to
+do what I do best every day." That is to say, there is no good analogue for
+this Peakon statement in the Gallup Q12.
 
 ## Organisational Fit
 
@@ -290,7 +290,7 @@ My suggested new phrasing is:
 
 In this question, the concept of "materials" does not apply to software
 teams. The analogue for material, in the context of software teams, is
-information - credentials, access, permissions. Subscriptions to
+information --- credentials, access, permissions. Subscriptions to
 software-as-a-service are often required for software team members to do
 their jobs.
 
@@ -312,14 +312,14 @@ occur at the office? What if "what I do best" is done at the office, but the
 company didn't actually want me doing that work?
 
 Here is a phrasing that corrects the ambiguity that has arisen due to changing
-context - work-from-home, side hustles, and millennial work habits:
+context --- work-from-home, side hustles, and millennial work habits:
 
   > For ${companyName}, I have the opportunity to do what I do best every day.
 
 ## Q04
 
-This question leaves open an opportunity for improvement - making it about the
-company or organization. My suggested phrasing:
+This question leaves open an opportunity for improvement --- making it about
+the company or organization. My suggested phrasing:
 
   > In the last week, I have received recognition or praise for doing good work
   > for ${companyName}.

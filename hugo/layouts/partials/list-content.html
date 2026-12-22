@@ -10,11 +10,11 @@
          ><header
            ><h1
              class="tc lh-title mt0 mb1"
-             >{{ .Title }}</h1>
+             >{{ .Title | markdownify }}</h1>
             {{- with .Description }}
             <p
              class="tc mv0"
-             >{{ . }}</p>
+             >{{ . | markdownify }}</p>
             {{- end }}
             {{- with .Paginator }}{{ if gt .PageNumber 1 }}
             <p

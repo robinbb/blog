@@ -28,7 +28,7 @@ on all of the behaviours, or worse.
 
 I have seen managers, leaders, and coaches bombard their team members with
 criticism. I have made this mistake myself and learned from 2 decades of
-coaching - it doesn't work.
+coaching --- it doesn't work.
 
 Here are some things that can go wrong when you deliver too much advice in a
 coaching session:

@@ -30,5 +30,5 @@ necessarily agreeing. ... It's not about liking or sympathy in any way."
 ## More
 
 - [Never Split The Difference | Chris Voss |
-  TEDxUniversityofNevada](https://www.youtube.com/watch?v=MjhDkNmtjy0) -
+  TEDxUniversityofNevada](https://www.youtube.com/watch?v=MjhDkNmtjy0) ---
   YouTube video.

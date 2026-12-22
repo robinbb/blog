@@ -3,8 +3,9 @@
   with the page, or with (dict "page" $page "level" 2) to give its heading
   a level other than the default, 3. The output has no leading or
   trailing newline. The description is set in the font of a post's text,
-  of which it is a sample, and passed through markdownify, which gives it
-  the typographic quotation marks and apostrophes of the post's text.
+  of which it is a sample. Like every title and description that the
+  templates show, both pass through markdownify, which gives them the
+  typographic quotation marks and apostrophes of a post's text.
 */}}
 {{- $page := . }}
 {{- $level := 3 }}
@@ -17,9 +18,9 @@
  class="nested-copy-line-height"
  >
   {{- if eq $level 2 }}
-  <h2 class="summary-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  <h2 class="summary-title"><a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></h2>
   {{- else }}
-  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  <h3><a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></h3>
   {{- end }}
   {{- if not .Date.IsZero }}
   <time

@@ -30,9 +30,10 @@ CI/CD pipeline YAML files, your Kubernetes configuration, your AWS credentials,
 your Python testing code, your Pulumi cloud configuration code, your AI model
 choices, your AI inference provider, and more. It is a *system* of software.
 
-Your software build pipeline, as whole, may also include actions by humans -
-approving merge requests, verifying Terraform plans, pressing the "deploy"
-button, manually copying OCI images, manually changing DNS routes, and so on.
+Your software build pipeline, as whole, may also include actions by
+humans --- approving merge requests, verifying Terraform plans, pressing the
+"deploy" button, manually copying OCI images, manually changing DNS routes,
+and so on.
 
 Though these human actions are part of the delivery pipeline, I exclude these
 things from my definition of "software build system". However, here in this

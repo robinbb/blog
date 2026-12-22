@@ -13,7 +13,7 @@ It makes sense to evaluate the 4 DORA metrics. Start with the change lead time.
 
 Here's a good way to quickly assess the minimum change lead time.
 
-Pick a trivially correct change that you can implement - say, a wording
+Pick a trivially correct change that you can implement --- say, a wording
 improvement on a web app. Make the merge request (pull request) yourself, and
 see how long it takes for the change to end up in production.
 

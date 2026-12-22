@@ -33,9 +33,9 @@ Era"](https://web.archive.org/web/20220813052005/https://skillsmatter.com/skills
 
 Leadership is the practice of social influence. Anyone can lead; team
 leadership is not restricted to the nominated leaders. This article is for
-members of software teams; it aims to inform all team stakeholders - engineers,
-designers, product owners, and, yes, designated managers. I give the new
-essential work-from-home leadership practices.
+members of software teams; it aims to inform all team stakeholders ---
+engineers, designers, product owners, and, yes, designated managers. I give
+the new essential work-from-home leadership practices.
 
 There is a 2-part context for understanding the new essential leadership
 techniques. The first part of the context is understanding the new normal state
@@ -95,10 +95,11 @@ environment.
 ### Recognize What Was Previously Communicated With Body Language
 
 It is very easy to be oblivious to what is being communicated with body
-language. The new communication media used after the transition to WFH - chat,
-forum posts, email, audio calls - do not give body language signals. Now that
-body language is not a communication signal that you are getting, the quality
-of your communication risks dropping. Consider the following, for example:
+language. The new communication media used after the transition to WFH ---
+chat, forum posts, email, audio calls --- do not give body language signals.
+Now that body language is not a communication signal that you are getting,
+the quality of your communication risks dropping. Consider the following,
+for example:
 
 - Nodding in approval, or lack thereof, when seeking buy-in.
 - Smiling when presented with a proposed course of action.

@@ -58,7 +58,7 @@ Outcomes:
 
 Agile practice of daily standup meeting accomplishes (1). Also, the
 Basecamp-led practice of weekly checkins ("What did you accomplish this
-week?" - get ref.)
+week?" --- get ref.)
 
 References:
 

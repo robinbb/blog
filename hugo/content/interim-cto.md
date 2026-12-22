@@ -1,5 +1,5 @@
 ---
-title: "Robin Bate Boerop - Interim CTO"
+title: "Robin Bate Boerop — Interim CTO"
 description: >-
   Robin Bate Boerop, interim CTO: hands-on software development leadership
   that makes winning teams, while you recruit a permanent CTO.

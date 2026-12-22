@@ -63,6 +63,10 @@ of the site, its layout and its build, read `README.md`.
   ```
 
   The `<head>` keeps one tag per line.
+- In the `<body>`, show text from front matter, such as titles and
+  descriptions, through `markdownify`, so that it gets the typographic
+  quotation marks and apostrophes of a post's text. Leave it plain in the
+  `<head>`, the feeds and the structured data, which machines read.
 - Every template follows these rules; keep it so.
 - After changing a template, run `./build` and check the diff of
   `public/` for stray whitespace.
@@ -89,6 +93,10 @@ of the site, its layout and its build, read `README.md`.
 - A post with a `featured_image` should also set `featured_image_alt` to
   a description of the image. Without it the image gets `alt=""`, which
   marks it as decorative.
+- Write a dash as an em dash, with a space on each side, never as a
+  spaced hyphen. In Markdown text, write it as `---`, which Hugo renders
+  as an em dash. In front matter, where Hugo does not convert it, write
+  the em dash itself (`—`).
 
 ## To-do List and Change Log
 

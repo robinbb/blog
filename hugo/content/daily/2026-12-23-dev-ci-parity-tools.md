@@ -10,8 +10,8 @@ tags:
 To assist with creating dev/CI parity, here are pointers to 5 different
 software tools that can help.
 
-Each addresses the concern of software configuration - how to ensure that the
-developer machines are configured as the CI machines are configured.
+Each addresses the concern of software configuration --- how to ensure that
+the developer machines are configured as the CI machines are configured.
 
 1. [Docker](https://www.docker.com/)
 2. [Nix](https://nixos.org/)

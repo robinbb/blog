@@ -24,7 +24,7 @@
    class="pa0 nested-list-reset list"
    >
   {{- range . }}
-    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    <li><a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></li>
   {{- end }}
   </ul>
 </aside>

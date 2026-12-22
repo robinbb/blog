@@ -71,7 +71,7 @@ not the customers!
 Having a strong, engaged team is more important than your relationship with
 your investors.
 
-Investors aren't the lifeline to funds that you think they are - not your
+Investors aren't the lifeline to funds that you think they are --- not your
 particular investors, anyway. Investors invest based on the reasonableness
 of the investment opportunity. If you make it reasonable to invest in your
 company, you will be able to find investors. So, if you have problems with

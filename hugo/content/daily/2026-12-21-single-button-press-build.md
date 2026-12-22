@@ -1,7 +1,7 @@
 ---
 title: "Single Button Press Build"
 description: >-
-  Anyone should be able to build your software with one obvious command -
+  Anyone should be able to build your software with one obvious command —
   the "button". If they cannot, your team pays for it in change lead time.
 tags:
 - daily

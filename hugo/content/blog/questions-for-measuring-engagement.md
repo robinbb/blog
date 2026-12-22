@@ -68,7 +68,7 @@ My suggested new phrasing is:
 
 In this question, the concept of "materials" does not apply to software
 teams. The analogue for material, in the context of software teams, is
-information - credentials, access, permissions. Subscriptions to
+information --- credentials, access, permissions. Subscriptions to
 software-as-a-service are often required for software team members to do
 their jobs.
 
@@ -90,14 +90,14 @@ occur at the office? What if "what I do best" is done at the office, but the
 company didn't actually want me doing that work?
 
 Here is a phrasing that corrects the ambiguity that has arisen due to changing
-context - work-from-home, side hustles, and millennial work habits:
+context --- work-from-home, side hustles, and millennial work habits:
 
   > For ${companyName}, I have the opportunity to do what I do best every day.
 
 ## Q04
 
-This question leaves open an opportunity for improvement - making it about the
-company or organization. My suggested phrasing:
+This question leaves open an opportunity for improvement --- making it about
+the company or organization. My suggested phrasing:
 
   > In the last week, I have received recognition or praise for doing good work
   > for ${companyName}.

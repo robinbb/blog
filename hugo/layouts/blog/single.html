@@ -23,7 +23,7 @@
          ><header
            ><h1
              class="lh-title"
-             >{{ .Title }}</h1>
+             >{{ .Title | markdownify }}</h1>
             {{- with .Params.author }}
             <p
              class="tracked"

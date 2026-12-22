@@ -44,7 +44,7 @@ necessitated by a production incident. A lower proportion means a more
 reliable pipeline, again.
 
 Note that these proven reliable predictors of organizational performance for
-software teams all require things of the delivery pipeline - that it be
+software teams all require things of the delivery pipeline --- that it be
 efficient, responsive, reliable, and healthy.
 
 The software delivery pipeline is both process and software. The software

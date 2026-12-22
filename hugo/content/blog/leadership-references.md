@@ -46,7 +46,7 @@ This is my useful list of resources and readings about leadership.
 ## Twitter
 
 [@EntryLevelRebel](https://twitter.com/EntryLevelRebel) (Jessica Stillman,
-"Inc.") - Career development, leadership, happiness.
+"Inc.") --- Career development, leadership, happiness.
 
 ## Videos
 
