@@ -6,11 +6,11 @@ description: >-
 type: page
 ---
 
-Each day I write a short post on how to make software better: software
-delivery, build systems, leading software teams, and AI-assisted software
-development. These are the [Dailies](/daily/).
+A short email each day, for software leaders, on a better way to make
+software: software delivery, build systems, leading software teams, and
+AI-assisted software development.
 
-## By Email
+Yes, daily. Each takes a minute or two to read.
 
 {{< subscribe-form >}}
 

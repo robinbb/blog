@@ -33,6 +33,14 @@ Completed items from `TODO.md`, newest first, with what changed and why.
   - The page's promise, "I will send you nothing but the Dailies, and I
     will never sell or share your address", is a commitment that Robin
     made on 2026-12-22.
+  - The page's order follows Jonathan Stark's page for his daily email:
+    a short pitch, a line meeting the objection to "daily" ("Each takes a
+    minute or two to read", true while the Dailies stay under about 400
+    words), the form, and "Not sure? Read the Dailies first →" beneath it.
+    The terms follow the form, for readers who hesitate. Robin did not
+    take up a button naming the benefit, or a form at the end of each
+    Daily in place of the link; a banner on every page was advised
+    against. Testimonials wait until readers give leave to quote them.
   - Not done: a stylesheet (XSL) to show the feeds as readable pages in a
     browser. It is left until readers ask for it.
 

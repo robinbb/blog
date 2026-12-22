@@ -1,10 +1,11 @@
 {{- /*
   A one-line form for receiving the Dailies by email, by way of
   Buttondown, for the Subscribe page (by way of the shortcode
-  subscribe-form). It is empty unless `buttondown`, the newsletter's
-  username there, is set in the site's params. The form must be submitted
-  by the browser, not by JavaScript, since Buttondown may answer with a
-  CAPTCHA. The output has no leading or trailing newline.
+  subscribe-form), ending with a link to the Dailies for readers who
+  would like to sample them first. It is empty unless `buttondown`, the
+  newsletter's username there, is set in the site's params. The form must
+  be submitted by the browser, not by JavaScript, since Buttondown may
+  answer with a CAPTCHA. The output has no leading or trailing newline.
 */ -}}
 {{- with .Site.Params.buttondown -}}
 <form
@@ -30,5 +31,12 @@
   <button
    type="submit"
    >Subscribe</button>
+  {{- with site.GetPage "/daily" }}
+  <p
+   class="mt3 mb0"
+   >Not sure? <a
+     href="{{ .RelPermalink }}"
+     >Read the Dailies first&nbsp;&rarr;</a></p>
+  {{- end }}
 </form>
 {{- end -}}
