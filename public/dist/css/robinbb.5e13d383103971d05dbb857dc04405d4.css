@@ -462,3 +462,75 @@ img {
 .email-subscribe button:active {
   transform: translateY(1px);
 }
+
+/*
+  Printing, and saving as PDF. Browsers leave out backgrounds but keep
+  the colours of text, so the page's pale text would print on white at a
+  contrast of about 1.5 to 1. Print is therefore black on white, with
+  dark blue links, followed by their addresses when they lead off the
+  site. Code loses its highlighting, whose colours are made for a dark
+  background. Only the post itself is printed: the site's header and
+  footer, the link to the Subscribe page, the tags, the related posts,
+  the pager and the form are left out.
+*/
+@media print {
+  :root {
+    --accent: #1a4f8a;
+    --accent-highlight: #1a4f8a;
+    --background: #fff;
+    --text: #000;
+  }
+
+  @page {
+    margin: 2cm;
+  }
+
+  body > div > header,
+  body > div > div[aria-hidden="true"],
+  body > div > footer,
+  article > p.tc,
+  nav[aria-label="Tags"],
+  aside[aria-labelledby="related-posts-heading"],
+  .pagination,
+  .email-subscribe {
+    display: none;
+  }
+
+  body > div {
+    min-height: 0;
+  }
+
+  article {
+    max-width: none;
+    padding: 0;
+  }
+
+  pre,
+  pre * {
+    background: transparent !important;
+    color: #000 !important;
+  }
+
+  pre {
+    overflow: visible;
+    white-space: pre-wrap;
+  }
+
+  #default-single-content-wrapper a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-weight: normal;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  img,
+  pre,
+  blockquote,
+  li {
+    break-inside: avoid;
+  }
+}
