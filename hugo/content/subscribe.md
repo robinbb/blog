@@ -1,5 +1,5 @@
 ---
-title: "Subscribe to the Dailies"
+title: "Subscribe"
 description: >-
   Receive Robin Bate Boerop's daily writings on making software better by
   email, free and without tracking, or follow them by RSS.
