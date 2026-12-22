@@ -5,6 +5,13 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-22
 
+- **Completed "Put space between a post's date and its featured image".**
+  - The date sat directly on top of the image, as on "The Wayfarer and the
+    Broken Blade". The image now has the same margin above it as below it,
+    1rem (`mv3` in place of `mb3`, in `hugo/layouts/blog/single.html`).
+    Where a post has an "Updated" note between the two, the margins
+    overlap rather than add up.
+
 - **Completed "Make posts readable when printed".**
   - Posts printed, and saved as PDF, as pale tan text on white. Rules for
     print (`@media print` in `hugo/assets/css/robinbb.css`) now give black

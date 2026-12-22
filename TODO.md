@@ -56,11 +56,7 @@ questions to decide before anything is changed.
      so that browsers draw scrollbars and form autofill to match the dark
      page.
 
-6. **Put space between a post's date and its featured image.**
-   - File: `hugo/layouts/blog/single.html`. The date sits directly on top
-     of the image, as on "The Wayfarer and the Broken Blade".
-
-7. **Consider one rule for capitalising titles.**
+6. **Consider one rule for capitalising titles.**
    - Some titles capitalise short words ("What Is A Software Build
      System?", "Code Is Not An Asset", "Stories From The Real World");
      others do not ("What is Nix?", "Communication for Leaders", "They
@@ -69,7 +65,7 @@ questions to decide before anything is changed.
      short conjunctions and short prepositions in lower case. Then apply
      it to every title. Changing a title does not change its address.
 
-8. **Consider putting the spare space of short pages above the footer.**
+7. **Consider putting the spare space of short pages above the footer.**
    - File: `hugo/layouts/_default/baseof.html`. The body is a flex column
      that spreads the header, the content and the footer over the height
      of the window. A page shorter than the window therefore has empty
@@ -79,16 +75,16 @@ questions to decide before anything is changed.
      above the footer. This changes every page; Robin left it as it is on
      2026-12-22.
 
-9. **Consider keeping the descriptions of list pages to the column's
+8. **Consider keeping the descriptions of list pages to the column's
    width.**
    - File: `hugo/layouts/partials/list-content.html`. On a laptop, the
      description beneath the heading of the Blog and Dailies pages spans
      the window, while the list beneath it is one narrow column.
 
-10. **Consider grouping the Dailies by month.**
-    - Once there are several months of Dailies, a heading for each month
-      on the Dailies page could help readers to find their way. With a few
-      weeks of Dailies, it would add structure without benefit.
+9. **Consider grouping the Dailies by month.**
+   - Once there are several months of Dailies, a heading for each month
+     on the Dailies page could help readers to find their way. With a few
+     weeks of Dailies, it would add structure without benefit.
 
 ## Writings
 
