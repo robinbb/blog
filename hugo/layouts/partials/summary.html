@@ -3,7 +3,8 @@
   with the page, or with (dict "page" $page "level" 2) to give its heading
   a level other than the default, 3. The output has no leading or
   trailing newline. The description is set in the font of a post's text,
-  of which it is a sample.
+  of which it is a sample, and passed through markdownify, which gives it
+  the typographic quotation marks and apostrophes of the post's text.
 */}}
 {{- $page := . }}
 {{- $level := 3 }}
@@ -29,7 +30,7 @@
   {{- with .Description }}
   <p
    class="summary-description"
-   >{{ . }}</p>
+   >{{ . | markdownify }}</p>
   {{- end }}
 </article>
 {{- end -}}
