@@ -1,8 +1,9 @@
 {{- /*
   The list of pages in a section, headed by the section's title and
-  description. Its indentation continues that of the <main> element in
-  _default/baseof.html. The rendered Markdown (.Content) is left as it
-  is, because re-indenting it would change the contents of <pre> blocks.
+  description, in a single column as wide as a post's. Its indentation
+  continues that of the <main> element in _default/baseof.html. The
+  rendered Markdown (.Content) is left as it is, because re-indenting it
+  would change the contents of <pre> blocks.
 */ -}}
 <div
          class="pa3 nested-copy-line-height nested-img"
@@ -31,11 +32,11 @@
           {{- end }}
           {{- with .Paginator.Pages }}
           <ul
-           class="flex-ns flex-wrap justify-between list pl0 mt4 mt5-l mb0"
+           class="summary-list center list pl0 mt4 mb0"
            >
             {{- range . }}
             <li
-             class="relative w-100 w-30-l mb3"
+             class="summary-item"
              >{{ replace (partial "summary.html" (dict "page" . "level" 2)) "\n" "\n              " | safeHTML }}
             </li>
             {{- end }}

@@ -2,7 +2,8 @@
   A summary of one page, as an <article>, for a list of pages. Call it
   with the page, or with (dict "page" $page "level" 2) to give its heading
   a level other than the default, 3. The output has no leading or
-  trailing newline.
+  trailing newline. The description is set in the font of a post's text,
+  of which it is a sample.
 */}}
 {{- $page := . }}
 {{- $level := 3 }}
@@ -12,7 +13,7 @@
 {{- end }}
 {{- with $page -}}
 <article
- class="b--gray relative w-100 nested-copy-line-height overflow-hidden"
+ class="nested-copy-line-height"
  >
   {{- if eq $level 2 }}
   <h2 class="summary-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
@@ -26,7 +27,9 @@
    >{{ .Date.Format "2006 January 2" }}</time>
   {{- end }}
   {{- with .Description }}
-  <p>{{ . }}</p>
+  <p
+   class="summary-description"
+   >{{ . }}</p>
   {{- end }}
 </article>
 {{- end -}}

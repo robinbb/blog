@@ -1,7 +1,7 @@
 {{- /*
-  The page for one tag: the pages that have it, then a link to the tag
-  index. Its indentation continues that of the <main> element in
-  _default/baseof.html.
+  The page for one tag: the pages that have it, in a single column as
+  wide as a post's, then a link to the tag index. Its indentation
+  continues that of the <main> element in _default/baseof.html.
 */ -}}
 {{- define "main" -}}
 <div
@@ -22,11 +22,11 @@
            >{{ . }}</div>
           {{- end }}
           <ul
-           class="flex-ns flex-wrap justify-around list pl0 mt4 mb0"
+           class="summary-list center list pl0 mt4 mb0"
            >
             {{- range .Pages }}
             <li
-             class="relative w-100 w-30-l mb3"
+             class="summary-item"
              >{{ replace (partial "summary.html" (dict "page" . "level" 2)) "\n" "\n              " | safeHTML }}
             </li>
             {{- end }}
