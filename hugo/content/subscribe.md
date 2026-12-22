@@ -24,4 +24,4 @@ Yes, daily. Really.
 
 If you prefer a feed reader, follow the [Dailies' feed](/daily/index.xml).
 
-My longer articles, has [its own feed](/blog/index.xml).
+My longer articles have [their own feed](/blog/index.xml).
