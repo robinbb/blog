@@ -22,7 +22,7 @@
              >Page {{ .PageNumber }} of {{ .TotalPages }}</p>
             {{- end }}{{ end }}
           </header>
-          {{- if eq .Section "daily" }}{{ with partial "email-subscribe.html" . }}
+          {{- if eq .Section "daily" }}{{ with partial "subscribe-link.html" . }}
           {{ replace . "\n" "\n          " | safeHTML }}
           {{- end }}{{ end }}
           {{- with .Content }}

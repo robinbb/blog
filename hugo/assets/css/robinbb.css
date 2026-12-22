@@ -205,8 +205,8 @@ img {
 
 /*
   The form for receiving the Dailies by email
-  (partials/email-subscribe.html): a line of text, with an underlined
-  field and a button drawn as a link.
+  (partials/email-subscribe.html), on the Subscribe page: a line of text,
+  with an underlined field and a button drawn as a link.
 */
 .email-subscribe input,
 .email-subscribe button {

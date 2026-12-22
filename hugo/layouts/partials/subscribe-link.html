@@ -1,0 +1,15 @@
+{{- /*
+  A link to the Subscribe page, at the end of a Daily and beneath the
+  heading of the Dailies' list page. At the end of a Daily it has a rule
+  above it, like those above the tags and the related posts; on the list
+  page, which has no such rules, it has none. It is empty unless the
+  Subscribe page exists. The output has no leading or trailing newline.
+*/ -}}
+{{- $page := . -}}
+{{- with site.GetPage "/subscribe" -}}
+<p
+ class="tc mv0 {{ if $page.IsPage }}bt b--gray pv3{{ else }}pv4{{ end }}"
+ ><a
+   href="{{ .RelPermalink }}"
+   >Receive Robin’s daily email newsletter&nbsp;&rarr;</a></p>
+{{- end -}}

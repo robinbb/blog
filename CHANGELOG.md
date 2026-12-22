@@ -3,6 +3,39 @@
 Completed items from `TODO.md`, newest first, with what changed and why.
 `AGENTS.md` explains how to manage this file.
 
+## 2026-12-22
+
+- **Completed "Give ordinary pages the posts' column width".**
+  - The pages that are not posts or lists (the home page, Contact,
+    Interim CTO, Results, Talks, Subscribe and the others) were 48rem wide
+    (`mw7`), about 100 characters to a line of Lora on a laptop. They now
+    have the posts' width, 34em (`measure-wide`), in
+    `hugo/layouts/partials/single-content.html`, so that the whole site is
+    one column. The unused `cf` (clearfix) went with the old width, since
+    nothing in these pages floats.
+
+- **Completed "Add feed links to the list pages", with a Subscribe
+  page.**
+  - The form for subscribing to the Dailies by email, which had stood at
+    the end of each Daily and beneath the heading of the Dailies page,
+    moved to a new Subscribe page (`hugo/content/subscribe.md`, at
+    `/subscribe/`), by way of a shortcode (`subscribe-form`). In its
+    place, a link reads "Receive Robin’s daily email newsletter →"
+    (`hugo/layouts/partials/subscribe-link.html`). Robin chose this
+    because a link is subtler than a form, and because one page, with an
+    address to share, can explain the terms: delivery, cost,
+    confirmation, no tracking, no spam and unsubscribing. That the extra
+    click may lose some sign-ups was accepted.
+  - The page links both feeds, the Dailies' and the Blog's, and the
+    footer gained a "Subscribe" entry, between Dailies and Contact. An
+    RSS icon among the footer's icons was rejected: those icons are ways
+    to reach Robin, and one icon could link to only one of the two feeds.
+  - The page's promise, "I will send you nothing but the Dailies, and I
+    will never sell or share your address", is a commitment that Robin
+    made on 2026-12-22.
+  - Not done: a stylesheet (XSL) to show the feeds as readable pages in a
+    browser. It is left until readers ask for it.
+
 ## 2026-12-18
 
 - **Closed "Consider the minor points" and "Consider the site's

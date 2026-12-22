@@ -7,8 +7,17 @@
     <language>en-US</language>
     <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
     <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 -0700</lastBuildDate>
     <atom:link href="https://robinbb.com/daily/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Dailies, by Email</title>
+      <link>https://robinbb.com/daily/the-dailies-by-email/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0700</pubDate>
+      <author>me@robinbb.com (Robin Bate Boerop)</author>
+      <guid>https://robinbb.com/daily/the-dailies-by-email/</guid>
+      <description>My daily writings about a better way to make software can now come to you by email: each post in full, free, with no tracking.</description>
+      <content:encoded>&lt;p&gt;You can now receive these daily writings by email.&lt;/p&gt;&#xA;&lt;p&gt;Each new post comes to your inbox shortly after I publish it. You get the&#xA;whole post, not a teaser, so you can read it where you are. It is free, and&#xA;I do not track what you open or click.&lt;/p&gt;&#xA;&lt;p&gt;The subjects: software delivery, build systems, leading software teams,&#xA;project management, continuous delivery, software engineering management,&#xA;and AI-assisted software development.&lt;/p&gt;&#xA;&lt;p&gt;To subscribe, visit the &lt;a href=&#34;https://robinbb.com/subscribe/&#34;&gt;Subscribe page&lt;/a&gt;. It says what you get,&#xA;and offers an RSS feed instead, if you prefer one.&lt;/p&gt;&#xA;</content:encoded>
+    </item>
     <item>
       <title>Single Button Press Build</title>
       <link>https://robinbb.com/daily/single-button-press-build/</link>

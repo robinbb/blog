@@ -1,22 +1,19 @@
 {{- /*
   A one-line form for receiving the Dailies by email, by way of
-  Buttondown. At the end of a Daily it has a rule above it, like those
-  above the tags and the related posts; on the Dailies' list page, which
-  has no such rules, it has none. It is empty unless `buttondown`, the
-  newsletter's username there, is set in the site's params. The form must
-  be submitted by the browser, not by JavaScript, since Buttondown may
-  answer with a CAPTCHA.
-  The output has no leading or trailing newline.
+  Buttondown, for the Subscribe page (by way of the shortcode
+  subscribe-form). It is empty unless `buttondown`, the newsletter's
+  username there, is set in the site's params. The form must be submitted
+  by the browser, not by JavaScript, since Buttondown may answer with a
+  CAPTCHA. The output has no leading or trailing newline.
 */ -}}
-{{- $page := . -}}
 {{- with .Site.Params.buttondown -}}
 <form
- class="email-subscribe tc {{ if $page.IsPage }}bt b--gray pv3{{ else }}pv4{{ end }}"
+ class="email-subscribe tc pv3"
  action="https://buttondown.com/api/emails/embed-subscribe/{{ . }}"
  method="post"
  ><label
    for="subscribe-email"
-   >Receive Robin’s daily email newsletter:</label>
+   >Email address:</label>
   <input
    id="subscribe-email"
    type="email"

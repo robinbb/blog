@@ -1,6 +1,7 @@
 {{- /*
-  A page other than a blog post. Its indentation continues that of the
-  <main> element in _default/baseof.html. The rendered Markdown
+  A page other than a blog post, in a single column as wide as a post's.
+  Its indentation continues that of the <main> element in
+  _default/baseof.html. The rendered Markdown
   (.Content) is left as it is, apart from a final newline, because
   re-indenting it would change the contents of <pre> blocks.
 
@@ -9,7 +10,7 @@
   only two short lines.
 */ -}}
 <article
-         class="cf pa3 center mw7"
+         class="pa3 center measure-wide"
          ><header
            ><h1
              class="tc lh-title mt0 mb1"

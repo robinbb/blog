@@ -1,12 +1,12 @@
 {{- /*
   A blog post, in a single column: the header, holding the title, the date
-  and any featured image, then the text, the form for subscribing to the
-  Dailies (on a Daily only), the tags, and the related posts. The column
-  has the same layout at every screen width; on wider screens it is only
-  centred and kept to a readable width. Its indentation continues that of
-  the <main> element in _default/baseof.html. The rendered Markdown
-  (.Content) is left as it is, apart from a final newline, because
-  re-indenting it would change the contents of <pre> blocks.
+  and any featured image, then the text, a link to the Subscribe page (on
+  a Daily only), the tags, and the related posts. The column has the same
+  layout at every screen width; on wider screens it is only centred and
+  kept to a readable width. Its indentation continues that of the <main>
+  element in _default/baseof.html. The rendered Markdown (.Content) is
+  left as it is, apart from a final newline, because re-indenting it would
+  change the contents of <pre> blocks.
 
   A post that has been substantively updated sets `lastmod` in its front
   matter, and may set `update_note` to say what changed; the post then
@@ -67,7 +67,7 @@
            id="default-single-content-wrapper"
            class="nested-copy-line-height lh-copy nested-links nested-img"
            >{{ strings.TrimRight "\n" .Content | safeHTML }}</div>
-          {{- if eq .Section "daily" }}{{ with partial "email-subscribe.html" . }}
+          {{- if eq .Section "daily" }}{{ with partial "subscribe-link.html" . }}
           {{ replace . "\n" "\n          " | safeHTML }}
           {{- end }}{{ end }}
           {{- with .Params.tags }}
