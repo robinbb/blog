@@ -1,8 +1,12 @@
 {{- /*
-  A blog post. Its indentation continues that of the <main> element in
-  _default/baseof.html. The rendered Markdown (.Content) is left as it is,
-  apart from a final newline, because re-indenting it would change the
-  contents of <pre> blocks.
+  A blog post, in a single column: the header, holding the title, the date
+  and any featured image, then the text, the tags, and the related posts.
+  The column has the same layout at every screen width; on wider screens
+  it is only centred and kept to a readable width. Its indentation
+  continues that of the <main> element in _default/baseof.html. The
+  rendered Markdown (.Content) is left as it is, apart from a final
+  newline, because re-indenting it would change the contents of <pre>
+  blocks.
 
   A post that has been substantively updated sets `lastmod` in its front
   matter, and may set `update_note` to say what changed; the post then
@@ -15,9 +19,8 @@
 {{- with $featured_image }}{{ $path := path.Join "static" . }}{{ if fileExists $path }}{{ $featured_config = imageConfig $path }}{{ end }}{{ end -}}
 {{- $section := .Site.GetPage "section" .Section -}}
 <article
-         class="cf pa3 center mw9"
+         class="pa3 center measure-wide"
          ><header
-           class="fn fl-l w-50-l pr3-l"
            ><h1
              class="lh-title"
              >{{ .Title }}</h1>
@@ -62,11 +65,11 @@
           </header>
           <div
            id="default-single-content-wrapper"
-           class="fn fl-l w-50-l nested-copy-line-height lh-copy nested-links nested-img"
+           class="nested-copy-line-height lh-copy nested-links nested-img"
            >{{ strings.TrimRight "\n" .Content | safeHTML }}</div>
           {{- with .Params.tags }}
           <footer
-           class="fn fl-l w-50-l pr3-l tr"
+           class="tr"
            >{{ replace (partial "tags.html" $) "\n" "\n            " | safeHTML }}
           </footer>
           {{- end }}
