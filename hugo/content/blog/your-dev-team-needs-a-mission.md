@@ -42,8 +42,8 @@ you continue to expend serious budget on the continued development of your
 company’s new software product, elongating the timeframe for sales? The right
 answer can only come from a clarified team mission.
 
-If your team’s mission is to develop a software product to compete with that
-of the already-existing product, regardless of timeline, then you should
+If your team’s mission is to develop a software product to compete with
+the already-existing product, regardless of timeline, then you should
 continue with development. If your team’s mission is to solve your
 customers’ problems expeditiously and to make sales as soon as possible,
 then you should grow your team’s expertise in the competing company’s

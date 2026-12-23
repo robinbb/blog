@@ -18,7 +18,7 @@ achievable.
 
 <!--more-->
 
-The goals ought to result from a negotiaton with the software team.
+The goals ought to result from a negotiation with the software team.
 
 I have been a part of teams where the goals were dictated by upper management.
 This is a big mistake. Upper management is too disconnected from the software

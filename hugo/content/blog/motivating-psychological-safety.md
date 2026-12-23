@@ -36,7 +36,7 @@ of factors affecting team performance
 (The results are described in a [_New York Times_ article](https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html).)
 This research is especially compelling for software team leaders, as it deals
 not merely with knowledge workers generally, but with software teams
-specifically. Google’s novel research is also compelling by its data-driven
+specifically. Google’s novel research is also compelling for its data-driven
 ethos.
 
 Google maintains a website with [guides on team effectiveness](https://rework.withgoogle.com/guides/understanding-team-effectiveness/).

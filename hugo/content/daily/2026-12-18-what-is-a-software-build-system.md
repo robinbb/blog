@@ -11,7 +11,7 @@ tags:
 This post is to help software leaders seeking excellent team performance by
 investing in their software delivery pipelines.
 
-Better software delivery pipelines create better performing teams. This is
+Better software delivery pipelines create better-performing teams. This is
 because the pipelines directly affect the DORA metrics: change lead time,
 deployment frequency, failed deployment recovery time, change fail rate, and
 deployment rework rate. In turn, the DORA metrics reliably predict
@@ -30,7 +30,7 @@ CI/CD pipeline YAML files, your Kubernetes configuration, your AWS credentials,
 your Python testing code, your Pulumi cloud configuration code, your AI model
 choices, your AI inference provider, and more. It is a *system* of software.
 
-Your software build pipeline, as whole, may also include actions by
+Your software build pipeline, as a whole, may also include actions by
 humans --- approving merge requests, verifying Terraform plans, pressing the
 "deploy" button, manually copying OCI images, manually changing DNS routes,
 and so on.

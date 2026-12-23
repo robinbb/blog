@@ -38,6 +38,6 @@ channels. For example:
 If you operate in a remote-work environment, remember to use more messages and
 more words to replace communications that were previously accomplished with
 body language. This will seem to make communications more wordy, more
-laborious, and more time consuming. Plan for this.
+laborious, and more time-consuming. Plan for this.
 
 Over-communicate. Repeat yourself often.

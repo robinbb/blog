@@ -37,9 +37,9 @@ Being engaged does not mean being happy. Being engaged makes it easier to be
 happy, but happiness does not ensure productivity or engagement.
 
 Being engaged does not mean being satisfied. Being engaged makes it easier to
-be satisfied, but satisfication does not ensure productivity or engagement.
+be satisfied, but satisfaction does not ensure productivity or engagement.
 
-More scientifically, an employee's degree of engagement is defined by an their
+More scientifically, an employee's degree of engagement is defined by their
 responses to [certain questions on a survey][1].
 
 ## Why Care About Employee Engagement?

@@ -20,7 +20,7 @@ It is important for members of your software team to be *engaged*.
 ## Team Performance
 
 In 2016, in an exploration of the prediction of team success, Gallup performed
-[a pertinent meta analysis][1] of teams for which there was both team
+[a pertinent meta-analysis][1] of teams for which there was both team
 engagement data and team performance data.
 
 Engaged teams saw huge benefits over disengaged ones. Comparing the top
@@ -37,13 +37,13 @@ against 21% more profit.
 By itself, that makes your team's degree of engagement worth investing in.
 
 Note that engagement is an aspect of leadership that is well studied.  [Gallup
-studied 1.8 million employees][2] since 1997 to deduce the precise relationship
+has studied 1.8 million employees][2] since 1997 to deduce the precise relationship
 between engagement and results.
 
 ## Trust and Team Leadership
 
 To lead is to socially influence. Developing social influence requires being
-trusted. Trust is engendered by authenticity, well explained logical thinking,
+trusted. Trust is engendered by authenticity, well-explained logical thinking,
 and empathy. That authentic empathy from the leader for the other will motivate
 the leader to advocate for engaged fellow workers.
 

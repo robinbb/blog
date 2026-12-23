@@ -62,7 +62,7 @@ possibility that products or services that your company has already sold (with
 a warranty) are returned for repair or refund.
 
 In accounting, liabilities are classified into “current” (short-term),
-“non-current” (long term), and “contingent”. A [contingent
+“non-current” (long-term), and “contingent”. A [contingent
 liability](https://www.investopedia.com/terms/c/contingentliability.asp) is
 a liability that may or may not arise, depending on a certain event. An
 example of a contingent liability is a pending lawsuit against your company

@@ -114,7 +114,7 @@ mentioned above.
 Note that the phrase "seems to care" cannot be replaced with "cares". Besides
 the fact that it deviates too much from the well-measured Q12, it would require
 the respondent to have tremendous faith in their own ability to judge caring.
-The "seems to care" phrasing allows more doubt on the respondent's behalf.
+The "seems to care" phrasing allows more doubt on the respondent's part.
 
 My suggested alternative phrasing:
 
@@ -145,7 +145,7 @@ years than more recently. In prior years, it is more likely that respondents
 interpreted "my job" to mean "me in the job that I have with ${companyName}".
 Now, it is more likely that respondents interpret "my job" to mean "the role
 that I now occupy but which might at some other time be occupied by someone
-else". We must change the phrasing to achieve the interpretation of the the
+else". We must change the phrasing to achieve the interpretation of the
 respondents of prior years. I suggest "my work for ${companyName}".
 
 My suggestions give rise to this new phrasing:
@@ -159,12 +159,12 @@ The phrase "my associates or fellow employees" gives rise to so much ambiguity,
 I am surprised that it persists in the Q12. Is the respondent being asked
 whether associates *and* fellow employees *generally* are committed to doing
 quality work? Or, is the respondent being asked whether one group or the other
-is *generally* committed to doing quality work? What if the fellow employees
+is *generally* committed to doing quality work? If the fellow employees
 are divided into "associated" and "non-associated" groups, then what is the
 response to be if only one group is committed to doing quality work?
 
 Due to the ambiguity about "work", we also wonder whether respondents might
-answer when thinking about their fellow employee's work on their side hustles,
+answer when thinking about their fellow employees' work on their side hustles,
 and not about work done for the company.
 
 My suggested alternative phrasing:
@@ -176,7 +176,7 @@ My suggested alternative phrasing:
 
 Change "at work" like so:
 
-  > I have a best friend at ${comanyName}.
+  > I have a best friend at ${companyName}.
 
 ## Q11
 

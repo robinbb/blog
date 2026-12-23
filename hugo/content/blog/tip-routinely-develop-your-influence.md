@@ -31,7 +31,7 @@ happen to you.
 
 How do you develop social influence? By growing legitimate relationships and
 trust. By communicating with each of your team members. By understanding and
-empathasizing.  This requires time.
+empathizing.  This requires time.
 
 Have a look at your schedule. When is the social influence built? Allot time
 for the necessary communications.

@@ -67,7 +67,7 @@ disengaged ones.)
 Leaders must be great communicators. Leaders must understand people very well;
 they must have emotional intelligence.
 
-Leaders must must have the ability to acquire and analyze information required
+Leaders must have the ability to acquire and analyze information required
 for constructing a vision. They must have imagination for creating the vision.
 They must have the ability to communicate the vision.
 
@@ -97,7 +97,7 @@ We can deduce from the above what leaders do. They:
   Business Review, December 2001 (first published in 1990).
 - ["What Is Leadership?"](https://www.forbes.com/sites/kevinkruse/2013/04/09/what-is-leadership/)
   by Kevin Kruse, Forbes, April 2013.
-- ["What Makes a Leader" on HBR](https://hbr.org/2004/01/what-makes-a-leader)
+- ["What Makes a Leader?" on HBR](https://hbr.org/2004/01/what-makes-a-leader)
   by Daniel Goleman.  The thesis is that emotional intelligence is necessary
   for effective leadership. Intelligence and technical skills are merely
   "threshold capabilities".

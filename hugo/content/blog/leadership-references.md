@@ -24,7 +24,7 @@ This is my useful list of resources and readings about leadership.
 - ["What Leaders Really Do"](https://hbr.org/2001/12/what-leaders-really-do)
   by retired Harvard Business School professor John P. Kotter, in Harvard
   Business Review, December 2001 (first published in 1990).
-- ["What Makes a Leader" on HBR](https://hbr.org/2004/01/what-makes-a-leader)
+- ["What Makes a Leader?" on HBR](https://hbr.org/2004/01/what-makes-a-leader)
   by Daniel Goleman.  The thesis is that emotional intelligence is necessary
   for effective leadership. Intelligence and technical skills are merely
   "threshold capabilities".
@@ -54,7 +54,7 @@ This is my useful list of resources and readings about leadership.
   Era"](https://web.archive.org/web/20220813052005/https://skillsmatter.com/skillscasts/14842-essential-techniques-for-leading-software-teams-in-the-work-from-home-era)
   (archived copy)
 - [How to build (and rebuild) trust](https://www.ted.com/talks/frances_frei_how_to_build_and_rebuild_trust)
-  by Frances Fei, TED, 2018.
+  by Frances Frei, TED, 2018.
 
 ## Books
 

@@ -39,15 +39,7 @@ questions to decide before anything is changed.
      Social sites prefer about 1,200 × 630 pixels, and crop its wide
      shape. Make a version of that size.
 
-4. **Proofread the published posts.**
-   - "What Is A Software Build System?"
-     (`hugo/content/daily/2026-12-18-what-is-a-software-build-system.md`)
-     has "as whole" for "as a whole".
-   - Read the other published posts for errors of the same kind: grammar
-     and slips, not style. Fix them in place, with no notice, as
-     `AGENTS.md` allows for small fixes.
-
-5. **Improve the site on phones' home screens.**
+4. **Improve the site on phones' home screens.**
    - Add an `apple-touch-icon`, a PNG of 180 × 180 pixels, in
      `hugo/layouts/partials/site-favicon.html`. Without one, an iPhone
      bookmark or home-screen shortcut shows a generic letter. Robin is to
@@ -56,7 +48,7 @@ questions to decide before anything is changed.
      so that browsers draw scrollbars and form autofill to match the dark
      page.
 
-6. **Consider one rule for capitalising titles.**
+5. **Consider one rule for capitalising titles.**
    - Some titles capitalise short words ("What Is A Software Build
      System?", "Code Is Not An Asset", "Stories From The Real World");
      others do not ("What is Nix?", "Communication for Leaders", "They
@@ -65,7 +57,7 @@ questions to decide before anything is changed.
      short conjunctions and short prepositions in lower case. Then apply
      it to every title. Changing a title does not change its address.
 
-7. **Consider putting the spare space of short pages above the footer.**
+6. **Consider putting the spare space of short pages above the footer.**
    - File: `hugo/layouts/_default/baseof.html`. The body is a flex column
      that spreads the header, the content and the footer over the height
      of the window. A page shorter than the window therefore has empty
@@ -75,13 +67,13 @@ questions to decide before anything is changed.
      above the footer. This changes every page; Robin left it as it is on
      2026-12-22.
 
-8. **Consider keeping the descriptions of list pages to the column's
+7. **Consider keeping the descriptions of list pages to the column's
    width.**
    - File: `hugo/layouts/partials/list-content.html`. On a laptop, the
      description beneath the heading of the Blog and Dailies pages spans
      the window, while the list beneath it is one narrow column.
 
-9. **Consider grouping the Dailies by month.**
+8. **Consider grouping the Dailies by month.**
    - Once there are several months of Dailies, a heading for each month
      on the Dailies page could help readers to find their way. With a few
      weeks of Dailies, it would add structure without benefit.

@@ -130,7 +130,7 @@ clarifying expectations. Previous in-real-life interactions might have allowed
 for clarifying expectations "as you go". Now, expectations must be better
 defined and documented in advance of dispatching work.
 
-Results-oriented work environments (ROWEs) are described in the book
+Results-only work environments (ROWEs) are described in the book
 ["Why Work Sucks and How to Fix It: The Results-Only Revolution"][work-sucks].
 
 [work-sucks]: https://www.amazon.com/Why-Work-Sucks-How-Fix/dp/1591842921
@@ -143,7 +143,7 @@ unaligned, disengaged, or otherwise under-led.
 
 Use more messages and more words to replace communications that were previously
 accomplished with body language. This will seem to make communications more
-wordy, more laborious, and more time consuming. Allow for this.
+wordy, more laborious, and more time-consuming. Allow for this.
 
 Over-communicate. Repeat important messages often.
 
@@ -160,7 +160,7 @@ office. They can spark new ideas, and are good for our health.  (Schmooze or
 lose.)
 
 Also, recognize that the current pandemic (as I write this in 2020) is not
-"normal" remote work. Stress from non-work situation is much greater during
+"normal" remote work. Stress from non-work situations is much greater during
 the pandemic. Employers can help by minimizing stressors from work.
 
 ### Watch For Work-From-Home Habit Problems
@@ -190,7 +190,7 @@ sufficiently well?" "Is it rigorous?" "What have I done to display this
 rigorous logic?" "How should I communicate this reasoning differently in the
 WFH context?"
 
-Consider how you build trust with authenticity? Ask "have I been true to myself
+Consider how you build trust with authenticity. Ask "have I been true to myself
 and my ideas?" "Have I been authentic and congruent in my interactions?" "How
 is this authenticity made visible in the WFH context?"
 
@@ -199,7 +199,7 @@ is this authenticity made visible in the WFH context?"
 Take the opportunity to reach outside your organization for help. Now that
 "coming to the office" is no longer a requirement of the outside help, it is
 much easier for remote consultants to integrate with now-remote employees. This
-is an opportunity for up-skilling your team with short term consulting
+is an opportunity for up-skilling your team with short-term consulting
 engagements. Reconsider whether that internal job, which will take months to
 hire for, can be partially filled by a consultant.
 

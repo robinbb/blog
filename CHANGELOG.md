@@ -5,6 +5,16 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-22
 
+- **Completed "Proofread the published posts".**
+  - Every published post of the Blog and the Dailies was read, and 28
+    slips were fixed in 14 of them: misspellings, doubled or missing
+    words, hyphens and grammar. They were fixed in place, with no notice.
+  - Three were errors of fact: Frances Frei's surname was misspelt, in "On
+    Trust" and "Leadership References", and "Essential Techniques for
+    Leading Software Teams in the Work From Home Era" expanded ROWE as
+    "results-oriented", not "results-only", work environment.
+  - Matters of style were left as they were.
+
 - **Completed "Put space between a post's date and its featured image".**
   - The date sat directly on top of the image, as on "The Wayfarer and the
     Broken Blade". The image now has the same margin above it as below it,
