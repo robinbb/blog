@@ -90,6 +90,12 @@ of the site, its layout and its build, read `README.md`.
 - Give every post a `description` before publishing it: without one, the
   page has no description `<meta>`, and its summary on list pages has no
   text beneath the title.
+- Write titles in title case, with articles (a, an, the), short
+  conjunctions (and, but, or, nor) and prepositions of up to four letters
+  (as, for, from, in, of, on, to, with) in lower case, unless they begin
+  or end the title or follow a colon. Capitalise every other word,
+  including short verbs: "What Is a Software Build System?". "Work From
+  Home" keeps its capitals, as a name.
 - A post with a `featured_image` should also set `featured_image_alt` to
   a description of the image. Without it the image gets `alt=""`, which
   marks it as decorative.

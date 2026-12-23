@@ -7,7 +7,7 @@ draft: false
 type: page
 ---
 
-- "Software Testing: Stories From The Real World"
+- "Software Testing: Stories from the Real World"
   for [nbQ](https://www.linkedin.com/groups/4258253/),
   4 October 2016.
   [[agenda](/talk-nbq-2016-oct-4/),

@@ -5,6 +5,26 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-22
 
+- **Completed "Consider one rule for capitalising titles".**
+  - Robin chose title case, with articles, short conjunctions and short
+    prepositions in lower case. `AGENTS.md` now holds the rule, under
+    "Updating Posts".
+  - The titles of eight pages changed, three of them drafts, such as "What
+    Is a Software Build System?", "Code Is Not an Asset" and "What Is
+    Nix?". The Talks page's mention of "Stories from the Real World"
+    changed to match. No address changed.
+  - "Work From Home Era" was left alone: it is part of the name of the
+    talk that the post accompanies. Headings within posts were not
+    changed.
+
+- **Completed "Consider keeping the descriptions of list pages to the
+  column's width".**
+  - On a wide window, the description beneath the heading of the Blog and
+    Dailies pages spanned the window, over a list in one narrow column. It
+    now has the list's width (`list-description` in
+    `hugo/assets/css/robinbb.css`), as do the descriptions on the tag
+    pages.
+
 - **Completed "Proofread the published posts".**
   - Every published post of the Blog and the Dailies was read, and 28
     slips were fixed in 14 of them: misspellings, doubled or missing

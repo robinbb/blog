@@ -1,5 +1,5 @@
 ---
-title: "Do You Have The Button?"
+title: "Do You Have the Button?"
 description: >-
   A simple test shows whether your software project has a single button
   press build. Each step that fails it is an item for your to-do list.

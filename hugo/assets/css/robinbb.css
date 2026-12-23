@@ -172,8 +172,10 @@ footer .link-transition:hover {
   description is a sample of the post, so it takes the post's font.
 
   The list is as wide as a post's text: a post's column is 34em wide
-  (measure-wide) with 1rem of padding on each side (pa3).
+  (measure-wide) with 1rem of padding on each side (pa3). The list's
+  description, beneath the page's heading, keeps to the same width.
 */
+.list-description,
 .summary-list {
   max-width: calc(34em - 2rem);
 }

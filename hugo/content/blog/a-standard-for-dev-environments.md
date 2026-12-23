@@ -1,5 +1,5 @@
 ---
-title: "A Standard For Developer Environments"
+title: "A Standard for Developer Environments"
 date: "2020-07-27"
 draft: true
 tags:

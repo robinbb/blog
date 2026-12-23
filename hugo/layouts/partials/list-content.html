@@ -13,7 +13,7 @@
              >{{ .Title | markdownify }}</h1>
             {{- with .Description }}
             <p
-             class="tc mv0"
+             class="list-description center tc mv0"
              >{{ . | markdownify }}</p>
             {{- end }}
             {{- with .Paginator }}{{ if gt .PageNumber 1 }}

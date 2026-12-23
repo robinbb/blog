@@ -1,5 +1,5 @@
 ---
-title: "What Is A Software Build System?"
+title: "What Is a Software Build System?"
 description: >-
   This post describes software build systems and why they are important for
   software delivery pipelines.

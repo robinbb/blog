@@ -1,5 +1,5 @@
 ---
-title: "Your Dev Team Needs A Mission"
+title: "Your Dev Team Needs a Mission"
 description: >-
   A team exists to complete a mission. Without a clear one, a software team
   cannot make good decisions, and its leader cannot set goals or measure

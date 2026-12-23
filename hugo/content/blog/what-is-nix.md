@@ -1,5 +1,5 @@
 ---
-title: "What is Nix?"
+title: "What Is Nix?"
 description: >-
   This article defines the terms Nix, NixOS, Nixpkgs, and Nix expression.
 date: "2020-05-11"

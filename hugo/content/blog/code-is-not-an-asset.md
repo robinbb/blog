@@ -1,5 +1,5 @@
 ---
-title: "Code Is Not An Asset"
+title: "Code Is Not an Asset"
 description: >-
   Software source code is a liability, not an asset: more code means more
   liability. Here is why, and what it means for the trade-offs that you

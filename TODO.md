@@ -48,16 +48,7 @@ questions to decide before anything is changed.
      so that browsers draw scrollbars and form autofill to match the dark
      page.
 
-5. **Consider one rule for capitalising titles.**
-   - Some titles capitalise short words ("What Is A Software Build
-     System?", "Code Is Not An Asset", "Stories From The Real World");
-     others do not ("What is Nix?", "Communication for Leaders", "They
-     Don't Have to Like You").
-   - Robin is to choose the rule: for example, title case with articles,
-     short conjunctions and short prepositions in lower case. Then apply
-     it to every title. Changing a title does not change its address.
-
-6. **Consider putting the spare space of short pages above the footer.**
+5. **Consider putting the spare space of short pages above the footer.**
    - File: `hugo/layouts/_default/baseof.html`. The body is a flex column
      that spreads the header, the content and the footer over the height
      of the window. A page shorter than the window therefore has empty
@@ -67,13 +58,7 @@ questions to decide before anything is changed.
      above the footer. This changes every page; Robin left it as it is on
      2026-12-22.
 
-7. **Consider keeping the descriptions of list pages to the column's
-   width.**
-   - File: `hugo/layouts/partials/list-content.html`. On a laptop, the
-     description beneath the heading of the Blog and Dailies pages spans
-     the window, while the list beneath it is one narrow column.
-
-8. **Consider grouping the Dailies by month.**
+6. **Consider grouping the Dailies by month.**
    - Once there are several months of Dailies, a heading for each month
      on the Dailies page could help readers to find their way. With a few
      weeks of Dailies, it would add structure without benefit.
