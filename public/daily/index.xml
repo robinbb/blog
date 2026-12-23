@@ -7,8 +7,17 @@
     <language>en-US</language>
     <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
     <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 -0700</lastBuildDate>
     <atom:link href="https://robinbb.com/daily/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dev/CI Parity</title>
+      <link>https://robinbb.com/daily/dev-ci-parity/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 -0700</pubDate>
+      <author>me@robinbb.com (Robin Bate Boerop)</author>
+      <guid>https://robinbb.com/daily/dev-ci-parity/</guid>
+      <description>When developers and the CI machine build and test software differently, the team loses time to the discrepancies. Make the two the same.</description>
+      <content:encoded>&lt;p&gt;A common antipattern in structuring software delivery pipelines is to have the&#xA;developer build/test method differ from the CI machine&amp;rsquo;s build/test method.&lt;/p&gt;&#xA;&lt;p&gt;This is a lack of &lt;em&gt;dev/CI parity&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Sooner or later, the points of difference between CI and the developer&amp;rsquo;s&#xA;experience cause problems &amp;mdash; even the small ones.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Developers can&amp;rsquo;t reproduce, on their own machines, the problems that CI&#xA;finds.&lt;/li&gt;&#xA;&lt;li&gt;CI fails on changes that worked on the developer&amp;rsquo;s machine.&lt;/li&gt;&#xA;&lt;li&gt;The developers can&amp;rsquo;t successfully run a build. Or the tests fail on their&#xA;machines when they pass on the CI machine. Or vice versa.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Each time this happens, the team loses valuable development time trying to&#xA;explain the discrepancies.&lt;/p&gt;&#xA;&lt;p&gt;The solution is to morph the developer build/test method to be more like the&#xA;CI build/test method, and to morph the CI build/test method to be more like&#xA;the developer build/test method, until each is as similar to the other as&#xA;possible. Do this aggressively. Once parity is reached, maintain it.&lt;/p&gt;&#xA;&lt;p&gt;This way, dev/CI parity problems will not chip away at your team&amp;rsquo;s productivity.&#xA;Without parity, change lead time suffers most. (The other&#xA;&lt;a href=&#34;https://robinbb.com/daily/the-challenge/&#34;&gt;DORA metrics&lt;/a&gt; will also be negatively affected.)&lt;/p&gt;&#xA;&lt;p&gt;If you are a software leader trying to improve your team&amp;rsquo;s performance, then&#xA;investigate dev/CI parity. Failing CI runs are a good place to start the&#xA;investigation. Why did they fail? Did the developer run a build/test before&#xA;pushing changes? If not, was it because a local pass does not predict a CI&#xA;pass?&lt;/p&gt;&#xA;&lt;p&gt;As you investigate, you will likely be confronted with a problem in software&#xA;build systems: configuration. It is difficult to ensure that the developer&#xA;machine is configured as the CI machine is configured. Tomorrow: some tools&#xA;that can help.&lt;/p&gt;&#xA;</content:encoded>
+    </item>
     <item>
       <title>The Dailies, by Email</title>
       <link>https://robinbb.com/daily/the-dailies-by-email/</link>
