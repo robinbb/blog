@@ -7,8 +7,17 @@
     <language>en-US</language>
     <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
     <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 -0700</lastBuildDate>
     <atom:link href="https://robinbb.com/daily/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eight Tools for Dev/CI Parity</title>
+      <link>https://robinbb.com/daily/dev-ci-parity-tools/</link>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 -0700</pubDate>
+      <author>me@robinbb.com (Robin Bate Boerop)</author>
+      <guid>https://robinbb.com/daily/dev-ci-parity-tools/</guid>
+      <description>Dev/CI parity depends on configuring developer machines and CI machines alike. Here are eight tools that can help, from Docker to Ansible.</description>
+      <content:encoded>&lt;p&gt;To assist with creating dev/CI parity, here are pointers to 8 different&#xA;software tools that can help.&lt;/p&gt;&#xA;&lt;p&gt;Each addresses the concern of software configuration &amp;mdash; how to ensure that&#xA;the developer machines are configured as the CI machines are configured.&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.docker.com/&#34;&gt;Docker&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://nixos.org/&#34;&gt;Nix&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.vagrantup.com/&#34;&gt;Vagrant&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://docs.brew.sh/Brew-Bundle-and-Brewfile&#34;&gt;Homebrew&amp;rsquo;s Brewfile&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://devenv.sh/&#34;&gt;devenv&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://mise.jdx.dev/&#34;&gt;mise&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://flox.dev/&#34;&gt;Flox&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Ansible_%28software%29&#34;&gt;Ansible&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;</content:encoded>
+    </item>
     <item>
       <title>Dev/CI Parity</title>
       <link>https://robinbb.com/daily/dev-ci-parity/</link>

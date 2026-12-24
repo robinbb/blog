@@ -12,9 +12,10 @@ resulting changes to `public/` with it.
 "Consider verifying the site with Google Search Console" came from a
 review of the site's search engine optimisation (SEO) on 2026-12-17.
 "Give the newsletter its own sending domain" came from setting up
-Buttondown on 2026-12-21. The other items came from a review
-of the site on 2026-12-22. Items whose titles begin with "Consider" are
-questions to decide before anything is changed.
+Buttondown on 2026-12-21. "Revise 'Motivating Psychological Safety'" came
+from an email about a dead link on 2026-12-23. The other items came from a
+review of the site on 2026-12-22. Items whose titles begin with "Consider"
+are questions to decide before anything is changed.
 
 1. **Give the newsletter its own sending domain.**
    - Once the DNS transfer is complete, and no earlier than 2026-12-24,
@@ -65,7 +66,35 @@ questions to decide before anything is changed.
 
 ## Writings
 
-1. **Write a new article, or revise "Motivating Engagement", using
+1. **Revise "Motivating Psychological Safety" for Google's changed stance.**
+   - The post (`hugo/content/blog/motivating-psychological-safety.md`)
+     relies on Google's Project Aristotle. Google still publishes its
+     guide, and still lists psychological safety first of five dynamics "in
+     order of importance", but has softened its emphasis:
+     - The statement that the post quotes, that psychological safety "was
+       by far the most important", is gone. It was still there in January
+       2022, and was gone by February 2026.
+     - Benefits once credited to "higher psychological safety", such as
+       lower attrition, are now credited to "a stronger team culture".
+     - The download "Manager Actions for Psychological Safety" was dropped
+       between February 2026 and December 2026.
+     - A new editor's note says that "the core insights remain relevant".
+       Google gives no reason for the changes.
+   - Correct "The site says", which introduces the quotation. The page that
+     contained it is archived at
+     `https://web.archive.org/web/20220124050654/https://rework.withgoogle.com/guides/understanding-team-effectiveness/steps/foster-psychological-safety/`.
+   - Replace the links to three pages that Google has removed. They return
+     status 200, so `./check` does not report them.
+     - "1st position on a 5-item list": link to
+       `https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness#identify-dynamics-of-effective-teams`.
+     - "Tool: Foster psychological safety", under "Learn More": remove it,
+       or link to the archived page above.
+     - "Why psychological safety matters and what to do about it": link to
+       `https://web.archive.org/web/20220123222315/https://rework.withgoogle.com/blog/how-to-foster-psychological-safety/`,
+       after checking its text.
+   - This is a substantive update, so set `lastmod` and `update_note`.
+
+2. **Write a new article, or revise "Motivating Engagement", using
    Gallup's current Q12 data.**
    - "Motivating Engagement" (`hugo/content/blog/motivating-engagement.md`)
      draws on Gallup's 2016 Q12 meta-analysis: 82,000 business units and
@@ -79,7 +108,7 @@ questions to decide before anything is changed.
      or keep the post as a record of the 2016 findings and write a new
      article on the current data, linking the two.
 
-2. **Write a new post revisiting remote work.**
+3. **Write a new post revisiting remote work.**
    - "Work-From-Home Essentials Cheat Sheet" was written in 2020 for teams
      moving home in a hurry, and was updated on 2026-12-16 only to
      replace outdated tools and reorganise the checklist.

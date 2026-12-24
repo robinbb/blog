@@ -39,7 +39,7 @@ not merely with knowledge workers generally, but with software teams
 specifically. Google’s novel research is also compelling for its data-driven
 ethos.
 
-Google maintains a website with [guides on team effectiveness](https://rework.withgoogle.com/guides/understanding-team-effectiveness/).
+Google maintains a website with [guides on team effectiveness](https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness).
 The site says “of the five key dynamics of effective teams that the researchers
 identified, [psychological safety was by far the most
 important](https://rework.withgoogle.com/guides/understanding-team-effectiveness/steps/foster-psychological-safety/)”.
@@ -53,7 +53,7 @@ with [this choice of the best 3](http://cavemaninasuit.com/best-books-psychologi
   by Amy Edmondson and TEDxTalks.
 - [Why psychological safety matters and what to do about it](https://rework.withgoogle.com/blog/how-to-foster-psychological-safety/)
   by Amy Edmondson and Jeff Polzer, Harvard Business School, 6 September 2016.
-- [Guide: Understand team effectiveness](https://rework.withgoogle.com/guides/understanding-team-effectiveness/)
+- [Guide: Understand team effectiveness](https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness)
   by Google on [re:Work](https://rework.withgoogle.com/).
 - [Tool: Foster psychological safety](https://rework.withgoogle.com/guides/understanding-team-effectiveness/steps/foster-psychological-safety/)
   by Google on [re:Work](https://rework.withgoogle.com/).

@@ -2,18 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://robinbb.com/daily/</loc>
-    <lastmod>2026-12-23T00:00:00-07:00</lastmod>
+    <lastmod>2026-12-24T00:00:00-07:00</lastmod>
   </url>
   <url>
-    <loc>https://robinbb.com/daily/dev-ci-parity/</loc>
-    <lastmod>2026-12-23T00:00:00-07:00</lastmod>
+    <loc>https://robinbb.com/daily/dev-ci-parity-tools/</loc>
+    <lastmod>2026-12-24T00:00:00-07:00</lastmod>
   </url>
   <url>
     <loc>https://robinbb.com/tags/</loc>
-    <lastmod>2026-12-23T00:00:00-07:00</lastmod>
+    <lastmod>2026-12-24T00:00:00-07:00</lastmod>
   </url>
   <url>
     <loc>https://robinbb.com/</loc>
+    <lastmod>2026-12-24T00:00:00-07:00</lastmod>
+  </url>
+  <url>
+    <loc>https://robinbb.com/daily/dev-ci-parity/</loc>
     <lastmod>2026-12-23T00:00:00-07:00</lastmod>
   </url>
   <url>

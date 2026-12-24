@@ -3,7 +3,6 @@ title: "Eight Tools for Dev/CI Parity"
 description: >-
   Dev/CI parity depends on configuring developer machines and CI machines
   alike. Here are eight tools that can help, from Docker to Ansible.
-draft: true
 tags:
 - daily
 - dev/ci parity
