@@ -3,13 +3,30 @@
 Open work on the site, as a list ordered by urgency, most urgent first,
 followed by "Writings": the new pages and posts that Robin is to write.
 
-1. **Consider verifying the site with Google Search Console.**
+1. **Send new subscribers to a thank-you page.**
+   - After subscribing on the Subscribe page, a reader is left on
+     Buttondown's own page. Bring them back to the site instead.
+   - Add a page, such as `hugo/content/subscribed.md`, that thanks the
+     reader. Set `sitemap_exclude: true` in its front matter, which keeps
+     it out of the sitemap, the feeds and search results.
+   - Configure the redirect in Buttondown, which has two settings:
+     - `subscription_redirect_url`: where a reader goes after submitting
+       the form, with the address not yet confirmed. The page should ask
+       the reader to look for the confirmation email.
+     - `subscription_confirmation_redirect_url`: where a reader goes after
+       following the link in that email. The page can say that the
+       subscription is complete, and link to the Dailies.
+   - Decide whether to use one page for both, or a page for each.
+   - Test it by subscribing with a new address, including when Buttondown
+     asks for a CAPTCHA.
+
+2. **Consider verifying the site with Google Search Console.**
    - How the site fares in search cannot be measured from the outside.
      Google Search Console, and Bing Webmaster Tools, show which pages are
      indexed, the queries that bring visitors, and any crawl errors, and
      accept the sitemap. Only Robin can verify the domain.
 
-2. **Resize the two heaviest images.**
+3. **Resize the two heaviest images.**
    - `hugo/static/images/the-wayfarer.jpeg`, the illustration of "The
      Wayfarer and the Broken Blade", is 600 KB and 1,401 × 736 pixels,
      but is shown at most 512 pixels wide (1,024 on screens of high
@@ -20,7 +37,7 @@ followed by "Writings": the new pages and posts that Robin is to write.
      Social sites prefer about 1,200 × 630 pixels, and crop its wide
      shape. Make a version of that size.
 
-3. **Improve the site on phones' home screens.**
+4. **Improve the site on phones' home screens.**
    - Add an `apple-touch-icon`, a PNG of 180 × 180 pixels, in
      `hugo/layouts/partials/site-favicon.html`. Without one, an iPhone
      bookmark or home-screen shortcut shows a generic letter. Robin is to
@@ -29,7 +46,7 @@ followed by "Writings": the new pages and posts that Robin is to write.
      so that browsers draw scrollbars and form autofill to match the dark
      page.
 
-4. **Consider grouping the Dailies by month.**
+5. **Consider grouping the Dailies by month.**
    - Once there are several months of Dailies, a heading for each month
      on the Dailies page could help readers to find their way. With a few
      weeks of Dailies, it would add structure without benefit.
