@@ -1,9 +1,12 @@
 ---
 title: "Do You Have the Button?"
 description: >-
-  A simple test shows whether your software project has a single button
-  press build. Each step that fails it is an item for your to-do list.
-draft: true
+  My proposed test shows whether your software project has a "single button
+  press build". Each manual step it reveals should be an item on your to-do
+  list.
+lastmod: 2026-12-25
+update_note: >-
+  Merry Christmas!
 tags:
 - daily
 - build systems
@@ -18,7 +21,7 @@ forgotten what it took to get them that way. Test it instead.
 1. Take a clean machine. A new virtual machine will do. So will the laptop
    of a developer who starts on Monday.
 2. Clone the repository.
-3. Look for the button. If you have to ask someone where it is, then it is
+3. Look for "the button". If you have to ask someone where it is, then it is
    not obvious enough.
 4. Press it once.
 
@@ -26,11 +29,13 @@ Did you get a working build? If so, congratulations. You have the button.
 
 If not, keep going until you do get one, and write down everything that you
 had to do: each tool installed, each environment variable set, each question
-asked of a colleague. Include the steps that seem too small to mention.
+asked of a colleague. Include the steps that seem too small to mention. If
+the button itself told you what to do, that is a good start, but write it
+down anyway.
 
-That list is the distance between you and the button. Each item on it is
-something that every new developer must discover, and that can break on any
-developer's machine at any time.
+That list shows how far you have to go to get the button. Each item on it is
+something that every new developer must discover the hard way, and that could
+break on any developer's machine at any time.
 
-Now shorten the list. Automate one item, and then test again. When the list
-is empty, you have the button.
+Next, shorten the list: automate one item, and then test again. And so on. When
+the list is empty, you have the button.

@@ -2,34 +2,14 @@
 
 Open work on the site, as a list ordered by urgency, most urgent first,
 followed by "Writings": the new pages and posts that Robin is to write.
-Completed items are moved to `CHANGELOG.md`; `AGENTS.md` explains how to
-manage both files.
 
-Templates are under `hugo/layouts/`. Items about HTML structure ignore
-styling and content. After each change, run `./build` and commit the
-resulting changes to `public/` with it.
-
-"Consider verifying the site with Google Search Console" came from a
-review of the site's search engine optimisation (SEO) on 2026-12-17.
-"Give the newsletter its own sending domain" came from setting up
-Buttondown on 2026-12-21. "Revise 'Motivating Psychological Safety'" came
-from an email about a dead link on 2026-12-23. The other items came from a
-review of the site on 2026-12-22. Items whose titles begin with "Consider"
-are questions to decide before anything is changed.
-
-1. **Give the newsletter its own sending domain.**
-   - Once the DNS transfer is complete, and no earlier than 2026-12-24,
-     set up a managed sending domain at Buttondown, `mail.robinbb.com`,
-     with the two `NS` records that Buttondown gives, and replies sent to
-     `me@robinbb.com`.
-
-2. **Consider verifying the site with Google Search Console.**
+1. **Consider verifying the site with Google Search Console.**
    - How the site fares in search cannot be measured from the outside.
      Google Search Console, and Bing Webmaster Tools, show which pages are
      indexed, the queries that bring visitors, and any crawl errors, and
      accept the sitemap. Only Robin can verify the domain.
 
-3. **Resize the two heaviest images.**
+2. **Resize the two heaviest images.**
    - `hugo/static/images/the-wayfarer.jpeg`, the illustration of "The
      Wayfarer and the Broken Blade", is 600 KB and 1,401 × 736 pixels,
      but is shown at most 512 pixels wide (1,024 on screens of high
@@ -40,7 +20,7 @@ are questions to decide before anything is changed.
      Social sites prefer about 1,200 × 630 pixels, and crop its wide
      shape. Make a version of that size.
 
-4. **Improve the site on phones' home screens.**
+3. **Improve the site on phones' home screens.**
    - Add an `apple-touch-icon`, a PNG of 180 × 180 pixels, in
      `hugo/layouts/partials/site-favicon.html`. Without one, an iPhone
      bookmark or home-screen shortcut shows a generic letter. Robin is to
@@ -49,17 +29,7 @@ are questions to decide before anything is changed.
      so that browsers draw scrollbars and form autofill to match the dark
      page.
 
-5. **Consider putting the spare space of short pages above the footer.**
-   - File: `hugo/layouts/_default/baseof.html`. The body is a flex column
-     that spreads the header, the content and the footer over the height
-     of the window. A page shorter than the window therefore has empty
-     space above its heading as well as below its text. It shows most on
-     the Contact and 404 pages, and on the home page on a tall screen.
-   - Letting `<main>` grow (`flex-auto`) would put all the spare space
-     above the footer. This changes every page; Robin left it as it is on
-     2026-12-22.
-
-6. **Consider grouping the Dailies by month.**
+4. **Consider grouping the Dailies by month.**
    - Once there are several months of Dailies, a heading for each month
      on the Dailies page could help readers to find their way. With a few
      weeks of Dailies, it would add structure without benefit.

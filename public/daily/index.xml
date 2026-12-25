@@ -7,8 +7,17 @@
     <language>en-US</language>
     <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
     <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 -0700</lastBuildDate>
     <atom:link href="https://robinbb.com/daily/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Do You Have the Button?</title>
+      <link>https://robinbb.com/daily/do-you-have-the-button/</link>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0700</pubDate>
+      <author>me@robinbb.com (Robin Bate Boerop)</author>
+      <guid>https://robinbb.com/daily/do-you-have-the-button/</guid>
+      <description>My proposed test shows whether your software project has a &#34;single button press build&#34;. Each manual step it reveals should be an item on your to-do list.</description>
+      <content:encoded>&lt;p&gt;I recently recommended that every software project have a&#xA;&lt;a href=&#34;https://robinbb.com/daily/single-button-press-build/&#34;&gt;single button press build&lt;/a&gt;. Does yours?&lt;/p&gt;&#xA;&lt;p&gt;Do not ask your developers. Their machines already work, and they have&#xA;forgotten what it took to get them that way. Test it instead.&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Take a clean machine. A new virtual machine will do. So will the laptop&#xA;of a developer who starts on Monday.&lt;/li&gt;&#xA;&lt;li&gt;Clone the repository.&lt;/li&gt;&#xA;&lt;li&gt;Look for &amp;ldquo;the button&amp;rdquo;. If you have to ask someone where it is, then it is&#xA;not obvious enough.&lt;/li&gt;&#xA;&lt;li&gt;Press it once.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;Did you get a working build? If so, congratulations. You have the button.&lt;/p&gt;&#xA;&lt;p&gt;If not, keep going until you do get one, and write down everything that you&#xA;had to do: each tool installed, each environment variable set, each question&#xA;asked of a colleague. Include the steps that seem too small to mention. If&#xA;the button itself told you what to do, that is a good start, but write it&#xA;down anyway.&lt;/p&gt;&#xA;&lt;p&gt;That list shows how far you have to go to get the button. Each item on it is&#xA;something that every new developer must discover the hard way, and that could&#xA;break on any developer&amp;rsquo;s machine at any time.&lt;/p&gt;&#xA;&lt;p&gt;Next, shorten the list: automate one item, and then test again. And so on. When&#xA;the list is empty, you have the button.&lt;/p&gt;&#xA;</content:encoded>
+    </item>
     <item>
       <title>Eight Tools for Dev/CI Parity</title>
       <link>https://robinbb.com/daily/dev-ci-parity-tools/</link>

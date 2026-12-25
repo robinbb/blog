@@ -3,6 +3,28 @@
 Completed items from `TODO.md`, newest first, with what changed and why.
 `AGENTS.md` explains how to manage this file.
 
+## 2026-12-25
+
+- **Completed "Give the newsletter its own sending domain".**
+  - The emails of the Dailies now come from `daily@mail.robinbb.com`. A
+    subdomain keeps the newsletter's sending reputation largely apart from
+    that of Robin's own email at `robinbb.com`.
+  - Buttondown's manual setup was used, not the managed one that the item
+    proposed. Robin added Buttondown's records under `mail` at Porkbun:
+    `TXT` records for the signing key (DKIM), DMARC and Google, and a
+    `CNAME` record for returned mail. Do not add the `NS` records of the
+    managed setup as well: they would override these.
+  - The manual setup leaves reply tracking off by default. In return, the
+    records must be updated by hand if Buttondown changes the company that
+    sends its email, which is now Postmark.
+  - Buttondown verified the records, and a preview sent to Proton Mail
+    passed SPF, DKIM and DMARC. It came from `me@mail.robinbb.com`; Robin
+    then changed the name to `daily`, to tell it from
+    `me@robinbb.com`.
+  - Replies are set to go to `me@robinbb.com`. `mail.robinbb.com` receives
+    no email, so a message written to `daily@mail.robinbb.com` is not
+    delivered.
+
 ## 2026-12-22
 
 - **Completed "Consider one rule for capitalising titles".**
