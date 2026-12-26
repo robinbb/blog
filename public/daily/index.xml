@@ -7,8 +7,17 @@
     <language>en-US</language>
     <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
     <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 -0700</lastBuildDate>
     <atom:link href="https://robinbb.com/daily/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Simple Evaluation of Change Lead Time</title>
+      <link>https://robinbb.com/daily/simple-evaluation-of-change-lead-time/</link>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 -0700</pubDate>
+      <author>me@robinbb.com (Robin Bate Boerop)</author>
+      <guid>https://robinbb.com/daily/simple-evaluation-of-change-lead-time/</guid>
+      <description>To find your team&#39;s minimum change lead time, make a trivial change yourself, and see how long it takes to reach production.</description>
+      <content:encoded>&lt;p&gt;If you are a software leader trying to improve your team&amp;rsquo;s performance, then&#xA;have a look at your project&amp;rsquo;s software delivery pipeline.&lt;/p&gt;&#xA;&lt;p&gt;It makes sense to evaluate the &lt;a href=&#34;https://robinbb.com/daily/the-challenge/&#34;&gt;5 DORA metrics&lt;/a&gt;. Start&#xA;with the change lead time.&lt;/p&gt;&#xA;&lt;p&gt;Here&amp;rsquo;s a good way to quickly assess the minimum change lead time.&lt;/p&gt;&#xA;&lt;p&gt;Pick a trivially correct change that you can implement &amp;mdash; say, a wording&#xA;improvement on a web app. Make the merge request (pull request) yourself, and&#xA;see how long it takes for the change to end up in production.&lt;/p&gt;&#xA;&lt;p&gt;You may be unpleasantly surprised at the impediments.&lt;/p&gt;&#xA;&lt;p&gt;Does the software even&#xA;&lt;a href=&#34;https://robinbb.com/daily/do-you-have-the-button/&#34;&gt;build on your machine&lt;/a&gt;? Can you be sure that&#xA;the CI machine will succeed when it builds and tests your change?&lt;/p&gt;&#xA;&lt;p&gt;Does the CI machine have failures? If yes, then your change is not the cause,&#xA;because it is (by construction) trivially correct. Either the tests are flaky,&#xA;or the main branch was already broken.&lt;/p&gt;&#xA;&lt;p&gt;Does the merge request wait too long for a code review? Does a particular&#xA;(bottleneck) person have to perform the review? Does the review become a&#xA;&lt;a href=&#34;https://en.wikipedia.org/wiki/Law_of_triviality&#34;&gt;bikeshedding&lt;/a&gt; exercise about&#xA;your wording change? Do developers understand how to ensure the fast flow of&#xA;changes?&lt;/p&gt;&#xA;&lt;p&gt;Does the change sit in a queue of unshipped features still not deployed to&#xA;production after being merged, waiting for some infrequent manual deployment?&#xA;Is there continuous deployment?&lt;/p&gt;&#xA;&lt;p&gt;This exercise has been enormously effective for me in the past at illuminating&#xA;the impediments to value flow on software projects. It will give the &lt;em&gt;minimum&lt;/em&gt;&#xA;possible change lead time. The &lt;em&gt;average&lt;/em&gt; change lead time is bound to be&#xA;significantly more.&lt;/p&gt;&#xA;</content:encoded>
+    </item>
     <item>
       <title>Do You Have the Button?</title>
       <link>https://robinbb.com/daily/do-you-have-the-button/</link>

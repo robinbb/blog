@@ -3,6 +3,17 @@
 Completed items from `TODO.md`, newest first, with what changed and why.
 `AGENTS.md` explains how to manage this file.
 
+## 2026-12-26
+
+- **Closed "Send new subscribers to a thank-you page", with no page
+  added.**
+  - Robin decided against a thank-you page. Subscribing works without one:
+    Buttondown shows its own pages after the form is submitted and after
+    the address is confirmed, and emails the link for confirming.
+  - If this is reconsidered, Buttondown has a setting for each step:
+    `subscription_redirect_url`, for after the form, and
+    `subscription_confirmation_redirect_url`, for after confirming.
+
 ## 2026-12-25
 
 - **Completed "Give the newsletter its own sending domain".**
