@@ -71,9 +71,12 @@ disableAliases = true
   # The author's job titles, for the structured data that describes the
   # author (layouts/partials/structured-data.html).
   author_job_titles = [ "Interim CTO", "Software Team Leadership Consultant" ]
+  # The author's photograph, for the same structured data.
+  author_image = "/images/robinbb-profile-color.jpeg"
   description = "Robin Bate Boerop's Blog"
   favicon = "/granola-favicon.ico"
-  images = [ "/images/robinbb-profile-color.jpeg", "/images/robinbb-books-background-1.jpeg" ]
+  # The image for previews on social sites, for pages without their own.
+  images = [ "/images/robinbb-books-social-preview.jpeg" ]
   body_classes = ""
   # The username of the Buttondown newsletter that sends the Dailies by
   # email. The form for subscribing (layouts/partials/email-subscribe.html),

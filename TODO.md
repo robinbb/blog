@@ -9,14 +9,14 @@ followed by "Writings": the new pages and posts that Robin is to write.
      indexed, the queries that bring visitors, and any crawl errors, and
      accept the sitemap. Only Robin can verify the domain.
 
-2. **Decide on the default image for social previews.**
-   - Pages without an image of their own, which are most of them, use the
-     first of `images` in `hugo/config.toml`:
-     `robinbb-profile-color.jpeg`, a portrait of only 250 × 313 pixels.
-     Social sites prefer about 1,200 × 630 pixels.
-   - The second, `robinbb-books-background-1.jpeg`, is used by no page. It
-     is 1 MB and 3,905 × 1,623 pixels. Either make a version of it of
-     1,200 × 630 pixels and put that first, or use a larger portrait.
+2. **Select a better default image for social previews.**
+   - Pages without an image of their own, which are most of them, use
+     `images` in `hugo/config.toml`. For now, that is
+     `robinbb-books-social-preview.jpeg`, a crop of a photograph of
+     Robin's books.
+   - Robin is to choose a replacement, such as a larger portrait: the
+     present one, `robinbb-profile-color.jpeg`, is only 250 × 313 pixels.
+     Make it 1,200 × 630 pixels, the size that social sites prefer.
 
 3. **Improve the site on phones' home screens.**
    - Add an `apple-touch-icon`, a PNG of 180 × 180 pixels, in

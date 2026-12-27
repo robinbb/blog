@@ -20,7 +20,7 @@
     {{- with index site.Params . }}{{ $sameAs = $sameAs | append . }}{{ end }}
   {{- end }}
   {{- $person := merge $author (dict
-    "image" (index site.Params.images 0 | absURL)
+    "image" (site.Params.author_image | absURL)
     "jobTitle" site.Params.author_job_titles
     "sameAs" $sameAs
   ) }}

@@ -5,6 +5,19 @@ Completed items from `TODO.md`, newest first, with what changed and why.
 
 ## 2026-12-27
 
+- **Made a photograph of books the default image for social previews.**
+  - Pages without an image of their own now show
+    `robinbb-books-social-preview.jpeg` when shared, instead of Robin's
+    portrait, which at 250 × 313 pixels was too small for a large preview.
+    The new image is a crop of `robinbb-books-background-1.jpeg`, at 1,200
+    × 630 pixels. The original stays in `hugo/static/images/`.
+  - The structured data on the home page took the author's photograph from
+    the same setting. It now has its own, `author_image` in
+    `hugo/config.toml`, and still shows the portrait.
+  - Robin chose this for now. The new item "Select a better default image
+    for social previews" replaces "Decide on the default image for social
+    previews".
+
 - **Told browsers that the site is dark.**
   - `color-scheme: dark` in `hugo/assets/css/robinbb.css` has browsers
     draw their own parts, such as scrollbars and form autofill, to match
