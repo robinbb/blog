@@ -7,8 +7,17 @@
     <language>en-US</language>
     <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
     <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 -0700</lastBuildDate>
     <atom:link href="https://robinbb.com/daily/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CI Should Not Test Everything</title>
+      <link>https://robinbb.com/daily/ci-should-not-test-everything/</link>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 -0700</pubDate>
+      <author>me@robinbb.com (Robin Bate Boerop)</author>
+      <guid>https://robinbb.com/daily/ci-should-not-test-everything/</guid>
+      <description>CI cannot prove that a change is correct, and trying makes it slow. Give it 5 minutes, and run the more thorough tests elsewhere.</description>
+      <content:encoded>&lt;p&gt;It is not the purpose of the CI machine to test that everything is correct.&#xA;Why? Because that is impossible.&lt;/p&gt;&#xA;&lt;p&gt;Teams try anyway. A bug reaches production, so someone adds a test. Nobody&#xA;ever removes one. Each test is reasonable on its own, but together they make&#xA;every change wait, even a wording change.&lt;/p&gt;&#xA;&lt;p&gt;The wait does more harm than it seems to. Developers start something else&#xA;while CI runs, and must then switch back. They batch their changes into bigger&#xA;merge requests, to wait less often. Bigger merge requests are harder to&#xA;review, and riskier to deploy.&#xA;&lt;a href=&#34;https://robinbb.com/daily/simple-evaluation-of-change-lead-time/&#34;&gt;Change lead time&lt;/a&gt; suffers.&lt;/p&gt;&#xA;&lt;p&gt;Instead, set a limit: 5 minutes at most between when a commit is pushed and&#xA;when the developer gets feedback.&lt;/p&gt;&#xA;&lt;p&gt;The limit forces a useful question: which tests are most likely to catch a&#xA;mistake in &lt;em&gt;this&lt;/em&gt; change? Run those first. If they do not fit in 5 minutes,&#xA;make them faster, run them in parallel, or move some out.&lt;/p&gt;&#xA;&lt;p&gt;The more thorough tests still matter. Run them in another automated pipeline,&#xA;after the merge or every night, and treat a failure there as urgent.&lt;/p&gt;&#xA;&lt;p&gt;CI does not have to be complete. It has to be fast.&lt;/p&gt;&#xA;</content:encoded>
+    </item>
     <item>
       <title>Simple Evaluation of Change Lead Time</title>
       <link>https://robinbb.com/daily/simple-evaluation-of-change-lead-time/</link>
