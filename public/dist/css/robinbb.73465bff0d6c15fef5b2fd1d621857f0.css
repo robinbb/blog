@@ -222,6 +222,8 @@
   --accent-highlight: #c9e0f7;
   --background: #291f14;
   --text: #efd1b3;
+  /* Has the browser draw its own parts, such as scrollbars, dark. */
+  color-scheme: dark;
 }
 
 /* Default styles */
@@ -487,6 +489,7 @@ img {
     --accent-highlight: #1a4f8a;
     --background: #fff;
     --text: #000;
+    color-scheme: light;
   }
 
   @page {

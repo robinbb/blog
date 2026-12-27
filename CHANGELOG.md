@@ -3,6 +3,26 @@
 Completed items from `TODO.md`, newest first, with what changed and why.
 `AGENTS.md` explains how to manage this file.
 
+## 2026-12-27
+
+- **Told browsers that the site is dark.**
+  - `color-scheme: dark` in `hugo/assets/css/robinbb.css` has browsers
+    draw their own parts, such as scrollbars and form autofill, to match
+    the dark page. Print, which is black on white, sets it to `light`.
+  - This was part of "Improve the site on phones' home screens". The icon
+    remains to be done.
+
+- **Resized the illustration of "The Wayfarer and the Broken Blade".**
+  - `hugo/static/images/the-wayfarer.jpeg` went from 1,401 × 736 pixels
+    and 600 KB to 1,024 × 538 pixels and 164 KB. It is shown at most 512
+    pixels wide, so it stays sharp on screens of high density. The
+    original is in the Git history.
+  - This was part of "Resize the two heaviest images". The other image,
+    `robinbb-books-background-1.jpeg`, turned out not to be the default for
+    social previews, as the item said: it is second in the list, and no
+    page uses it. The new item "Decide on the default image for social
+    previews" replaces that part.
+
 ## 2026-12-26
 
 - **Closed "Send new subscribers to a thank-you page", with no page

@@ -9,25 +9,20 @@ followed by "Writings": the new pages and posts that Robin is to write.
      indexed, the queries that bring visitors, and any crawl errors, and
      accept the sitemap. Only Robin can verify the domain.
 
-2. **Resize the two heaviest images.**
-   - `hugo/static/images/the-wayfarer.jpeg`, the illustration of "The
-     Wayfarer and the Broken Blade", is 600 KB and 1,401 × 736 pixels,
-     but is shown at most 512 pixels wide (1,024 on screens of high
-     density). Resize it to about 1,024 pixels wide, and recompress it.
-   - `hugo/static/images/robinbb-books-background-1.jpeg`, the default
-     image for previews on social sites (`images` in `hugo/config.toml`),
-     is 1 MB and 3,905 × 1,623 pixels, a photograph from an iPhone 7.
-     Social sites prefer about 1,200 × 630 pixels, and crop its wide
-     shape. Make a version of that size.
+2. **Decide on the default image for social previews.**
+   - Pages without an image of their own, which are most of them, use the
+     first of `images` in `hugo/config.toml`:
+     `robinbb-profile-color.jpeg`, a portrait of only 250 × 313 pixels.
+     Social sites prefer about 1,200 × 630 pixels.
+   - The second, `robinbb-books-background-1.jpeg`, is used by no page. It
+     is 1 MB and 3,905 × 1,623 pixels. Either make a version of it of
+     1,200 × 630 pixels and put that first, or use a larger portrait.
 
 3. **Improve the site on phones' home screens.**
    - Add an `apple-touch-icon`, a PNG of 180 × 180 pixels, in
      `hugo/layouts/partials/site-favicon.html`. Without one, an iPhone
      bookmark or home-screen shortcut shows a generic letter. Robin is to
      choose the image: the granola icon, or another.
-   - Add `color-scheme: dark` to `:root` in `hugo/assets/css/robinbb.css`,
-     so that browsers draw scrollbars and form autofill to match the dark
-     page.
 
 4. **Consider grouping the Dailies by month.**
    - Once there are several months of Dailies, a heading for each month
