@@ -7,6 +7,10 @@ of the site, its layout and its build, read `README.md`.
 
 - Build the site with `./build`. Output goes to `public/`.
 - Preview it locally with `./watch`.
+- Before running `./build`, run `git status`. The build publishes every
+  post that is not marked `draft: true`, committed or not. If a post
+  unrelated to your change is uncommitted and not a draft, stop and ask
+  Robin, rather than letting it into `public/`.
 
 ## Checking
 
@@ -67,9 +71,20 @@ of the site, its layout and its build, read `README.md`.
   descriptions, through `markdownify`, so that it gets the typographic
   quotation marks and apostrophes of a post's text. Leave it plain in the
   `<head>`, the feeds and the structured data, which machines read.
-- Every template follows these rules; keep it so.
-- After changing a template, run `./build` and check the diff of
-  `public/` for stray whitespace.
+- After changing a template, run `./build` and check the indentation in
+  the diff of `public/`, which `./lint` does not check.
+
+## Writing a Daily
+
+- Copy `hugo/content/daily/template.md` to
+  `hugo/content/daily/YYYY-MM-DD-<slug>.md`. The post's URL is
+  `/daily/<slug>/`, so no two Dailies may share a slug.
+- Replace the placeholder title ("Short line") and description ("Few
+  sentences"). `./lint` does not notice them.
+- Keep the `daily` tag, and add tags for the subject, preferring those
+  that other posts already use.
+- Keep `draft: true` until the post is ready to publish, and then remove
+  the line.
 
 ## Updating Posts
 
@@ -126,10 +141,5 @@ of the site, its layout and its build, read `README.md`.
     rejected.
   - When only part of an item is completed, record that part in
     `CHANGELOG.md` and leave the rest of the item in `TODO.md`.
-- Wrap the prose of both files at 76 columns, as in the other Markdown
-  files in the repository.
-
-## Commit Messages
-
-- Never add "Co-Authored-By" lines or any other mention of Claude or AI to
-  commit messages.
+- `CHANGELOG.md` is long. To add an entry, read only the first 60 lines or
+  so; search the rest when you need the history of something.

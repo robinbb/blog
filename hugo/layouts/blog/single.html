@@ -38,7 +38,7 @@
             {{- if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }}
             <p
              class="f6"
-             >Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2006 January 2" }}</time>{{ with .Params.update_note }}: {{ . }}{{ end }}</p>
+             >Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2006 January 2" }}</time>{{ with .Params.update_note }}: {{ . | markdownify }}{{ end }}</p>
             {{- end }}
             <p
              class="f6 print-only"
