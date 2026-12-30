@@ -150,6 +150,9 @@ module SiteCheck
         d.css("div, span, p, li, section, article").each do |e|
           next unless e.children.all? { |c| c.text? && c.text.strip.empty? }
           next if e["aria-hidden"]
+          # Hugo marks up a blank line of highlighted code as a <span> that
+          # holds only the line break.
+          next if e.name == "span" && e.at_xpath("ancestor::pre")
           r.error(f, e.line, "empty-element", "empty <#{e.name}>")
         end
         d.css("section, article").each do |e|
