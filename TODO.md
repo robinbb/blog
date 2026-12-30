@@ -3,13 +3,29 @@
 Open work on the site, as a list ordered by urgency, most urgent first,
 followed by "Writings": the new pages and posts that Robin is to write.
 
-1. **Consider verifying the site with Google Search Console.**
+1. **Verify the site with Google Search Console.**
    - How the site fares in search cannot be measured from the outside.
      Google Search Console, and Bing Webmaster Tools, show which pages are
      indexed, the queries that bring visitors, and any crawl errors, and
      accept the sitemap. Only Robin can verify the domain.
+   - Do it soon: Search Console may collect little or no data from before
+     a site is added.
+   - Verify the domain, such as with a DNS TXT record, and then submit
+     `https://robinbb.com/sitemap.xml`. Bing Webmaster Tools can import
+     the site from Google.
 
-2. **Select a better default image for social previews.**
+2. **Make `./lint` reject the template's placeholders.**
+   - A post copied from `hugo/content/daily/template.md` that still has
+     the title "Short line" or the description "Few sentences" passes
+     `./lint`, and so could be published by mistake.
+   - In `front_matter`, in `tools/lib/lint_checks.rb`, report an error for
+     either placeholder in a page that is not a draft. Read them from the
+     template, so that the check follows any change to it.
+   - Test the check against a post that still has the placeholders. Then
+     correct "Writing a Daily" in `AGENTS.md`, which says that `./lint`
+     does not notice them, and the list of checks in `README.md`.
+
+3. **Select a better default image for social previews.**
    - Pages without an image of their own, which are most of them, use
      `images` in `hugo/config.toml`. For now, that is
      `robinbb-books-social-preview.jpeg`, a crop of a photograph of
@@ -18,13 +34,13 @@ followed by "Writings": the new pages and posts that Robin is to write.
      present one, `robinbb-profile-color.jpeg`, is only 250 × 313 pixels.
      Make it 1,200 × 630 pixels, the size that social sites prefer.
 
-3. **Improve the site on phones' home screens.**
+4. **Improve the site on phones' home screens.**
    - Add an `apple-touch-icon`, a PNG of 180 × 180 pixels, in
      `hugo/layouts/partials/site-favicon.html`. Without one, an iPhone
      bookmark or home-screen shortcut shows a generic letter. Robin is to
      choose the image: the granola icon, or another.
 
-4. **Consider grouping the Dailies by month.**
+5. **Consider grouping the Dailies by month.**
    - Once there are several months of Dailies, a heading for each month
      on the Dailies page could help readers to find their way. With a few
      weeks of Dailies, it would add structure without benefit.
