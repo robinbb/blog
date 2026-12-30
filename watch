@@ -4,4 +4,6 @@ set -eu
 
 MY_DIR="$(CDPATH='' cd "$(dirname "$0")" && pwd)"
 cd "$MY_DIR"/hugo
-hugo server --bind 0.0.0.0 --disableFastRender "$@"
+# In memory: by default, the preview would overwrite public/, which is
+# committed, with pages that refer to localhost.
+hugo server --renderToMemory --bind 0.0.0.0 --disableFastRender "$@"

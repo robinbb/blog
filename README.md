@@ -73,7 +73,8 @@ To add a CSS file, add it to the list in `baseof.html`.
 ```
 
 This runs `hugo server`, bound to all interfaces, with fast rendering
-disabled. Extra arguments are passed through to Hugo.
+disabled. It renders to memory, so it leaves `public/` alone. Extra
+arguments are passed through to Hugo.
 
 ## Checking
 

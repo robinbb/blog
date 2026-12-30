@@ -22,7 +22,7 @@
 {{- with $featured_image }}{{ $path := path.Join "static" . }}{{ if fileExists $path }}{{ $featured_config = imageConfig $path }}{{ end }}{{ end -}}
 {{- $section := .Site.GetPage "section" .Section -}}
 <article
-         class="pa3 center measure-wide"
+         class="pa3 center text-column"
          ><header
            ><h1
              class="lh-title"
