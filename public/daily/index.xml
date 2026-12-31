@@ -7,8 +7,17 @@
     <language>en-US</language>
     <managingEditor>me@robinbb.com (Robin Bate Boerop)</managingEditor>
     <copyright>Copyright 2026 by Robin Bate Boerop. All rights reserved.</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 -0700</lastBuildDate>
     <atom:link href="https://robinbb.com/daily/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>More About AI Sycophancy</title>
+      <link>https://robinbb.com/daily/ai-more-about-sycophancy/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0700</pubDate>
+      <author>me@robinbb.com (Robin Bate Boerop)</author>
+      <guid>https://robinbb.com/daily/ai-more-about-sycophancy/</guid>
+      <description>I queried my AI chatbot more deeply about AI sycophancy, and drew from it how to make it less sycophantic behaviour for those seeking truth.</description>
+      <content:encoded>&lt;p&gt;About the AI chatbot settings that I wrote of&#xA;&lt;a href=&#34;https://robinbb.com/daily/ai-chat-about-sycophancy/&#34;&gt;yesterday&lt;/a&gt;, I asked (with a fresh context):&#xA;&amp;ldquo;What can I change in my settings to avoid sycophancy from you or other AI&#xA;chatbots?&amp;rdquo;&lt;/p&gt;&#xA;&lt;p&gt;The AI chatbot answered:&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Yours have one gap: they cover pushback, but not questions that already&#xA;signal the answer you want. I&amp;rsquo;d add:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-markdown&#34; data-lang=&#34;markdown&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;If my message asserts a view or hints at a preferred answer, first restate&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;it as a neutral question, then answer that. Evaluate my work as if a&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;stranger wrote it.&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Leave &amp;ldquo;memory&amp;rdquo; off if sycophancy is your main concern. In &lt;a href=&#34;https://arxiv.org/pdf/2606.10949&#34;&gt;one&#xA;benchmark&lt;/a&gt;, Sonnet 4.6 went from 1.6%&#xA;sycophantic answers with plain chat history to 40.2% with a memory add-on.&#xA;(That was a third-party system (Mem0) on moral questions, so it doesn&amp;rsquo;t&#xA;measure Claude&amp;rsquo;s own memory.)&lt;/p&gt;&#xA;&lt;p&gt;The &lt;a href=&#34;https://www.aisi.gov.uk/blog/ask-dont-tell-reducing-sycophancy-in-large-language-models-2&#34;&gt;UK AI Security Institute&#xA;tested&lt;/a&gt;&#xA;how phrasing affects sycophancy and found that this works on LLMs:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Ask, don&amp;rsquo;t assert. Yes/no questions drew almost no sycophancy, while&#xA;statements of the same claim scored 24 points higher. &amp;ldquo;Is X a good&#xA;design?&amp;rdquo; beats &amp;ldquo;I think X is the right design.&amp;rdquo;&lt;/li&gt;&#xA;&lt;li&gt;Leave out your confidence and ownership. Models agreed more as users&#xA;sounded surer, and more with &amp;ldquo;I believe&amp;rdquo; phrasing.&lt;/li&gt;&#xA;&lt;li&gt;Don&amp;rsquo;t rely on &amp;ldquo;don&amp;rsquo;t be sycophantic.&amp;rdquo; Turning statements into questions&#xA;clearly beat that instruction, which is why my suggested addition&#xA;describes a procedure.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/blockquote&gt;&#xA;</content:encoded>
+    </item>
     <item>
       <title>An AI Chat About Sycophancy</title>
       <link>https://robinbb.com/daily/ai-chat-about-sycophancy/</link>
